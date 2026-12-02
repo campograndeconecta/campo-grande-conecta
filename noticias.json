@@ -1,202 +1,220 @@
 {
-  "updated": "01/12/2026 05:21 UTC",
+  "updated": "02/12/2026 00:50 UTC",
   "sections": {
     "local": [],
     "rionegro": [
       {
-        "title": "El gobernador Alberto Weretilneck abre lugar a nuevos cargos políticos y la educación pierde peso en Río Negro - Agencia NOVA",
-        "source": "Agencia NOVA",
-        "url": "https://www.agencianova.com/nota.asp?n=2026_11_30&id=175980&id_tiponota=10",
-        "date": "Tue, 01 Dec 2026 00:34:48 GMT",
-        "summary": "Río Negro amplía su estructura política para 2027. Con el aval unánime de la Legislatura, Alberto Weretilneck elevó la Secretaría de Trabajo al rango ministerial y la puso bajo su dependencia directa. El área tendrá conducción propia desde enero, mientras que el Ministerio de Gobierno seguirá funcionando por separado. La reorganización abre espacio",
-        "image": "https://www.agencianova.com/data/fotos2/bbx_766389976_rn.jpg"
-      },
-      {
-        "title": "Weretilneck tras la firma de Argentina LNG: “Río Negro tiene un futuro enorme” - NoticiasNet",
-        "source": "NoticiasNet",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc2lrU1dGbjA5UWVvRTRDb0xJWnY5dXBkaVB4M0JGR0VMMVJZQnFiU0FxOU5XczVSMkVrYkZLTW9OMnBmNFJLV0NjVlJFaWVjSGZCbGFFSlp2VkY4WmQxVDVrSGhERmVlMW1kWWZQWlQ4d2I3bVhLbTJfcnJOSDRQVzNzd1NYcG04cjlaT2pWdUI0Z1VsVnNlUURfODYtWENXRjhub3pKcG5jSzFkVzZFZkM1NC1kWkRIRHlWcG9zNjRDR20yUkZ1R2NuZU1JUXNEemJZ0gHTAUFVX3lxTE5zaWtTV0ZuMDlRZW9FNENvTEladjl1cGRpUHgzQkZHRUwxUllCcWJTQXE5TldzNVIyRWtiRktNb04ycGY0UktXQ2NWUkVpZWNIZkJsYUVKWnZWRjhaZDFUNWtIaERGZWUxbWRZZlBaVDh3YjdtWEttMl9yck5INFBXM3N3U1hwbThyOVpPalZ1QjRnVWxWc2VRRF84Ni1YQ1dGOG5vekpwbmNLMWRXNkVmQzU0LWRaREhEeVZwb3M2NENHbTJSRnVHY25lTUlRc0R6Ylk?oc=5",
-        "date": "Mon, 30 Nov 2026 21:31:47 GMT",
-        "summary": "Weretilneck tras la firma de Argentina LNG: “Río Negro tiene un futuro enorme”    NoticiasNet"
-      },
-      {
-        "title": "Weretilneck y un día histórico para el futuro de Río Negro: se confirmó la inversión de Argentina LNG - Noticias de Bariloche",
+        "title": "Argentina LNG: Río Negro define perfiles prioritarios para la formación estratégica - Noticias de Bariloche",
         "source": "Noticias de Bariloche",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcWRZbXM0RjRlS1A5M0pTZFdRdTJnX004NWhtYWl0WVZSbmtqdHVNd194ZGlSaVdTVUo5a3Uyamo1UjRzX0dSNUFudWxhTmdhYWsyMlZqdk5oV2h3ODRsemtRcnZ5b0toZk1HeFE5X05hbmc2b1Y1LXo0S3N6MmNSaXlIWUZXTVFHVEpqbzVQamlFSkpxQUM5anoxV2JQTVV3eExLVU9IRGVDY19TOHBjNERWLVdRbld6V1hEMEVnc0xfVU1Wb2RnUktjcWcxUG82enRRTGJpVjFXNF9Y0gHcAUFVX3lxTE5xZFltczRGNGVLUDkzSlNkV1F1MmdfTTg1aG1haXRZVlJua2p0dU13X3hkaVJpV1NVSjlrdTJqajVSNHNfR1I1QW51bGFOZ2FhazIyVmp2TmhXaHc4NGx6a1FydnlvS2hmTUd4UTlfTmFuZzZvVjUtejRLc3oyY1JpeUhZRldNUUdUSmpvNVBqaUVKSnFBQzlqejFXYlBNVXd4TEtVT0hEZUNjX1M4cGM0RFYtV1FuV3pXWEQwRWdzTF9VTVZvZGdSS2NxZzFQbzZ6dFFMYmlWMVc0X1g?oc=5",
-        "date": "Mon, 30 Nov 2026 21:01:29 GMT",
-        "summary": "Weretilneck y un día histórico para el futuro de Río Negro: se confirmó la inversión de Argentina LNG    Noticias de Bariloche"
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaW9UeGpqOXBHSGNLd1JCTVNHRU1DNjQ2ZVhzNEJwUThTRGV2ekJtNks1S2lsOHg3UG1GaFAtWHkteUpJd3dPcGlENmxoTUhuVnEzaXJjd2xvWk9UQ1Zwb1EwVDB3YUdCWVdSY3NldkR4NmRZMWRzZk9qc0tkSGRQQVl6VUpYNTRZdjN3UVFSVGdGcWFTZkhHVFJaZXVHY2VQbTQ4a1V6VTE5eFgwV1BkY2lmanhMcjVuM2R2ZjhiSdIBxAFBVV95cUxQYVVJLVZwdHhRVE4tZUZEbmZXaElodGNXNUtUQWFmV29Wd2oxLVp1RFFfUHpEMzVvaHkyOGlOSVVtbXBQV0Z6OTM1ZWpQbm5oak5fWlJiQlZtLW1RS1U0dklTWlBOR2xEeVJ3WTdNZ3lkT1R4Q3d4MWtQcFlVT0NKbnItclhOYnVZc1N3Qk5YS2R5YTBUbVdjYWdSV2pyeXpqZmhjY090eF9IWVVyWE16cGpsNVYyYl9SSTg5WmVKd1kwTGZ3?oc=5",
+        "date": "Tue, 01 Dec 2026 20:38:14 GMT",
+        "summary": "Argentina LNG: Río Negro define perfiles prioritarios para la formación estratégica    Noticias de Bariloche"
       },
       {
-        "title": "La Defensoría del Pueblo de Río Negro presentó su informe anual de gestión - NoticiasNQN",
-        "source": "NoticiasNQN",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVmkxajVkQUFJSkxab1Y5VEtNaW4zTHVSWFhlNVpiM3ZManJ6UGRuR3E4ZmVwM3QyM01aZ2dvM1I4S0pyU0IxMjBQVDlyLUZoaVh3NWxMaklKTUVYWHowY1BQOHVnczRZcGVwVHNhOFowRkNpQWkwMFVMb2lSdWV3S2lrSGZZMGpFTXVWMUJSMFRXSVFIU2FZRDFKd3dvRk5mWElzMWM0ZjZXYklYcF9zVXhyYjlUMEp4Ql9IX2VZY1JMSlpjLWpsNjdqbmFnZUZVQ2fSAdIBQVVfeXFMUFZpMWo1ZEFBSUpMWm9WOVRLTWluM0x1UlhYZTVaYjN2TGpyelBkbkdxOGZlcDN0MjNNWmdnbzNSOEtKclNCMTIwUFQ5ci1GaGlYdzVsTGpJSk1FWFh6MGNQUDh1Z3M0WXBlcFRzYThaMEZDaUFpMDBVTG9pUnVld0tpa0hmWTBqRU11VjFCUjBUV0lRSFNhWUQxSnd3b0ZOZlhJczFjNGY2V2JJWHBfc1V4cmI5VDBKeEJfSF9lWWNSTEpaYy1qbDY3am5hZ2VGVUNn?oc=5",
-        "date": "Mon, 30 Nov 2026 16:04:04 GMT",
-        "summary": "La Defensoría del Pueblo de Río Negro presentó su informe anual de gestión    NoticiasNQN"
+        "title": "Argentina LNG: Avilez destacó el desafío de convertir inversiones en empleo rionegrino - LCR Diario Digital",
+        "source": "LCR Diario Digital",
+        "url": "https://www.lcr.com.ar/noticias/2026/12/01/60909-argentina-lng-avilez-destaco-el-desafio-de-convertir-inversiones-en-empleo-rionegrino",
+        "date": "Tue, 01 Dec 2026 16:48:00 GMT",
+        "summary": "La funcionaria remarcó que el crecimiento de la actividad energética exige una planificación anticipada y un trabajo articulado entre el Estado, las empresas y las organizaciones sindicales.",
+        "image": "https://lcr-s3.cdn.net.ar/s3i233/2026/12/lcr/images/02/88/45/2884569_60bef758388b5cdf764b0934a292a1f6b1a5a84a3388b3f37634445bd1317047/lg.webp?_v=v3-107"
       },
       {
-        "title": "Cómo Río Negro logró posicionarse en el mapa mundial del GNL: Andrea Confini reveló la historia detrás de la millonaria inversión - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://www.anroca.com.ar/noticias/2026/11/30/234987-como-rio-negro-logro-posicionarse-en-el-mapa-mundial-del-gnl-andrea-confini-revelo-la-historia-detras-de-la-millonaria-inversion",
-        "date": "Mon, 30 Nov 2026 15:19:38 GMT",
-        "summary": "La secretaria de Energía y Ambiente reconstruyó las negociaciones con YPF, detalló el impacto económico de las obras y anticipó las oportunidades laborales e industriales para la provincia.",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/11/anroca/images/02/88/29/2882960_fb18bae115b2b2f33a9023c01d9670e940c52f3f946213781133d3c29ee844d7/lg.webp?_v=v3-117"
+        "title": "Argentina LNG, en perspectiva: el peso de la megainversión frente a los números de Río Negro - https://literal.ar/",
+        "source": "https://literal.ar/",
+        "url": "https://literal.ar/argentina-lng-en-perspectiva-el-peso-de-la-megainversion-frente-a-los-numeros-de-rio-negro/",
+        "date": "Tue, 01 Dec 2026 16:37:00 GMT",
+        "summary": "La iniciativa, que tendrá de epicentro a la Patagonia Norte, proyecta exportaciones por USD 9.000 millones anuales y hasta 40.000 puestos de trabajo en su etapa de construcción. Qué dimensión tienen esas cifras frente a las exportaciones, el presupuesto y el mercado laboral rionegrino, y cuánto recibirá directamente la Provincia.",
+        "image": "https://literal.ar/wp-content/uploads/2026/12/lng-argentina.jpg"
       },
       {
-        "title": "López: \"Río Negro construyó las condiciones para ser protagonista de la mayor inversión privada de la historia argentina\" - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://www.anroca.com.ar/noticias/2026/11/30/234978-lopez-rio-negro-construyo-las-condiciones-para-ser-protagonista-de-la-mayor-inversion-privada-de-la-historia-argentina",
-        "date": "Mon, 30 Nov 2026 14:17:44 GMT",
-        "summary": "La firma de la Decisión Final de Inversión del proyecto Argentina LNG marca un punto de inflexión en la historia productiva de Río Negro. Con una inversión proyectada de 50.750 millones de dólares, el proyecto permitirá exportar el gas de Vaca Muerta al mundo desde las costas rionegrinas.",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/11/anroca/images/02/88/28/2882835_b50038da51345d901e5b9e609a8a285a53b8b63435c108101647ed5ec067cab7/lg.webp?_v=v3-117"
+        "title": "Gonzalo Núñez: “Queremos que San Patricio del Chañar sea protagonista y no solamente un corredor de Vaca Muerta” - Diario Río Negro",
+        "source": "Diario Río Negro",
+        "url": "https://www.rionegro.com.ar/politica/gonzalo-nunez-queremos-que-san-patricio-del-chanar-sea-protagonista-y-no-solamente-un-corredor-de-vaca-muerta-4820607/",
+        "date": "Tue, 01 Dec 2026 15:38:42 GMT",
+        "summary": "El intendente visitó los estudios de RÍO NEGRO RADIO y repasó los principales ejes de su gestión: obras de infraestructura, educación, crecimiento urbano y desarrollo industrial. También destacó el vínculo con el gobernador Rolando Figueroa y confirmó su intención de buscar la reelección.",
+        "image": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-12.36.19.jpeg?w=1200&h=630&crop=1&resize=1200,630"
       },
       {
-        "title": "YPF, Eni y XRG firman hoy la decisión final de inversión de Argentina LNG - NoticiasNet",
+        "title": "Facundo López defendió el rumbo de Río Negro y habló de las inversiones energéticas: \"Es un hecho histórico\" - NoticiasNet",
         "source": "NoticiasNet",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlBPY1p3N0NZbTJtUmxHUE9FSUh0RjYyaWNrOXFKeDFZbV9Wc3piTHdOcThDTGJuLXNuYVpyNmx6Rl9nUVpKblh1M0hJTVFMeW5mMlF5YnpacGFTTUhZNW1Xcmd6OVRmUHJfSFlzSTNQWl9NQ0ZBN0ZGUUo2WG5nS0ZlZGVjaWNhTTF4VlNodzNtUGxmcFhwZFlEcWlmV0V1V2tSTG04Y1hpbWJ3QmFsdVRXMng1NW80dlRSczBBOXVXSzdmdlQwLXpFN3dBTknSAc8BQVVfeXFMUEJQT2NadzdDWW0ybVJsR1BPRUlIdEY2MmljazlxSngxWW1fVnN6Ykx3TnE4Q0xibi1zbmFacjZsekZfZ1FaSm5YdTNISU1RTHluZjJReWJ6WnBhU01IWTVtV3JnejlUZlByX0hZc0kzUFpfTUNGQTdGRlFKNlhuZ0tGZWRlY2ljYU0xeFZTaHczbVBsZnBYcGRZRHFpZldFdVdrUkxtOGNYaW1id0JhbHVUVzJ4NTVvNHZUUnMwQTl1V0s3ZnZUMC16RTd3QU5J?oc=5",
-        "date": "Mon, 30 Nov 2026 12:05:12 GMT",
-        "summary": "YPF, Eni y XRG firman hoy la decisión final de inversión de Argentina LNG    NoticiasNet"
+        "url": "https://www.noticiasnet.com.ar/noticias/2026/12/01/237570-facundo-lopez-defendio-el-rumbo-de-rio-negro-y-hablo-de-las-inversiones-energeticas-es-un-hecho-historico",
+        "date": "Tue, 01 Dec 2026 13:01:15 GMT",
+        "summary": "En su paso por Radio Noticias, habló de las inversiones y del futuro de la provincia. Además, contestó si va a acompañar a Alberto Weretilneck en la fórmula de las próximas elecciones.",
+        "image": "https://noticiasnet-s3.cdn.net.ar/s3i233/2026/12/noticiasnet/images/02/88/40/2884064_40be32b1b101c65637768412ff385ca1dead35fa1512ad67301d09326177c42f/lg.webp?_v=v3-1240"
       },
       {
-        "title": "Buscan garantizar la atención presencial y gratuita para adultos mayores en Río Negro: qué propone el proyecto - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://www.anroca.com.ar/noticias/2026/11/30/234930-buscan-garantizar-la-atencion-presencial-y-gratuita-para-adultos-mayores-en-rio-negro-que-propone-el-proyecto",
-        "date": "Mon, 30 Nov 2026 11:59:41 GMT",
-        "summary": "La iniciativa fue presentada en la Legislatura provincial y apunta a evitar que las personas de 60 años o más dependan exclusivamente de plataformas digitales para realizar trámites, pedir turnos o presentar reclamos.",
-        "image": "https://anroca1.cdn.net.ar/252/anroca/images/80/25/802533_4fc26c242acf8cb91cbd3da6ed7106baf85c1f7703bee190435c00682adda222/lg.webp?_v=v3-117"
+        "title": "Río Negro: tras la firma del FID de Argentina LNG, Weretilneck anticipó obras hasta 2031 - Vaca Muerta News",
+        "source": "Vaca Muerta News",
+        "url": "https://vacamuertanews.com/actualidad/tras-la-firma-del-fdi-argentina-lng-weretilneck-anticipo-obras-hasta-2031.htm",
+        "date": "Tue, 01 Dec 2026 12:38:02 GMT",
+        "summary": "Periódico regional temático sobre Vaca Muerta, editado desde el epicentro de este importante desarrollo, en Anelo, provincia de Neuquén, en la Patagonia Argentina. Clasificados gratuitos.",
+        "image": "https://nqn3.com/galeria/fotos/2026/12/01/o_1796128943.jpeg"
+      },
+      {
+        "title": "El tiempo en Río Negro: martes caluroso en los valles y alerta amarilla por viento - Noticias de Bariloche",
+        "source": "Noticias de Bariloche",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb19RekZwY1hHUk5OWEFqXzdmOERpNW1mMmVhdVlEZ18ySlVCd0QtZS1FMXE0UjkyUmNkbXJ2OHhTRHZSYnMyb2JDUGdvSkI1eS1NdFVxR1AxaXNrZnNzZGd2OTZKVnFVYjNEN3pwRmdoRFdsY1lub1lFbjlMZFVGeElNU08wRlFxcmpQQzkxSnJHaWJCQ3lwREg4di1nUWFsMlZMVjQ2cFdXS25lQlo3cy1xT3JTWWpaalBTeVZFN1VWU2PSAcMBQVVfeXFMTW9fUXpGcGNYR1JOTlhBal83ZjhEaTVtZjJlYXVZRGdfMkpVQndELWUtRTFxNFI5MlJjZG1ydjh4U0R2UmJzMm9iQ1Bnb0pCNXktTXRVcUdQMWlza2Zzc2Rndjk2SlZxVWIzRDd6cEZnaERXbGNZbm9ZRW45TGRVRnhJTVNPMEZRcXJqUEM5MUpyR2liQkN5cERIOHYtZ1FhbDJWTFY0NnBXV0tuZUJaN3MtcU9yU1lqWmpQU3lWRTdVVlNj?oc=5",
+        "date": "Tue, 01 Dec 2026 12:27:05 GMT",
+        "summary": "El tiempo en Río Negro: martes caluroso en los valles y alerta amarilla por viento    Noticias de Bariloche"
+      },
+      {
+        "title": "Weretilneck tras la firma de Argentina LNG: “Río Negro tiene un futuro enorme” - Diario El Cordillerano",
+        "source": "Diario El Cordillerano",
+        "url": "https://www.elcordillerano.com.ar/noticias/2026/11/30/276102-weretilneck-tras-la-firma-de-argentina-lng-rio-negro-tiene-un-futuro-enorme",
+        "date": "Mon, 30 Nov 2026 21:32:12 GMT",
+        "summary": "El Mandatario se refirió al histórico acuerdo que transformará el futuro de la provincia.",
+        "image": "https://elcordillerano-s3.cdn.net.ar/s3i233/2026/11/elcordillerano/images/02/88/35/2883501_5da81d68fa30ada148e49aa67dca5861f997fc90f5aec6fda612026c7cf70140/lg.webp?_v=v3-1222"
       }
     ],
     "neuquen": [
       {
+        "title": "Defensorías del Pueblo respaldaron el pronunciamiento contra la eliminación de la figura en Neuquén - NoticiasNQN",
+        "source": "NoticiasNQN",
+        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/01/363003-defensorias-del-pueblo-respaldaron-el-pronunciamiento-contra-la-eliminacion-de-la-figura-en-neuquen",
+        "date": "Tue, 01 Dec 2026 15:58:07 GMT",
+        "summary": "La Defensoría del Pueblo de la ciudad de Neuquén, junto con representantes de distintas localidades de la provincia, expresó su acompañamiento al posicionamiento de la Asociación de Defensores del Pueblo de la República Argentina frente al proyecto de enmienda que propone eliminar esta institución de la Carta Orgánica municipal.",
+        "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2023/07/noticiasnqn/images/11/45/114519_44167f8b3d52f51210a6309d960505b3a85e8c31c51cc06e0b9abc2076abe38c/lg.webp?_v=v3-245"
+      },
+      {
+        "title": "Realizarán una jornada de prevención y gestión de turnos para mamografías en Neuquén - NoticiasNQN",
+        "source": "NoticiasNQN",
+        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/01/362979-realizaran-una-jornada-de-prevencion-y-gestion-de-turnos-para-mamografias-en-neuquen",
+        "date": "Tue, 01 Dec 2026 14:18:36 GMT",
+        "summary": "La actividad se llevará a cabo este miércoles 2 de diciembre en la Jefatura de Policía. Habrá una charla informativa y se facilitará el acceso a turnos para realizarse mamografías a través del mamógrafo móvil.",
+        "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2026/07/noticiasnqn/images/02/69/48/2694875_1410704768dcb1dca7d3c81477ac6a6546e6bd95f2272ae203cf646a7196e14b/lg.webp?_v=v3-245"
+      },
+      {
+        "title": "Neuquén mantiene el alerta amarillo por tormentas en el centro y norte de la provincia - NoticiasNQN",
+        "source": "NoticiasNQN",
+        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/01/362955-neuquen-mantiene-el-alerta-amarillo-por-tormentas-en-el-centro-y-norte-de-la-provincia",
+        "date": "Tue, 01 Dec 2026 13:04:03 GMT",
+        "summary": "Para este martes se esperan chaparrones y tormentas aisladas, con posibilidad de lluvias abundantes en cortos períodos, ocasional caída de granizo y ráfagas fuertes. Protección Civil advirtió por actividad eléctrica frecuente.",
+        "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2024/01/noticiasnqn/images/45/07/450733_ac0716317f058a366892eb7a9a1eb535beb0b14df1067b4e73045b144be409fc/lg.webp?_v=v3-245"
+      },
+      {
         "title": "Figueroa lidera la intención de voto en Neuquén y aventaja por 22 puntos al segundo - NoticiasNQN",
         "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/30/362898-figueroa-lidera-la-intencion-de-voto-en-neuquen-y-aventaja-por-22-puntos-al-segundo",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWkFIUmR5dlVrS1dqTkdWSXR3c1dNeDZ2bDA3SjREOVRWbHZXY0VXa2hQSGRrOUM3dHdUYXM2RTlJdVV3eFAzc051emI2Ml8tbDh1U1JhMTNXMUx1R2hVOE1oUUh0dDVoc2Z4c1JEd3JOSkYwaVFZOGc5WUVZbV9DR1V2S1ItbktRaF9xMWt5NHMwX2JacF9SSnVQcXdhSkdTN2VBTEtPZ25IYUlLRXEwLU1nVXZMVFN1c29sdHRReExmd3dObUlfVGsycE0tSXl2ZXd5STJybjLSAd4BQVVfeXFMT3JrTnNtcE5FMERUanhkejBuemNacENvNS12cFlERXZ5Y05jZWlhYXRtSWR6ZWRuZUFEMUVKVDlQTkh6MlJBS0RhVkUzV3YxOW5PZjFEWFBzSUFGSXBUSkpwc2VOYzJfSkNwUWtxUTYwbXd3eUU4NncyZlo0ZEhrYmZXT2hpS01mejRuQ1RwZ0xOWWNmT2hZc0RYX1JYdUJOV1NiSWRmWl9uS3VwSFlURUhjMnRVN1c2RllyN19rRFQyazlXcDdKTFprNDR1LUxzV3Y5Zi13cks2emFmeTRR?oc=5",
         "date": "Mon, 30 Nov 2026 22:56:12 GMT",
-        "summary": "El relevamiento también muestra que el 29% de los electores aún no definió su preferencia o no se inclina por ninguno de los candidatos, un segmento que podría resultar determinante de cara a las elecciones del 14 de febrero de 2027.",
+        "summary": "Figueroa lidera la intención de voto en Neuquén y aventaja por 22 puntos al segundo    NoticiasNQN",
         "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2026/11/noticiasnqn/images/02/88/36/2883616_6bd0f707f31c5f4cc28ca88119cbc681c2a70de0cedc2cea4188814d2115d1e1/lg.webp?_v=v3-245"
       },
       {
         "title": "Villa La Angostura lidera una inédita estrategia de promoción turística junto a San Martín y Neuquén capital - La Angostura Digital",
         "source": "La Angostura Digital",
-        "url": "https://www.laangosturadigital.com.ar/2026/11/30/villa-la-angostura-lidera-una-inedita-estrategia-de-promocion-turistica-junto-a-san-martin-y-neuquen-capital/",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTFk1dHlDcDJIY2dOZHV4aW13Q3lfRjVldlRVYU1fWXZIWE1fdGdoelRzdnJwZ1lDS2JWWGV4YWhJbnpkbmFkRE50QTh2WEUyTWpBc3h6SDJlLWdwVUI1Nlp3WXFCWWxnUldWZFdMRVp6bjVxSFlvbVVQZEJhOGFQVjJBcF9UM1J2clNfdTZyRDJyQjNhSzd3WHl0bWt3bUV5UHZla1NTWDM3RDVQY1dHZTFnMnh6SlU4NEZoajNNN1hyR292Wk5MRWVaTUFYV0Y0OTdDWEpmRUtIdGN5TS0wd0FlZkd2a29iaDVnTFpTYw?oc=5",
         "date": "Mon, 30 Nov 2026 22:15:00 GMT",
-        "summary": "La presentación se realizará el próximo miércoles 9 de diciembre en Buenos Aires, junto a Neuquén capital y con el acompañamiento del Gobierno provincial. La…",
+        "summary": "Villa La Angostura lidera una inédita estrategia de promoción turística junto a San Martín y Neuquén capital    La Angostura Digital",
         "image": "http://www.laangosturadigital.com.ar/wp-content/uploads/2026/11/suero-fehgra-26-no-efa68b9c-c181-4845-9190-5bdc3aa8058f.jpg"
+      },
+      {
+        "title": "Video: un ex diputado de Neuquén se dio vuelta con el kayak, casi se ahoga en un remolino y fue rescatado - Infobae",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/sociedad/2026/11/30/video-un-ex-diputado-de-neuquen-se-dio-vuelta-con-el-kayak-casi-se-ahoga-en-un-remolino-y-fue-rescatado/",
+        "date": "Mon, 30 Nov 2026 20:39:00 GMT",
+        "summary": "Se trata de Mariano Mansilla, que supo ser vicepresidente de la legislatura provincial, y participaba de una regata en el río Limay junto a otro compañero. “Tardé unos 15 segundos en salir, que me pareció una eternidad”, describió tras compartir las imágenes",
+        "image": "https://www.infobae.com/resizer/v2/BXQEVDLC25B57E7PXFOTVRY5EY.jpg?auth=02518a7c5fc55f27fe5c41aed38d897ec265c3db7e17b1bc75c65d500c30a89e&smart=true&width=1024&height=512&quality=85"
       },
       {
         "title": "Neuquén realizará testeos gratuitos de VIH y actividades de prevención en más de 25 espacios - NoticiasNQN",
         "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/30/362892-neuquen-realizara-testeos-gratuitos-de-vih-y-actividades-de-prevencion-en-mas-de-25-espacios",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOblRxT1VfYk1HTFZ6VUNlSnpabEZWQmFzOFozYWZYRmcxNmFCN1QyUG9pajhYZ2NlUENNZU51YnczLVlXaDFkWk9UV0hoX0ItekRNcE1JcjlFTll1aU9GWkx6UHVqZlRYNk95WGlxM2RPUkNiWC1kR21EdU1ydVFIQlIwaVRRNEU4cGZhVjZObENfWDVjLVRZNWc3Q3JZOGdEMlJldWFKMk9PbFlUa3hCMFE5d2JGbVYxWmxiYnFETkJ2elVfRjJRcVhjVnZUeUVjSWdMTGl0aWFlNER3QmNVa1pwZ07SAeoBQVVfeXFMTlBsTk1EbVhUYW9YM2hSNjQzQk5PSDVWMnNqMWFPbTJvV3pxWFVEcGc5VTZtRFhRcW1kY3RSNUZ3cVFULU5TTlZHUVRTSFF3UDVtOHpWU1BhSTZ5TUt1WmRhZjBjTl96UWhLY2o3RjVwd0NBNmJ0ZTdJZU9fdVFSX3ZYSEk3cHp5TUFscC1nV0pXS3VMTGxiblVYbGp2cEpJYVIyQmFiVnk0OUpNOWR1Q2phMXdiV0hJRGRtU0hXVGREWHdCQTFlLUJwbEM4Tzg5cVhfU1VPMWVVendzUVdMbWRrMUhXNHgtX0pB?oc=5",
         "date": "Mon, 30 Nov 2026 20:39:00 GMT",
-        "summary": "La jornada se desarrollará este 1 de diciembre en distintos puntos de la provincia, con pruebas rápidas, consejería, vacunación y asesoramiento sobre profilaxis pre y post exposición. En la capital, la actividad central será en la UNCo, de 10 a 14.",
+        "summary": "Neuquén realizará testeos gratuitos de VIH y actividades de prevención en más de 25 espacios    NoticiasNQN",
         "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2024/05/noticiasnqn/images/77/45/774581_d4ddb05ae91491a82a0c2c1ccf4e49ac8594af4b0e10349433721a22705f559e/lg.webp?_v=v3-245"
       },
       {
         "title": "La diferencia entre un Estado que se retira y una provincia que abre oportunidades - Diario 7 lagos",
         "source": "Diario 7 lagos",
-        "url": "https://www.diario7lagos.com.ar/noticias/2026/11/30/81204-la-diferencia-entre-un-estado-que-se-retira-y-una-provincia-que-abre-oportunidades",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZXpnS1VTbEI1Q1FidVBuYWx6eVJJYncyTzQ4T2Q2N0FxTlBDVGlWTzNyYUZjWVhzM1E0dG5SQ3VoeGxiMFhZUUNmRnlTay13Q1AzckpQQU5vRk1FRDR1aUNhVDdpUnZCLWlxdW9VaVJaWnIwcVBJZVhGN05oZDZUaHlhQ2YyZjBGcFpUUkJhbUFtS0J2cFBzOUdhbWwzSDNaOEhlQVhGOFZrYlZWaEg0cVdqTGVrM19Wd0lFVmVEdGR3emJsZDJCd2UtUVhWYVowZ2lZWV9iNNIB3AFBVV95cUxOU3k4bEhxYllpa3R6NWpEVElMZWFBRjdzMHFKTkRQUV9BWkc3ODd3dURwN09PSnRjSG8tSGdVZ2lRSksxeTBnNGxTaEZtVUcxS3ZhUzFGSi1xQzFnaks3UWZQMUc0QXBmUWRMMThBazAxS2xTNFZVdkRTblpBUVd6QTRKZnFzZVhSTGxGV3hWZXlwOXJrbHNHN0VTemlMZlZxR29sUWl0MFM3ZDIyd3RtTUFlTTZaaWZIcEpGczNuN3V1aWFnazAxRmdjQXdlalZGdExxUVlzWEZDd19x?oc=5",
         "date": "Mon, 30 Nov 2026 16:01:56 GMT",
-        "summary": "Mientras el Gobierno nacional desarmó las principales herramientas públicas de acceso a la vivienda y dejó el financiamiento librado a las posibilidades del mercado, Neuquén decidió utilizar sus recursos para otorgar créditos, entregar tierras con servicios y construir una política habitacional que alcanza a miles de familias. La discusión no es cu",
+        "summary": "La diferencia entre un Estado que se retira y una provincia que abre oportunidades    Diario 7 lagos",
         "image": "https://cdn4.diario7lagos.com.ar/s4/2026/11/30/diario7lagos/images/29/82/298251_71293329c30e9aa3bee8b1a71c69719872a8221d489e3b925e96c1e1ef6a0ebe/lg.webp?_v=v3-28"
-      },
-      {
-        "title": "Neuquén Habita: ya hay 1.000 créditos adjudicados y otras 1.300 solicitudes preaprobadas - Diario 7 lagos",
-        "source": "Diario 7 lagos",
-        "url": "https://www.diario7lagos.com.ar/noticias/2026/11/30/81198-neuquen-habita-ya-hay-1000-creditos-adjudicados-y-otras-1300-solicitudes-preaprobadas",
-        "date": "Mon, 30 Nov 2026 15:56:03 GMT",
-        "summary": "Desde la apertura de las inscripciones, en agosto, se registraron más de 4.220 personas. El programa también contempla la construcción de viviendas, lotes con servicios y regularización dominial.",
-        "image": "https://cdn4.diario7lagos.com.ar/s4/2026/11/30/diario7lagos/images/29/82/298247_5071cd9cd800933f101e79fec4a90ea39e2482461175ac10b26c0fd4b4b56e28/lg.webp?_v=v3-28"
-      },
-      {
-        "title": "Neuquén Impulsa: habrá nuevos créditos y anuncios para fortalecer a las pymes - Diario 7 lagos",
-        "source": "Diario 7 lagos",
-        "url": "https://www.diario7lagos.com.ar/noticias/2026/11/30/81195-neuquen-impulsa-habra-nuevos-creditos-y-anuncios-para-fortalecer-a-las-pymes",
-        "date": "Mon, 30 Nov 2026 15:51:02 GMT",
-        "summary": "Representantes de cinco empresas locales expondrán cómo utilizaron el programa Más Pymes, Más Futuro para financiar inversiones y ampliar sus actividades.",
-        "image": "https://cdn4.diario7lagos.com.ar/s4/2026/11/30/diario7lagos/images/29/82/298244_4fa32718223cab6392c5f790f3336ee20e4e946668cf2afc4299b462b812caca/lg.webp?_v=v3-28"
-      },
-      {
-        "title": "Confirman un caso de sarampión en Neuquén tras un viaje a México - Diario Crónica",
-        "source": "Diario Crónica",
-        "url": "https://www.diariocronica.com.ar/noticias/2026/11/30/180876-confirman-un-caso-de-sarampion-en-neuquen-tras-un-viaje-a-mexico",
-        "date": "Mon, 30 Nov 2026 15:47:12 GMT",
-        "summary": "Salud confirma un caso de sarampión en Neuquén. Se trata de un hombre de 51 años que regresó de México y no contaba con vacunación. Autoridades activaron protocolos de bloqueo y seguimiento de contactos.",
-        "image": "https://diariocronica-s3.cdn.net.ar/s3i233/2026/11/diariocronica/images/02/88/29/2882991_758e4cf71dd055329745dbbf7a96c0dd6fdf51ecb22f365cc01cbf187ce3353f/lg.webp?_v=v3-186"
-      },
-      {
-        "title": "El Registro de Adopción de Neuquén participó de un encuentro nacional de registros - NoticiasNQN",
-        "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/11/30/362832-el-registro-de-adopcion-de-neuquen-participo-de-un-encuentro-nacional-de-registros",
-        "date": "Mon, 30 Nov 2026 14:36:03 GMT",
-        "summary": "Representantes del RUA provincial asistieron a la 32ª sesión del Consejo Consultivo de la Dirección Nacional de Aspirantes a Guarda con Fines Adoptivos, realizada en Buenos Aires.",
-        "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2026/11/noticiasnqn/images/02/88/28/2882869_a814a8355b21667d2c67d4ccf6b14631eeea8c180c5dff16f68a6b7e2606b430/lg.webp?_v=v3-245"
       }
     ],
     "argentina": [
       {
-        "title": "Javier Milei y sus medidas, EN VIVO: \"No se dejen psicopatear por los kukas\", una por una todas las frases del Presidente - Clarín",
-        "source": "Clarín",
-        "url": "https://www.clarin.com/politica/javier-milei-medidas-vivo-gano-libertad-perdio-socialismo-mensaje-presidente-triunfo-pp-espana_0_5KA0Eyd8Rw.html",
-        "date": "Tue, 01 Dec 2026 02:47:31 GMT",
-        "summary": "Javier Milei y sus medidas, EN VIVO: \"No se dejen psicopatear por los kukas\", una por una todas las frases del Presidente    Clarín    Javier Milei EN VIVO: anuncios y medidas del Gobierno minuto a minuto del 30 de noviembre de 2026    Corrientes Hoy    Javier Milei y sus medidas, EN VIVO: “No solo me voy a presentar, sino que voy a ser reelecto”, ",
-        "image": "https://www.clarin.com/img/2026/12/01/9hvRmpcKu_2000x1500__1.jpg"
-      },
-      {
-        "title": "Milei y el lanzamiento de su libro como pretexto para comenzar la campaña electoral - Página|12",
-        "source": "Página|12",
-        "url": "https://www.pagina12.com.ar/2026/12/01/milei-y-el-lanzamiento-de-su-libro-como-pretexto-para-comenzar-la-campana-electoral/",
-        "date": "Tue, 01 Dec 2026 01:21:07 GMT",
-        "summary": "Milei y el lanzamiento de su libro como pretexto para comenzar la campaña electoral    Página|12    \"Prepárense para lo que viene\": Milei defendió su reelección y le hizo un desplante a su primer jefe de Gabinete y a su primera canciller    Clarín    Milei ninguneó a su primer jefe de Gabinete y a su primera canciller y habló de la reelección en la",
-        "image": "https://www.pagina12.com.ar/resizer/v2/GNJDXKDK2BAEXOKPSXNQUIG42A.jpg?smart=true&auth=c463c0b71429e2d79d03ade31f80450fea5c27c72fd6e6acd5c7916e1d3f37ff&width=1200&height=630"
-      },
-      {
-        "title": "Rodríguez Larreta se mostró abierto al diálogo con Cristina Kirchner: \"No tendría problema con ella ni con nadie\" - Clarín",
-        "source": "Clarín",
-        "url": "https://www.clarin.com/politica/rodriguez-larreta-mostro-abierto-dialogo-cristina-kirchner-problema-nadie_0_mOrJ3721lA.html",
-        "date": "Tue, 01 Dec 2026 00:35:58 GMT",
-        "summary": "Rodríguez Larreta se mostró abierto al diálogo con Cristina Kirchner: \"No tendría problema con ella ni con nadie\"    Clarín    Cambio de relato: Larreta dijo que podría juntarse con Cristina Kirchner    Revista Noticias    Elecciones 2027: Horacio Rodríguez Larreta le abrió la puerta a un acuerdo con el kirchnerismo    Letra P    Larreta no descart",
-        "image": "https://www.clarin.com/img/2019/05/01/UsizXsxc3_1256x620__1.jpg"
-      },
-      {
-        "title": "Grossi cayó al cuarto puesto en la carrera para ser jefe de la ONU, que sigue liderando Grynspan - La Nación",
+        "title": "Javier Milei y sus medidas, EN VIVO: “A la inflación la vamos a exterminar”, prometió el Presidente - La Nación",
         "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/estados-unidos/grossi-cayo-al-cuarto-puesto-en-la-carrera-para-ser-jefe-de-la-onu-que-sigue-liderando-grynspan-nid30112026/",
-        "date": "Tue, 01 Dec 2026 00:23:00 GMT",
-        "summary": "Grossi cayó al cuarto puesto en la carrera para ser jefe de la ONU, que sigue liderando Grynspan    La Nación    El Consejo de Seguridad fracasó en designar al próximo Secretario General de la ONU: Grynspan se mantiene como la candidata excluyente    Infobae    Tras una décima votación en la ONU, Rafael Grossi pierde terreno y ahora lo superan tres",
-        "image": "https://www.lanacion.com.ar/resizer/v2/el-director-general-del-oiea-y-candidato-a-XYIFZXQYW5GQTMJQYCTID36RKE.JPG?auth=449f8a7178a789fcb4bd4186155379734fbba5a6ab0f7d4f917ea7caa1bebc3a&width=1200&height=800&quality=70&smart=true"
+        "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-se-refirio-a-las-elecciones-2027-y-aseguro-que-voy-nid01122026/",
+        "date": "Wed, 02 Dec 2026 00:35:00 GMT",
+        "summary": "Javier Milei y sus medidas, EN VIVO: “A la inflación la vamos a exterminar”, prometió el Presidente    La Nación    Javier Milei y sus medidas, EN VIVO: \"No se dejen psicopatear por los kukas\", una por una todas las frases del Presidente    Clarin.com    Javier Milei EN VIVO: anuncios y medidas del Gobierno minuto a minuto del 1 de diciembre de 202",
+        "image": "https://www.lanacion.com.ar/resizer/v2/el-presidente-javier-4RPYAET3NVCDFGJYHUD4KTQQIA.jpg?auth=543432026238f5588c8fc7532ca34a4b12136b46f0ba1858ad7829fffa58340c&width=1200&height=675&quality=70&smart=true"
       },
       {
-        "title": "La pelea de Boca y Rosario Central por el día de la semifinal del Clausura - Olé",
+        "title": "Murió a los 96 años Warren Buffett, el legendario gurú de las inversiones que creó un imperio financiero - La Nación",
+        "source": "La Nación",
+        "url": "https://www.lanacion.com.ar/el-mundo/murio-a-los-96-anos-warren-buffett-el-legendario-guru-de-las-inversores-nid01122026/",
+        "date": "Tue, 01 Dec 2026 23:44:00 GMT",
+        "summary": "Murió a los 96 años Warren Buffett, el legendario gurú de las inversiones que creó un imperio financiero    La Nación    Los 11 consejos de Warren Buffet para las finanzas y la vida: la emotiva carta que escribió el magnate antes de dejar su empresa    Infobae    Murió Warren Buffett, el multimillonario que revolucionó el mundo de las inversiones  ",
+        "image": "https://www.lanacion.com.ar/resizer/v2/warren-QIKKQVHFEBEFDMQWUUQKT2BUTY.jpg?auth=2fa48eb5ae2d1dc15d0abaf3e6283bf7ecd6e26340423382a1ab5e29d15d8d9b&width=1200&height=800&quality=70&smart=true"
+      },
+      {
+        "title": "Diego Kravetz renunció a la SIDE y anunció que quiere ser candidato en Lanús: “Vamos a devolver el orden a los vecinos” - La Nación",
+        "source": "La Nación",
+        "url": "https://www.lanacion.com.ar/politica/diego-kravetz-renuncio-a-la-side-para-irse-al-municipio-de-lanus-nid01122026/",
+        "date": "Tue, 01 Dec 2026 23:31:00 GMT",
+        "summary": "Diego Kravetz renunció a la SIDE y anunció que quiere ser candidato en Lanús: “Vamos a devolver el orden a los vecinos”    La Nación    Diego Kravetz renunció a la SIDE y lanzó su campaña como candidato a intendente de Lanús    Infobae    En Lanús, La Libertad Avanza pone paños fríos a la candidatura de Diego Kravetz    Página|12    Kravetz renunci",
+        "image": "https://www.lanacion.com.ar/resizer/v2/diego-5SVK67G2M5DQVJF3PHSXMR7D5Y.JPG?auth=a426a5edebd06814bbfcc29f0c3be4111415474ad6184c3162c492c7aa2beef4&width=1200&height=800&quality=70&smart=true"
+      },
+      {
+        "title": "Días, horarios y árbitros confirmados para las semifinales del Clausura: ¿cuándo se juegan? - Olé",
         "source": "Olé",
-        "url": "https://www.ole.com.ar/futbol-primera/boca-rosariocentral-torneoclausura-gigantedearroyito-juanromanriquelme-gonzalobelloso-afa-semifinal_0_HkE8pw2BU2.html",
-        "date": "Tue, 01 Dec 2026 00:13:39 GMT",
-        "summary": "La pelea de Boca y Rosario Central por el día de la semifinal del Clausura    Olé    ¿Cuándo se juega? El tire y afloje entre Rosario Central y Boca por la fecha de la semifinal    ESPN Argentina    Por qué todavía no se definió el fixture de las semifinales del Clausura    TyC Sports    Por qué no se anuncian el día y la hora de las semifinales de",
-        "image": "https://www.ole.com.ar/images/2026/12/01/crDtakhd5_2000x1500__1.jpg"
+        "url": "https://www.ole.com.ar/futbol-primera/oficial-dias-horarios-semifinales-clausura-river-independiente-rosario-central-boca-domingo-liga-profesional_0_UdpMY9969c.html",
+        "date": "Tue, 01 Dec 2026 23:19:04 GMT",
+        "summary": "Días, horarios y árbitros confirmados para las semifinales del Clausura: ¿cuándo se juegan?    Olé    Semifinales con agenda    Liga Profesional de Fútbol    Semifinales del Torneo Clausura: día y horario de los cruces    Página|12    \"Somos respetuosos y queremos que nos respeten\": la advertencia de Belloso por el pedido de Boca    TyC Sports    L",
+        "image": "https://www.ole.com.ar/images/2026/12/01/oW22zfOM1_2000x1500__1.jpg"
       },
       {
-        "title": "Qué dijo Julieta Prandi sobre la supuesta reconciliación de Emanuel Ortega y Ana Paula Dutil - TN",
-        "source": "TN",
-        "url": "https://tn.com.ar/show/famosos/2026/11/30/julieta-prandi-hablo-sobre-la-supuesta-reconciliacion-de-emanuel-ortega-y-ana-paula-dutil-no-me-sorprende-para-nada/",
-        "date": "Mon, 30 Nov 2026 23:49:58 GMT",
-        "summary": "Qué dijo Julieta Prandi sobre la supuesta reconciliación de Emanuel Ortega y Ana Paula Dutil    TN    La filosa respuesta de Julieta Prandi tras los posteos de Emanuel Ortega y Ana Paula Dutil: \"Nada me sorprende\"    A24.com    Ana Paula Dutil desmintió los rumores de reconciliación con Emanuel Ortega: \"Vamos a ser familia toda la vida\"    Infobae ",
-        "image": "https://tn.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F1-14-d67b9ad06a9b1796080230665-1796082196.jpg?auth=a9098a88094ae2c4230d89c5affeeaf11557f783cb6fe480b09bc97b3ef5944c&width=1023"
+        "title": "Mercado Pago funcionará como banco en la Argentina - La Nación",
+        "source": "La Nación",
+        "url": "https://www.lanacion.com.ar/economia/mercado-libre-sera-banco-en-la-argentina-nid01122026/",
+        "date": "Tue, 01 Dec 2026 23:02:00 GMT",
+        "summary": "Mercado Pago funcionará como banco en la Argentina    La Nación    Mercado Pago obtuvo la licencia del BCRA y se prepara para operar como banco: qué deben saber los usuarios    Infobae    Mercado Pago ya es un banco digital: podrá pagar sueldos y jubilaciones    Clarin.com    El Banco Central otorgó la licencia bancaria a Mercado Pago: qué nuevos s",
+        "image": "https://www.lanacion.com.ar/resizer/v2/de-la-serna-mercado-XXLMXL2U2NB2BOMSSM5FBO7JHY.jpg?auth=7679ca004bdacee7a2aba528f66523bee95908590678284d425f544179a3c7c8&width=1200&height=800&quality=70&smart=true"
       },
       {
-        "title": "Super Mario 3D World + Bowser’s Fury recibe Ports de PC con 8K, 240, HDR, Ultrawide, FSR, Mods y Coop Online – Guía y Video - PC Master Race Latinoamérica",
-        "source": "PC Master Race Latinoamérica",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16dlVhUkhZbGxqbHhMVmFtQ3lKTWo0dzhJbjMyT0NXY3hQVUI1OVdKQ2kxcE96MjI0QU9mTmltNnF6OUNnUk5VZnlNZmNtcTVCSlJ0R1FQc05nRVpGY1FiS2IyRG9xSU1oc2xNRU5maHhVaEptbzExVjVUNHRvdw?oc=5",
-        "date": "Mon, 30 Nov 2026 23:32:24 GMT",
-        "summary": "Super Mario 3D World + Bowser’s Fury recibe Ports de PC con 8K, 240, HDR, Ultrawide, FSR, Mods y Coop Online – Guía y Video    PC Master Race Latinoamérica"
-      },
-      {
-        "title": "La Municipalidad realizará testeos por el Día Mundial de Respuesta Integral al VIH-Sida - Rosario3",
+        "title": "VIH y sífilis en Rosario: \"El preservativo ya casi no se conoce\" - Rosario3",
         "source": "Rosario3",
-        "url": "https://www.rosario3.com/informaciongeneral/la-municipalidad-realizara-testeos-por-el-dia-mundial-de-respuesta-integral-al-vih-sida-20261130-0064.html",
-        "date": "Mon, 30 Nov 2026 23:00:00 GMT",
-        "summary": "La Municipalidad realizará testeos por el Día Mundial de Respuesta Integral al VIH-Sida    Rosario3    Día Mundial del VIH: la Ciudad impulsa actividades de prevención y testeo en hospitales y centros de salud    Buenos Aires Ciudad    Día Mundial del VIH: una jornada para promover la prevención y el diagnóstico temprano    La Nueva Radio Suárez   ",
-        "image": "https://www.rosario3.com/__export/1796078940135/sites/rosario3/img/2026/11/30/testeos.jpg_1825222467.jpg"
+        "url": "https://www.rosario3.com/informaciongeneral/vih-y-sifilis-en-rosario--el-preservativo-ya-casi-no-se-conoce-20261201-0008.html",
+        "date": "Tue, 01 Dec 2026 22:55:44 GMT",
+        "summary": "VIH y sífilis en Rosario: \"El preservativo ya casi no se conoce\"    Rosario3    1° de Diciembre: Día Mundial de Respuesta al VIH    Provincia de Buenos Aires |    Información, prevención y acceso a la salud para derribar prejuicios    Unión de Educadores de la Provincia de Córdoba    El Hospital realizará testeos rápidos en el marco del Día Mundial",
+        "image": "https://www.rosario3.com/__export/1796123577672/sites/rosario3/img/2026/12/01/sida.jpg_928314581.jpg"
+      },
+      {
+        "title": "Mauricio Macri presentó su documental, se mostró con Karina Milei y Patricia Bullrich y dejó un guiño electoral: \"No podemos volver atrás\" - Clarin.com",
+        "source": "Clarin.com",
+        "url": "https://www.clarin.com/politica/mauricio-macri-presenta-documental-muestra-patricia-bullrich-volvio-pedirle-gobierno-medidas-quirurgicas_0_nnQO4H7yek.html",
+        "date": "Tue, 01 Dec 2026 22:50:47 GMT",
+        "summary": "Mauricio Macri presentó su documental, se mostró con Karina Milei y Patricia Bullrich y dejó un guiño electoral: \"No podemos volver atrás\"    Clarin.com    El show de Macri tendrá platea libertaria    Página|12    La foto del reencuentro de Mauricio Macri y Patricia Bullrich en el estreno del documental sobre la gestión de Cambiemos    Infobae    L",
+        "image": "https://www.clarin.com/img/2026/12/01/cL_sRvJFH_2000x1500__1.jpg"
+      },
+      {
+        "title": "El BCRA salió a evitar un nuevo apretón de liquidez y la city se pregunta qué pasará con las tasas en diciembre - Ambito",
+        "source": "Ambito",
+        "url": "https://www.ambito.com/finanzas/el-bcra-salio-evitar-un-nuevo-apreton-liquidez-y-la-city-se-pregunta-que-pasara-las-tasas-diciembre-n6351328",
+        "date": "Tue, 01 Dec 2026 22:32:00 GMT",
+        "summary": "Con el motivo de evitar una disparada en las tasas cortas, el BCRA intervino para inyectar liquidez. Pese a ello, en las ruedas de pases siguió retirando pesos de circulación.",
+        "image": "https://media.ambito.com/p/0789bb801b6ac01406eba74d14ad49db/adjuntos/239/imagenes/041/907/0041907136/pesos-salarios-inflacion-paritarias.jpg"
       }
     ],
     "sports_local": [],
     "sports_region": [
+      {
+        "title": "La Asociación de Árbitros de Fútbol de Río Negro cerró el año con 17 nuevos egresados - Diario Río Negro",
+        "source": "Diario Río Negro",
+        "url": "https://www.rionegro.com.ar/deportes/la-asociacion-de-arbitros-de-futbol-de-rio-negro-cerro-el-ano-con-17-nuevos-egresados-4821847/",
+        "date": "Tue, 01 Dec 2026 22:08:31 GMT",
+        "summary": "La entidad cerró el 2026 con la entrega de nuevos certificados a 17 árbitras y árbitros, mientras se prepara para iniciar la Pretemporada 2027. Los detalles.",
+        "image": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/6c1da56a-406d-4509-ac31-a835ae3de153.jpg?w=1200&h=630&crop=1&resize=1200,630"
+      },
+      {
+        "title": "Fútbol: El Municipio de Trenque Lauquen realizó un reconociento al seleccionado sub 15 Los Rojitos, campeones invicto de la zona Sur y tercero en el nacional de Neuquén - Deportelauquen",
+        "source": "Deportelauquen",
+        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOc1lWd0dzaHBYVmFZcEVjWkVBZ1Z3V2ZYOVNINUlUQ3dIa1lkaWFwR0wyQ3dLa2pLRDFCUWdpRk5DQ2pYc0tsQlROM2c4VWdJcEQtRkdNRE5aTnJKSFMySkxKQnpBMVZqU1FmeElCUkZfZ2diUzZ3UDFnSVd1OGpFRnJNS21xVDgtRXZBckVWUGVid3hQSHNBbWdoMHhvRm9hNXNmQkNDRzUzMUNMRXUxbGNLX29qeTlRbGJHdDNmMnNQME0yZG1Xc3VIandGYWhEOVRvdVAwb0ZfOU5EQS1WdGJadVZqRDdUU2M2cncyRDhrTGczbzFWM1ZNQXN1Zmo3eEk1ekdVUkw1b01DYW5uTkIxRW96dndTR0prcnhVd0ZWdmJ4b3JGODFn0gGqAkFVX3lxTE5zWVZ3R3NocFhWYVlwRWNaRUFnVndXZlg5U0g1SVRDd0hrWWRpYXBHTDJDd0traktEMUJRZ2lGTkNDalhzS2xCVE4zZzhVZ0lwRC1GR01ETlpOckpIUzJKTEpCekExVmpTUWZ4SUJSRl9nZ2JTNndQMWdJV3U4akVGck1LbXFUOC1FdkFyRVZQZWJ3eFBIc0FtZ2gweG9Gb2E1c2ZCQ0NHNTMxQ0xFdTFsY0tfb2p5OVFsYkd0M2Yyc1AwTTJkbVdzdUhqd0ZhaEQ5VG91UDBvRl85TkRBLVZ0Ylp1VmpEN1RTYzZydzJEOGtMZzNvMVYzVk1Bc3Vmajd4STV6R1VSTDVvTUNhbm5OQjFFb3p2d1NHSmtyeFV3RlZ2YnhvckY4MWc?oc=5",
+        "date": "Tue, 01 Dec 2026 15:17:35 GMT",
+        "summary": "Fútbol: El Municipio de Trenque Lauquen realizó un reconociento al seleccionado sub 15 Los Rojitos, campeones invicto de la zona Sur y tercero en el nacional de Neuquén    Deportelauquen"
+      },
       {
         "title": "Federal A: Cipolletti y Olimpo buscarán el segundo ascenso - Diario La Opinión de Rafaela",
         "source": "Diario La Opinión de Rafaela",
@@ -227,141 +245,116 @@
         "date": "Mon, 30 Nov 2026 01:05:44 GMT",
         "summary": "El elenco bahiense ganó 1 a 0 con gol de Joaquín Susvielles y se impuso por 3 a 2 en el global.",
         "image": "https://www.rionegro.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-21.44.56-1.jpeg?w=1200&h=630&crop=1&resize=1200,630"
-      },
-      {
-        "title": "Cipolletti goleó 4-0 a Sarmiento de La Banda y está en la final de la Reválida del Federal A - Cipo360",
-        "source": "Cipo360",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONTI5U0V4TURHZ1gySnA2ZV9JcHV2amFIQ2h3dUw0Z1g0X1dmQ0Q1MTJ3NThkdVFMcC1UNzNpXzdXWDlMbWVYcHlla09pMnljVEFuTVZKMW5XVWg2Wk82WWF1NS1RUU1JSVFVWXFEWm5PT3d3TGotLS1VRWtfMnJBVC1HWUlFLVVfSXltaFdSQ2VyeG1LeEIzZUJ4RTZtMzk4TFJjZkRjQzRvRWxYVTZOaW1kbHVfakFWZ2FsMmNvcGJwTFJZcmNTRXFEOGEweWFfalRXSTVtMWNfM1NfUy05bGp4QdIB4wFBVV95cUxONTI5U0V4TURHZ1gySnA2ZV9JcHV2amFIQ2h3dUw0Z1g0X1dmQ0Q1MTJ3NThkdVFMcC1UNzNpXzdXWDlMbWVYcHlla09pMnljVEFuTVZKMW5XVWg2Wk82WWF1NS1RUU1JSVFVWXFEWm5PT3d3TGotLS1VRWtfMnJBVC1HWUlFLVVfSXltaFdSQ2VyeG1LeEIzZUJ4RTZtMzk4TFJjZkRjQzRvRWxYVTZOaW1kbHVfakFWZ2FsMmNvcGJwTFJZcmNTRXFEOGEweWFfalRXSTVtMWNfM1NfUy05bGp4QQ?oc=5",
-        "date": "Sun, 29 Nov 2026 23:18:43 GMT",
-        "summary": "Cipolletti goleó 4-0 a Sarmiento de La Banda y está en la final de la Reválida del Federal A    Cipo360"
-      },
-      {
-        "title": "Cipolletti goleó a Sarmiento y jugará con Olimpo la final del Federal A - La Brújula 24",
-        "source": "La Brújula 24",
-        "url": "https://www.labrujula24.com/notas/2026/11/29/cipolletti-goleo-a-sarmiento-y-espera-por-olimpo-o-douglas-haig-en-la-final-del-federal-a-n533293/",
-        "date": "Sun, 29 Nov 2026 23:10:14 GMT",
-        "summary": "El conjunto rionegrino se impuso por 4 a 0 en La Visera de Cemento, con goles de dos exjugadores de Villa Mitre, y quedó a un paso del ascenso a la Primera Nacional.",
-        "image": "https://www.labrujula24.com/wp-content/uploads/2026/11/Cipolletti-Semis-Federal-A-VUELTA-Cipolletti-vs-Sarmiento-de-La-Banda-Oscar-Livera-1-copia.webp"
-      },
-      {
-        "title": "U 14 FEMENINO DE FÚTBOL: RÍO NEGRO DEFINE ESTA TARDE LA SERIE CON DURAZNO - Río Negro Ahora",
-        "source": "Río Negro Ahora",
-        "url": "https://rionegroahora.com/2026/11/29/u-14-femenino-de-futbol-rio-negro-define-esta-tarde-la-serie-con-durazno/",
-        "date": "Sun, 29 Nov 2026 12:55:57 GMT",
-        "summary": "Sede (Tarariras) La albiceleste ayer empató con Paysandú 0/0 y por penales ganó 4/1 clasificando, y se prepara para definir esta tarde antes Duraz",
-        "image": "https://rionegroahora.com/wp-content/uploads/2026/11/53842110-cba3-4a6a-a7bd-90a0173d95f9-scaled.jpeg"
       }
     ],
     "sports_argentina": [
       {
-        "title": "Copa Argentina: confirmaron la venta presencial de entradas para los hinchas de Boca en Santiago del Estero - Info del Estero",
-        "source": "Info del Estero",
-        "url": "https://infodelestero.com/2026/11/30/copa-argentina-confirmaron-la-venta-presencial-de-entradas-para-los-hinchas-de-boca-en-santiago",
-        "date": "Tue, 01 Dec 2026 04:07:30 GMT",
-        "summary": "La venta se realizará este martes 1 de diciembre, de 12 a 20, en la boletería Norte del Estadio Único Madre de Ciudades. No será necesario ser socio del club para adquirir los tickets.",
-        "image": "https://cdn.sanity.io/images/wp253i6j/production/fd4ac4c2ff4a0d31c19f5ecc0f6a63c4edcf6f64-764x401.jpg?w=1200&h=630"
-      },
-      {
-        "title": "Liga Argentina de Básquet: se jugaron dos partidos por el grupo de Regatas - Diario El Norte - San Nicolás",
-        "source": "Diario El Norte - San Nicolás",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd19HUWlZZ3JGMGRlOElkVjdDcldRWEtBczhmdGk1NzN3YUtOZVRneGw0U2E5T0FyblNkUXRSMl9IaFJIbFRzemlaMGcteVRER2JYTG1NUms1V2tvSGwyblJKVGJOdUxJS0RhdkdKNTJLVDJfNFA4Ump2Wm5XU0xwSFdzVHBTbzY3a0F4X1ZSR1l2Mzh1UzIwUnpRcFdZM01LN2RiSjBR?oc=5",
-        "date": "Tue, 01 Dec 2026 02:40:44 GMT",
-        "summary": "Liga Argentina de Básquet: se jugaron dos partidos por el grupo de Regatas    Diario El Norte - San Nicolás"
-      },
-      {
-        "title": "Miami organizará el All-Star 2028 de la NBA - TyC Sports",
-        "source": "TyC Sports",
-        "url": "https://www.tycsports.com/estados-unidos/nba/miami-organizara-el-all-star-2028-de-la-nba-id773641.html",
-        "date": "Tue, 01 Dec 2026 01:55:14 GMT",
-        "summary": "La ciudad floridense recibirá el evento en febrero durante la próxima temporada. Este año será en Phoenix",
-        "image": "https://media.tycsports.com/files/2026/11/30/1008682/miami-all-star-2027_862x485.webp"
-      },
-      {
-        "title": "Argentina: Una causa noble, 17 historias, las hilvana el fútbol - Prensa Latina",
-        "source": "Prensa Latina",
-        "url": "https://www.prensa-latina.cu/2026/11/30/argentina-una-causa-noble-17-historias-las-hilvana-el-futbol/",
-        "date": "Tue, 01 Dec 2026 01:54:00 GMT",
-        "summary": "Buenos Aires, 30 nov (Prensa Latina) El libro Vos que tenés labia, contáme una historia, recoge 17 relatos sobre fútbol de igual número de escritores que los motiva una noble causa: ayudar al Hospital Pediátrico Dr. Garrahan, afectado hoy por un duro recorte presupuestario y salarial.",
-        "image": "https://www.prensa-latina.cu/wp-content/uploads/2026/11/Presentacion-del-libro-Vos-que-t-1.jpg"
+        "title": "El Club Atlético 9 de Julio cierra una exitosa temporada de Hockey - Cadena Nueve - Diario Digital",
+        "source": "Cadena Nueve - Diario Digital",
+        "url": "https://www.cadenanueve.com/2026/12/01/el-club-atletico-9-de-julio-cierra-una-exitosa-temporada-de-hockey/",
+        "date": "Wed, 02 Dec 2026 00:10:30 GMT",
+        "summary": "La temporada 2026 de Hockey está llegando a su fin y el balance para el Club Atlético 9 de Julio es altamente positivo. Fue un año de intensa actividad, especialmente para las categorías formativas, que participaron de los distintos certámenes organizados por la Asociación, los Juegos Bonaerenses y los Campeonatos Regionales de Clubes (CRC) de...",
+        "image": "https://www.cadenanueve.com/wp-content/uploads/2026/12/HOCKEY-1.png"
       },
       {
         "title": "Resultados de Fútbol - ESPN Argentina",
         "source": "ESPN Argentina",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IOGFIbm1HMkdINnktZFFQRUJFQXZYM2tfMURjNUlnZ1l6enZHakxmdWRWaFVKc1RRYXBQSF90di1VMVRkYlE1N0ZIZWFVZExpTmhieTYyTmNnNDlpTWp2bWcyWFMyTENk?oc=5",
-        "date": "Tue, 01 Dec 2026 01:48:30 GMT",
+        "date": "Tue, 01 Dec 2026 23:20:05 GMT",
         "summary": "Resultados de Fútbol    ESPN Argentina"
       },
       {
-        "title": "El equipo chacarero que volvió a hacer historia en el hockey local - Diario Inforama - Catamarca",
-        "source": "Diario Inforama - Catamarca",
-        "url": "https://inforama.com.ar/deportes/2026/11/30/no-te-podes-quedar-afuerael-equipo-chacarero-que-volvio-a-hacer-historia-en-el-hockey-local/",
-        "date": "Tue, 01 Dec 2026 01:46:50 GMT",
-        "summary": "El equipo chacarero que volvió a hacer historia en el hockey local    Diario Inforama - Catamarca",
-        "image": "https://inforama.com.ar/wp-content/uploads/2026/11/FB_IMG_1796087645274.jpg"
+        "title": "Jorge Valdano: \"Si aparece otro Messi o Maradona en Argentina, sería injusto para el resto\" - Cadena 3 Argentina",
+        "source": "Cadena 3 Argentina",
+        "url": "https://www.cadena3.com/noticia/la-argentina-hoy/jorge-valdano-si-aparece-otro-messi-o-maradona-en-argentina-seria-injusto-para-el-resto_618226",
+        "date": "Tue, 01 Dec 2026 23:14:24 GMT",
+        "summary": "El exfutbolista, campeón del mundo en el 86 y símbolo de Real Madrid, recibió a Cadena 3 en España y analizó diversas aristas del fútbol contemporáneo.",
+        "image": "https://images-tools.cadena3.com/tools/r/db2f50df-96b8-4f21-85df-57792c171e4d.jpg?width=1200&height=705"
       },
       {
-        "title": "Jujuy Hockey se consagró campeón de la Copa Jujuy Energía Viva en las ramas masculina y femenina - Somos Jujuy",
-        "source": "Somos Jujuy",
-        "url": "https://www.somosjujuy.com.ar/deportes/jujuy-hockey-consagro-campeon-copa-jujuy-energia-viva-ramas-masculina-femenina-n127992/amp",
-        "date": "Tue, 01 Dec 2026 00:32:13 GMT",
-        "summary": "El equipo logr� los dos t�tulos en las finales disputadas en el predio deportivo �La Mielera�, en San Pedro de Jujuy. El certamen cerr� una nueva edici�n con participaci�n de equipos de distintos puntos de la provincia",
-        "image": "https://statics.somosjujuy.com.ar/2026/11/6b0e148b65db9.jpg"
+        "title": "Final de la Copa Argentina: conocé los accesos habilitados y los elementos que estarán prohibidos - Info del Estero",
+        "source": "Info del Estero",
+        "url": "https://infodelestero.com/2026/12/01/final-de-la-copa-argentina-conoce-los-accesos-habilitados-y-los-elementos-que-estaran-prohibidos",
+        "date": "Tue, 01 Dec 2026 23:01:23 GMT",
+        "summary": "Enterate por dónde deberán ingresar los hinchas de Boca y Platense al estadio y cuáles son los corredores viales habilitados para cada hinchada.",
+        "image": "https://cdn.sanity.io/images/wp253i6j/production/d56c27cb11aaa345c3b6b59bfb9fbb8773600614-1045x587.jpg?rect=0,20,1045,549&w=1200&h=630"
+      },
+      {
+        "title": "Messi, Paredes y Enzo Fernández, ternados para los Premios Olimpia 2026: cuándo se entregarán - Diario Mendoza",
+        "source": "Diario Mendoza",
+        "url": "https://www.diariomendoza.com.ar/deportes/messi-paredes-enzo-fernandez-ternados-premios-olimpia-2026-cuando-entregaran-n187829",
+        "date": "Tue, 01 Dec 2026 22:58:00 GMT",
+        "summary": "La ceremonia volverá a reunir a las figuras más destacadas del deporte argentino.",
+        "image": "https://statics.diariomendoza.com.ar/2026/12/6b0f5212802c5.jpg"
+      },
+      {
+        "title": "Argentina volverá a disputar el Mundial de Básquet - el1.com.ar",
+        "source": "el1.com.ar",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEpfLThnTmRNYWlEOVg1YlBFQXRXMFBiQzd2OXdpdExrZVM5Nm1wMDZKTEx1S0VQVUttaGVYSmFkbTI3RC0tMGtSZXFpZ1JlMXJtdENWcDlhQWJObVFYWVlBRWdTT3gzM1J2dWt4Nlk0ZnMyeGExR1hYUUJzbUllUmh3SzBnUS1tdFBZOUg4NG11QQ?oc=5",
+        "date": "Tue, 01 Dec 2026 22:09:31 GMT",
+        "summary": "Argentina volverá a disputar el Mundial de Básquet    el1.com.ar"
+      },
+      {
+        "title": "Con la mira en Qatar 2027, la CAB lanza un plan para potenciar el básquet argentino a nivel global - La Voz del Interior",
+        "source": "La Voz del Interior",
+        "url": "https://www.lavoz.com.ar/deportes/mira-qatar-2027-cab-lanza-plan-potenciar-basquet-argentino-nivel-global_0_d5axAv3Um6.html",
+        "date": "Tue, 01 Dec 2026 21:19:55 GMT",
+        "summary": "La Confederación Argentina de Básquetbol trabajará junto a la empresa TAI en un proyecto integral de marketing, contenidos y desarrollo comercial buscando expandir al básquet nacional.",
+        "image": "https://www.lavoz.com.ar/2026/12/01/I9Ez1Ue6tN_1300x867.jpg"
       }
     ],
     "sports_world": [
       {
-        "title": "Julián Quiñones podría jugar la Champions League con un equipo de la Premier League; esto sabemos - El Universal",
-        "source": "El Universal",
-        "url": "https://www.eluniversal.com.mx/deportes/julian-quinones-podria-jugar-la-champions-league-con-un-equipo-de-la-premier-league-esto-sabemos/",
-        "date": "Tue, 01 Dec 2026 03:56:30 GMT",
-        "summary": "El goleador mexicano vuelve a aparecer en el radar de un equipo de la Premier League",
-        "image": "https://www.eluniversal.com.mx/resizer/v2/FVGIBF3AFBFZ7J4WVUOBFI3XCM.jpg?auth=3eb5b95a530a5717093a1196c0b15ebbfae4263c834cd9f35bf3ec1e22151171"
+        "title": "Club Querétaro y love.fútbol buscan abrir más oportunidades para el deporte en la entidad - El Sol de México",
+        "source": "El Sol de México",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTWRBSFVDdW9yaXIxYlN1c0owLUNVRk1PeEFtMDBDN1ZLdjNZWUM3X0h1QTVHMmt4RVkzSGVCM2JhRDVSNzVCUE8ybXEtT1N4MmlFcUFHdEc4b2RGeE5KNlE0NUl6dVFLYVRpX0ZVZzJVYVBVSTVHNkhDMzMxUkVwUWxRMS0tOFBZYUZzOW9YV2E4UXRSNXBUS2FsZFVfTUEtOWlCYWhXNW15STliQUJXQ1pxUlNjYm4zdjdiY0FXbnRxTFR5a0hFYWdmWC1fTDlVc1VMeFBZa3lZWVZs?oc=5",
+        "date": "Wed, 02 Dec 2026 00:02:54 GMT",
+        "summary": "Club Querétaro y love.fútbol buscan abrir más oportunidades para el deporte en la entidad    El Sol de México"
       },
       {
-        "title": "Resultados NBA - 3 de Diciembre, 2026 - ESPN Deportes",
-        "source": "ESPN Deportes",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SUm52ZFVqVWxzMzYyeENtM0w4bE5lSUZHSWZ4dWFFRVNaR3hVcl9pNlZwSWdyV1Y4V0FSeEpWT0llZThYRTVlM09qOVlmX2MtRFZpa2ZwWW1PdnJzeFZXRkE4dnAtOUhnUW9IVXNrdnlPRmVCOGRQVHFB?oc=5",
-        "date": "Tue, 01 Dec 2026 03:47:47 GMT",
-        "summary": "Resultados NBA - 3 de Diciembre, 2026    ESPN Deportes"
+        "title": "Básquet: la UNLaM se consagró bicampeona del Torneo Metropolitano femenino - el1.com.ar",
+        "source": "el1.com.ar",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWXJDVzl5RlRNZVVvVDdvandKanNONzZBZDFoNmNXdUN5cDR1b1hxejVORTJwV1BseDRvQ29pY3A3S1hnb1gyZnYwemQ4Rm94amtpM0NIZ3B0VG9GUnFaS3RrTzNId1MxNnJjRHBmeml1VDAwYXV5WHB6RXFjMzZGeTJlRHV2TFR4ZF9LLWtYeE1rbmJvWktBUlVxYU9jWEVMU0RlY3ZjLU10alpZT1BmN0w0azRsS2RTSjZqanZoRWRpZw?oc=5",
+        "date": "Tue, 01 Dec 2026 23:24:09 GMT",
+        "summary": "Básquet: la UNLaM se consagró bicampeona del Torneo Metropolitano femenino    el1.com.ar"
       },
       {
-        "title": "Kyle Kuzma desata críticas al comparar la NBA con la NFL - AhoraMismo.com",
-        "source": "AhoraMismo.com",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa05GR2pxclFmc3B2R25ZSG1hbEE4NVZ4SENQVnFoSnpaX25ORUx3dmFXQV9EUzZlbGlqd29lTFRneTBNbnNmN0d0ckFpWkRwOFBsbjB6a2Q0UWFINTlfX3BUU2kycmhTdXQ3ZnJKNjBmbXd6WkR3ZmdVM1RubHA2eUFfdnA3Y3JZZkNIaHlyYm1QM3RKV21IcDFXR2s1WU1JTUE3aGFKbjNSeVRqeFE?oc=5",
-        "date": "Tue, 01 Dec 2026 03:23:51 GMT",
-        "summary": "Kyle Kuzma, alero de los Milwaukee Bucks, dijo que los jugadores de la NBA podrían destacar en la NFL y desató críticas entre jugadores y aficionados."
+        "title": "Ángelo Campos confiesa que evaluó retirarse del fútbol tras dura lesión - Infobae",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/video/deportes/angelo-campos-confiesa-que-evaluo-retirarse-del-futbol-tras-dura-lesion/4C1vHmEH/",
+        "date": "Tue, 01 Dec 2026 23:01:34 GMT",
+        "summary": "El arquero peruano contó que permaneció casi siete meses alejado de las canchas tras sufrir una grave lesión en el rostro, que comprometió su ojo derecho y lo llevó a considerar el retiro. (Video: L1MAX)",
+        "image": "https://cdn.jwplayer.com/v2/media/4C1vHmEH/poster.jpg?width=1280"
       },
       {
-        "title": "El equipo chacarero que volvió a hacer historia en el hockey local - Diario Inforama - Catamarca",
-        "source": "Diario Inforama - Catamarca",
-        "url": "https://inforama.com.ar/deportes/2026/11/30/no-te-podes-quedar-afuerael-equipo-chacarero-que-volvio-a-hacer-historia-en-el-hockey-local/",
-        "date": "Tue, 01 Dec 2026 01:46:50 GMT",
-        "summary": "El equipo chacarero que volvió a hacer historia en el hockey local    Diario Inforama - Catamarca",
-        "image": "https://inforama.com.ar/wp-content/uploads/2026/11/FB_IMG_1796087645274.jpg"
+        "title": "Doble festejo: Jujuy Hockey ganó la Copa Jujuy en damas y caballeros - Que Pasa Jujuy",
+        "source": "Que Pasa Jujuy",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMGhSbWY4cngxaXdqbVlqWXRKb1Zta1QxdldxaWlLVzQ3alJJcUItMEdybTAwdVh2SEpTdmNfdzRnWEdPYTNuUnVwZHo5eEduUFpDZ0IwTDVFa1VCQVhHU0ZMZjdKRGRITXp5STVtVGMxVlRhcm4zWEJOdFVlRDRISnl4NG9oOWdYZ21BN1dhTkliRUd10gGUAUFVX3lxTE4waFJtZjhyeDFpd2ptWWpZdEpvVm1rVDF2V3FpaUtXNDdqUklxQi0wR3JtMDB1WHZISlN2Y193NGdYR09hM25SdXBkejl4R25QWkNnQjBMNUVrVUJBWEdTRkxmN0pEZEhNenlJNW1UYzFWVGFybjNYQk50VWVENEhKeXg0b2g5Z1hnbUE3V2FOSWJFR3U?oc=5",
+        "date": "Tue, 01 Dec 2026 21:52:31 GMT",
+        "summary": "Doble festejo: Jujuy Hockey ganó la Copa Jujuy en damas y caballeros    Que Pasa Jujuy"
       },
       {
-        "title": "Liga Profesional: ya no quedan olavarrienses por el título - Infoeme",
-        "source": "Infoeme",
-        "url": "https://www.infoeme.com/deportes/2026-11-30-21-41-23-liga-profesional-ya-no-quedan-olavarrienses-por-el-titulo",
-        "date": "Tue, 01 Dec 2026 00:45:00 GMT",
-        "summary": "En el transcurso del fin de semana, la Liga Profesional conoció los equipos que jugarán las Semifinales y fue con eliminación para los que cuentan con presencia olavarriense.",
-        "image": "https://pxbcdn.infoeme.com/infoeme/112026/1796077509798.jpg?cw=1200&ch=630"
+        "title": "De la plaza de deportes al Mundial de Qatar: el básquet y la genealogía de un saber nuestro - la diaria",
+        "source": "la diaria",
+        "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/de-la-plaza-de-deportes-al-mundial-de-qatar-el-basquet-y-la-genealogia-de-un-saber-nuestro/",
+        "date": "Tue, 01 Dec 2026 21:47:21 GMT",
+        "summary": "El triunfo en Bayamón y una eliminatoria con ocho victorias en diez partidos devuelven a Uruguay a un Mundial tras 41 años, sostenidos en una cultura pública y federal que nació hace más de un siglo.",
+        "image": "https://ladiaria.com.uy/media/photologue/photos/cache/RS215875_20240527CDS_001752501CDS_-lpr_o1P1MpI_article_main.webp?r=cycaETnFY7k13YPD"
       },
       {
-        "title": "Jujuy Hockey se consagró campeón de la Copa Jujuy Energía Viva en las ramas masculina y femenina - Somos Jujuy",
-        "source": "Somos Jujuy",
-        "url": "https://www.somosjujuy.com.ar/deportes/jujuy-hockey-consagro-campeon-copa-jujuy-energia-viva-ramas-masculina-femenina-n127992/amp",
-        "date": "Tue, 01 Dec 2026 00:32:13 GMT",
-        "summary": "El equipo logr� los dos t�tulos en las finales disputadas en el predio deportivo �La Mielera�, en San Pedro de Jujuy. El certamen cerr� una nueva edici�n con participaci�n de equipos de distintos puntos de la provincia",
-        "image": "https://statics.somosjujuy.com.ar/2026/11/6b0e148b65db9.jpg"
+        "title": "Hockey 5: Uruguay recibe la Copa Panamericana en busca de su lugar en el Mundial - Montevideo Portal",
+        "source": "Montevideo Portal",
+        "url": "https://www.montevideo.com.uy/Deportes/Hockey-5-Uruguay-recibe-la-Copa-Panamericana-en-busca-de-su-lugar-en-el-Mundial-uc984122",
+        "date": "Tue, 01 Dec 2026 19:12:00 GMT",
+        "summary": "Tanto damas como varones intentarán conseguir uno de los tres lugares en pugna en Montevideo, con el aditivo de la ausencia de Argentina.",
+        "image": "https://imagenes.montevideo.com.uy/imgnoticias/202612/_W1200/981305.jpg"
       },
       {
-        "title": "Ecuador será sede del torneo Preolímpico de fútbol sudamericano en junio de 2027 - El Universo",
-        "source": "El Universo",
-        "url": "https://www.eluniverso.com/deportes/futbol/ecuador-sera-sede-del-torneo-preolimpico-de-futbol-sudamericano-en-junio-de-2027-nota/",
-        "date": "Mon, 30 Nov 2026 22:07:10 GMT",
-        "summary": "La distribución de los partidos, las ciudades y los estadios que recibirán el torneo se conocerán posteriormente.",
-        "image": "https://www.eluniverso.com/resizer/v2/A3VPMOOWAZARBP73LDCEJCEARY.jpg?auth=6a4697c801aa9da36be2e0d5e33ce3f0f30462acb5a5ee020e8977acd20463f7&width=750&height=485&quality=75&smart=true"
+        "title": "Ranking de destructores de la Fórmula 1: qué lugar ocupan Colapinto y Gasly y cuánto gastó Alpine - MDZ Online",
+        "source": "MDZ Online",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdzNERXRBVkhPQWtxc2lYYk9RcHBPYkhtOHpRMHNVckJwanFIV0hKQ19UNm9TVHlEcHV1SDctWDAxQWYxdU1zdnFfUzlqREdYX0ZxUTFvNlJRY1k5TW82V01pZzdIVG5qNXVkZU1kZE16eXhtY01jQUVJMGtHWUJwTEU0ZlNTVHRueHdGa1ZlR2dsRHUyYWdlcDQ5WHJSX0JoSUNFT3M5NnlIZnJjb3BuN1VHWjRSdl8xbXQzVktRTWxPdU8zTHIwVWhTcEdxOFBfMURHMi05by1pNzYzWkl6Qmlvdlg?oc=5",
+        "date": "Tue, 01 Dec 2026 17:51:59 GMT",
+        "summary": "Ranking de destructores de la Fórmula 1: qué lugar ocupan Colapinto y Gasly y cuánto gastó Alpine    MDZ Online"
       }
     ],
     "seny": [
