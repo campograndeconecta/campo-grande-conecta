@@ -1,5 +1,5 @@
 {
-  "updated": "04/12/2026 03:46 UTC",
+  "updated": "04/12/2026 14:10 UTC",
   "sections": {
     "local": [],
     "rionegro": [
@@ -22,9 +22,10 @@
       {
         "title": "Inauguran la nueva sede de la universidad de Río Negro en Bariloche - Semanario Bariloche",
         "source": "Semanario Bariloche",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLU5UTVBMU2xXTmwyNE5hODFibVFtaGtteVc4UE9laVpFbG9QdVN5VjdpX0doc29QeVd3Z3VWd0lWMkdrb3RnUmZ5N2lnVDRhenJYZl82MWNrS1dqd1hZUDE0UXRqOG96d09TVEZIRE9JbU1lYkpYbDNCNUQyekFVSkNXQlVfUzdzOWVvZGhlOHZQRGJEQmw4dlV2NjdvLUFZMkF3WA?oc=5",
+        "url": "https://semanariobariloche.com.ar/inauguran-la-nueva-sede-de-la-universidad-de-rio-negro-en-bariloche/",
         "date": "Thu, 03 Dec 2026 15:39:36 GMT",
-        "summary": "Inauguran la nueva sede de la universidad de Río Negro en Bariloche    Semanario Bariloche"
+        "summary": "El Gobernador Alberto Weretilneck inauguró el nuevo edificio de la Sede Andina de la Universidad Nacional de Río Negro en Bariloche, una obra que la Provincia terminó con una importante…",
+        "image": "https://semanariobariloche.com.ar/wp-content/uploads/2026/12/img_6116.jpeg"
       },
       {
         "title": "Más trabajo para el futuro: Río Negro proyecta una intensa actividad constructiva hasta 2031 - ANR :: Agencia de Noticias Roca",
@@ -66,19 +67,27 @@
     ],
     "neuquen": [
       {
+        "title": "Salarios: los docentes aceptaron la propuesta - Diariamente Neuquén",
+        "source": "Diariamente Neuquén",
+        "url": "https://www.diariamenteneuquen.com.ar/noticias/2026/12/04/24305-salarios-los-docentes-aceptaron-la-propuesta",
+        "date": "Fri, 04 Dec 2026 10:30:44 GMT",
+        "summary": "Así lo resolvieron las asambleas. Sólo falta que lo oficialice el plenario de ATEN, que se reúne este viernes",
+        "image": "https://diariamenteneuquen-s3.cdn.net.ar/s3i233/2026/12/diariamenteneuquen/images/02/88/88/2888857_ab9ad94e0233b646e88996b0e922fbb095531d4ef3ab11b03654561bb6b0a3ab/lg.webp?_v=v3-105"
+      },
+      {
         "title": "Nueva tecnología permitirá fortalecer el relevamiento del patrimonio subterráneo de Neuquén - Diario Río Negro",
         "source": "Diario Río Negro",
-        "url": "https://www.rionegro.com.ar/sociedad/nueva-tecnologia-permitira-fortalecer-el-relevamiento-del-patrimonio-subterraneo-de-neuquen-4824500/",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVDR5U0UzcDIwM0NmOFltSUNoSW5qOG5OVnlqY3VmN1ZROG40RUNmSG9adEVTLWpUZXVuVU10dElVRXZDeE9SR3YzTzZ6UTFITmIyX05USTVRT3FLLXNQTXB1aFVhTGlVOHFtZXpPXzFpQlR1Uk0wR0ZyeU9aLXA1Zk9mTmtsTkpMT2JJY18wZndMYTdUcUdLM2xySldQNFM3Nktlem5tNDNtUVhabWJQb3VtT294RFVTWGxSM1VmcTBEeTRWcGgtcDgyRXhWU19XWUFn0gHbAUFVX3lxTE9iVTRRSVd0cXZIMWtxLWZwVEF2TWwtMzExUVR2TEdYMEF0QU9iSENQU1htR0YzZkpsVWNBZWYzdkN1MnFobjM3WGQ4VGdpdV8xcXY5a2pjcWxaWUVmdU5fSkliaUtoV3R6MTdNM2hDZk1xN1J2OWV1d0k1TTdvX3E0ZDZFTHJvOWxVWm53Y3h4RkplVGozQUp1V0lnY0xMTDFicU1NNDRFNUwyODRRZEU1UHJHa29vU0lHSVVhY2lyM0lIREZDVGNGV1RwWXR2U2NEb3F4Z2xJRjk2dw?oc=5",
         "date": "Thu, 03 Dec 2026 15:50:34 GMT",
-        "summary": "Con el acompañamiento de GyP, el Grupo Azul Espeleológico y de Montañismo del Neuquén realizó una campaña en la zona del Cordón del Salado, donde utilizó por primera vez un escáner 3D LiDAR para el relevamiento de cavidades naturales.",
+        "summary": "Nueva tecnología permitirá fortalecer el relevamiento del patrimonio subterráneo de Neuquén    Diario Río Negro",
         "image": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-11.51.49.jpeg?w=1200&h=630&crop=1&resize=1200,630"
       },
       {
         "title": "Neuquén otorgará aportes de hasta $20 millones a diez emprendimientos - NoticiasNQN",
         "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/03/363293-neuquen-otorgara-aportes-de-hasta-20-millones-a-diez-emprendimientos",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSWs4eGE1S3hyMk5DSjNTSHoxbDV1dW1mb2Q5U1ZIWWU1YWFMWjBfbzhMUFJvOEJYNWZJU3p2ejIzSVg1OGV0NEhNYU1IM2c4emxYU0N0MnZzMWcyLTl6QmNqWEJSZnpFUktBZmdCclV4MG0zT0lhaFd6SThMS0d0Y3NHUTdMMm9IZHJfMTBFblpyek9iQlkxYXJGWlF6eV9fZ0hsS2ozUE1JTm5NZzI4aW5LYXNlVTM0TzB0bHlENlJ6RlRn0gHKAUFVX3lxTE1kM2FSOUVMb20ydjBKa0gzQ3FsVTIzN0xVeGRXX3RuSENlN3JGYWl5ZHpQYXBGS2tkd05EZTNybWRWMXpCekgwSHpzLVgtTHQ4SHA2SjNIMXlwVHlDTGExWTJsczZhTDRHWHNJVXl1Nkd2STY3TjJHVGx1SnljMTNGWnhQelRIZU9tWkxrU3dUblhEam12OEFQX2w0a1BEX0tYajJUU0RDMkJfaGVoSDlXSENJb0UyenRUdEQzYW9iYTllM1JOYlRmY3c?oc=5",
         "date": "Thu, 03 Dec 2026 14:38:41 GMT",
-        "summary": "Los proyectos seleccionados accederán a financiamiento no reintegrable para incorporar equipamiento, ampliar su producción y generar empleo. La segunda edición de Impacta Neuquén registró un 78% más de inscriptos que la convocatoria anterior.",
+        "summary": "Neuquén otorgará aportes de hasta $20 millones a diez emprendimientos    NoticiasNQN",
         "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2026/12/noticiasnqn/images/02/88/77/2887730_6c3461a006dfabb5b207430225984b26b2f07227dfe21404a9778b9cc04dd684/lg.webp?_v=v3-245"
       },
       {
@@ -112,86 +121,72 @@
         "date": "Wed, 02 Dec 2026 16:25:25 GMT",
         "summary": "Neuquén presentó nuevas herramientas de financiamiento e incentivos fiscales para empresas    NoticiasNQN",
         "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2026/12/noticiasnqn/images/02/88/61/2886126_73bd8b50f7e1c09f10876bcd686864f319e733acd3ee9f9362a484e5915c132b/lg.webp?_v=v3-245"
-      },
-      {
-        "title": "Impulsadas por las ventas de combustibles y energía, las exportaciones de Neuquén superan los USD 8.000 millones - Data Portuaria",
-        "source": "Data Portuaria",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYjRvd2w4bDc2aW0tZ0FGYTNadTRkSDdvbUZueXpKWHRUeG1KaTZKUzlnakpmWXYxNkc3V0JHUkJpNmVqck9WLWktREtibmV0S1NvWlBVdEJFRmY1R0tSaUFHUzl1SndUZ0FwYTFhWlFSUlV2QVlrd0YwdVhiUllGS2I1X1NKSkhDQVJySzhDTlVZejZ2Q0NtT1pKbUktVW9iZE5ZQTd3RHBwb2huMUlZdUFqd1FOUENmYkg4d0ZDdEJQNEZWTVZnbGRvNjhxTXB3LU1IbWlIZ3REbnBTR1hHb2pSTEU0Z0hqak04a21DTFdjSU5nME9jY0w4UlY?oc=5",
-        "date": "Wed, 02 Dec 2026 13:32:32 GMT",
-        "summary": "Impulsadas por las ventas de combustibles y energía, las exportaciones de Neuquén superan los USD 8.000 millones    Data Portuaria"
-      },
-      {
-        "title": "Neuquén captó US$360M de regalías extra por la guerra - El Ecosistema Startup",
-        "source": "El Ecosistema Startup",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaDc0dTctazZBRktCUW1TZ3Z2UEg3QXdOWGYzb1N3emI4ZVI3S1AxdVB6VWtoOVVmWUZ5dWstTUhJU1IwYk84RzJFbmlySnMyT0I1djRPd0NRa0I1RXo3MkFTUVl4blV1czZ2bTM2OHZGLVFVYW9wQXA2WUdnZlg3TWh1VnJXR1dIcF8w?oc=5",
-        "date": "Wed, 02 Dec 2026 10:24:29 GMT",
-        "summary": "Neuquén captó US$360M de regalías extra por la guerra    El Ecosistema Startup",
-        "image": "https://ecosistemastartup.com/wp-content/uploads/2026/12/neuquen-regalias-petroleo-vaca-muerta-1200x675.jpg"
       }
     ],
     "argentina": [
       {
-        "title": "Edmundo González Urrutia regresó a Venezuela tras más de dos años de exilio en España - Infobae",
-        "source": "Infobae",
-        "url": "https://www.infobae.com/venezuela/2026/12/04/edmundo-gonzalez-urrutia-regreso-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana/",
-        "date": "Fri, 04 Dec 2026 02:28:00 GMT",
-        "summary": "Edmundo González Urrutia regresó a Venezuela tras más de dos años de exilio en España    Infobae    Vuelve Edmundo González Urrutia, el diplomático tranquilo que tomó la posta opositora en 2024 y su vida ya nunca fue la misma    CNN en Español    \"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse",
-        "image": "https://www.infobae.com/resizer/v2/GNW2L6R2NJA3FBEIQULKFP5FGQ.png?auth=dccb00dc3b2ae8ca24c4ede00edb67253d2033402644e52de126820103b83f4c&smart=true&width=1024&height=512&quality=85"
+        "title": "Gran Premio de Abu Dhabi: Colapinto quedó 15.° en la primera práctica de F1 - Campeones",
+        "source": "Campeones",
+        "url": "https://campeones.com.ar/gran-premio-de-abu-dhabi-colapinto-quedo-15-en-la-primera-practica-de-f1/",
+        "date": "Fri, 04 Dec 2026 13:51:01 GMT",
+        "summary": "Gran Premio de Abu Dhabi: Colapinto quedó 15.° en la primera práctica de F1    Campeones    Franco Colapinto afronta la segunda práctica del Gran Premio de Abu Dhabi de Fórmula 1    Infobae    Video Colapinto en Abu Dhabi: cuándo corre, horarios y dónde ver el GP    Clarin.com    ¡EN VIVO! El minuto a minuto de Franco Colapinto en la FP2 del GP de ",
+        "image": "https://campeones.com.ar/wp-content/uploads/2026/12/261204-F1-Colapinto-Abu-Dhabi.jpg"
       },
       {
-        "title": "Javier Milei aseguró que “hubo que cambiar el modelo de país” para recuperar la producción automotriz - La Nación",
+        "title": "Ricardo Darín fue homenajeado en la Embajada de Francia: Susana Giménez, Diego Peretti y su esposa, Florencia Bas, lo acompañaron - La Nación",
         "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-dijo-que-la-mineria-les-va-a-dar-autonomia-a-las-nid03122026/",
-        "date": "Fri, 04 Dec 2026 02:05:00 GMT",
-        "summary": "Javier Milei aseguró que “hubo que cambiar el modelo de país” para recuperar la producción automotriz    La Nación    Javier Milei EN VIVO: anuncios y medidas del Gobierno minuto a minuto del 3 de diciembre de 2026    Corrientes Hoy    Javier Milei y sus medidas, EN VIVO: \"Muy bien sus palabras\", el elogio y la foto de Karina Milei con Mauricio Mac",
-        "image": "https://www.lanacion.com.ar/resizer/v2/el-presidente-argentino-javier-3WLTJ33QUFB5PPFXJEGJ353NAM.png?auth=c586ed5002a230e6056ddde7b85575d134eed8b51ab3c22d915f341cc06b4328&width=1200&height=675&quality=70&smart=true"
+        "url": "https://www.lanacion.com.ar/espectaculos/personajes/ricardo-darin-es-homenajeado-en-la-embajada-de-francia-nid03122026/",
+        "date": "Fri, 04 Dec 2026 12:44:00 GMT",
+        "summary": "Ricardo Darín fue homenajeado en la Embajada de Francia: Susana Giménez, Diego Peretti y su esposa, Florencia Bas, lo acompañaron    La Nación    Ricardo Darín recibió la Orden de las Artes y las Letras de Francia, la distinción que también le fue otorgada a Borges, Piazzolla y Mercedes Sosa    Infobae    Ricardo Darín fue distinguido por el gobier",
+        "image": "https://www.lanacion.com.ar/resizer/v2/ricardo-darin-condecorado-en-la-embajada-de-HPEJSHEQDRBNZGFGKDJKXEQ7NM.JPG?auth=5b9cae8804dffdf681f85c05fae331f774aea26590b128bbc1ed5a79ab7df57f&width=1200&height=800&quality=70&smart=true"
       },
       {
-        "title": "Dólar bajo presión y poco margen para bajar las tasas: qué anticipan los bancos para 2027 - Ambito",
-        "source": "Ambito",
-        "url": "https://www.ambito.com/economia/dolar-presion-y-poco-margen-bajar-las-tasas-que-anticipan-los-bancos-2027-n6352362",
-        "date": "Fri, 04 Dec 2026 00:36:00 GMT",
-        "summary": "Dólar bajo presión y poco margen para bajar las tasas: qué anticipan los bancos para 2027    Ambito    ABA es optimista de cara a 2027, aunque espera mayor volatilidad con el dólar    La Nación    RDEco: por qué el dólar podría convertirse en el principal problema económico de 2027    Perfil    Clave para el dólar: el motor que impulsó las compras ",
-        "image": "https://media.ambito.com/p/191aeae040a5cd8d9946095eb670777f/adjuntos/239/imagenes/042/543/0042543420/pesos-dolarjpg.jpg"
+        "title": "Dólar blue, dólar hoy: a cuánto cotizan el viernes 4 de diciembre de 2026 - Página|12",
+        "source": "Página|12",
+        "url": "https://www.pagina12.com.ar/2026/12/04/dolar-blue-dolar-hoy-a-cuanto-cotizan-el-viernes-4-de-diciembre-de-2026/",
+        "date": "Fri, 04 Dec 2026 11:50:00 GMT",
+        "summary": "Dólar blue, dólar hoy: a cuánto cotizan el viernes 4 de diciembre de 2026    Página|12    Dólar hoy y dólar blue, EN VIVO: cotización, riesgo país y las últimas noticias este 4 de diciembre    Clarin.com    Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 4 de diciembre    La Nación    🔴 Coti",
+        "image": "https://www.pagina12.com.ar/resizer/v2/GNTGIMRWMM2GCOJRGBRWCZJTGI.jpg?smart=true&auth=2d51dc9cc0389f022a6b395e9065fd229d365b8278088be2ced5be7316ec2179&width=1200&height=630"
       },
       {
-        "title": "Ricardo Darín recibió una prestigiosa distinción de Francia: \"Me toca hacerme el superhéroe por un ratito\" - Clarin.com",
-        "source": "Clarin.com",
-        "url": "https://www.clarin.com/cultura/ricardo-darin-recibio-prestigiosa-distincion-francia-toca-hacerme-superheroe-ratito_0_hPalJ19iZ7.html",
-        "date": "Fri, 04 Dec 2026 00:11:48 GMT",
-        "summary": "Ricardo Darín recibió una prestigiosa distinción de Francia: \"Me toca hacerme el superhéroe por un ratito\"    Clarin.com    Ricardo Darín fue homenajeado en la Embajada de Francia: Susana Giménez, Diego Peretti y su esposa, Florencia Bas, lo acompañaron    La Nación    Ricardo Darín recibió la Orden de las Artes y las Letras de Francia, la distinci",
-        "image": "https://www.clarin.com/img/2026/12/03/hyFZzoQE6_2000x1500__1.jpg"
+        "title": "Los sobrevivientes del terremoto en Venezuela ven señales del fin del chavismo y un nombre despierta expectativas - La Nación",
+        "source": "La Nación",
+        "url": "https://www.lanacion.com.ar/el-mundo/los-sobrevivientes-del-terremoto-en-venezuela-ven-senales-del-fin-del-chavismo-y-un-nombre-despierta-nid04122026/",
+        "date": "Fri, 04 Dec 2026 11:49:20 GMT",
+        "summary": "Los habitantes del Estado de Vargas luchan para reconstruir lo que la naturaleza les quitó",
+        "image": "https://www.lanacion.com.ar/resizer/v2/una-vivienda-de-urbanismo-hugo-4Q4H52DZI5BK3LOON6QHBJLBQA.jpg?auth=abe3096c2d9f24d734954ad4c7f689fb82694229e8a16da3a4f034a498e9fa8a&width=1200&height=675&quality=85&smart=true"
       },
       {
-        "title": "Murió Berta, la mamá de Marcela Coronel, a los 100 años y tras la denuncia contra su cuidadora por maltrato - Infobae",
-        "source": "Infobae",
-        "url": "https://www.infobae.com/teleshow/2026/12/03/murio-berta-la-mama-de-marcela-coronel-a-los-100-anos-y-tras-dos-meses-de-la-denuncia-por-maltrato-a-su-cuidadora/",
-        "date": "Thu, 03 Dec 2026 23:07:00 GMT",
-        "summary": "Murió Berta, la mamá de Marcela Coronel, a los 100 años y tras la denuncia contra su cuidadora por maltrato    Infobae    El dolor de Marcela Coronel por la muerte de su madre: “No caigo”    Radio Mitre    Dolor para Marcela Coronel: falleció su madre, quien había sido agredida por su cuidadora meses atrás    MDZ Online    Murió a los 100 años la m",
-        "image": "https://www.infobae.com/resizer/v2/6W5GYSEVBBFG5AOT7P4DMNZR7A.png?auth=7d82a92b638efdcb59cc4b1bd21e8796e9b1a18df1d1753e4e8eb426b97a1e85&smart=true&width=1024&height=512&quality=85"
+        "title": "Cinco muertos: principal Centro Nuclear ruso informa emergencia \"grave\", sin riesgo de radiación - DW.com",
+        "source": "DW.com",
+        "url": "https://www.dw.com/es/centro-nuclear-ruso-informa-de-emergencia-con-consecuencias-graves/a-80138278",
+        "date": "Fri, 04 Dec 2026 11:02:41 GMT",
+        "summary": "Cinco muertos: principal Centro Nuclear ruso informa emergencia \"grave\", sin riesgo de radiación    DW.com    Alemania dice que no hay indicios de fuga radiactiva tras accidente en Centro Nuclear ruso    Infobae    Misterioso incidente en el principal centro de investigación de armas nucleares de Rusia: cinco muertos    La Nación    \"Grave\" inciden",
+        "image": "https://static.dw.com/image/80138516_6.jpg"
       },
       {
-        "title": "Huracán acordó la llegada de Matías Biscay como entrenador - Olé",
+        "title": "Pronostican tormentas intensas para este viernes: las provincias bajo alerta amarilla - El Litoral",
+        "source": "El Litoral",
+        "url": "https://www.ellitoral.com/nacionales/serviciometeorologiconacional-alertaamarilla-tormentas-granizo-smn-sanjuan-neuquen_0_iMo5XVz0Bt.html",
+        "date": "Fri, 04 Dec 2026 10:54:10 GMT",
+        "summary": "Pronostican tormentas intensas para este viernes: las provincias bajo alerta amarilla    El Litoral    Súper Niño en Argentina, EN VIVO: cuándo llegará el pico de las lluvias y cuáles serán las provincias más afectadas    Clarin.com    Hay alerta amarilla por tormentas en 3 provincias para hoy, viernes 4 de diciembre    TN    Hay alerta amarilla po",
+        "image": "https://www.ellitoral.com/images/2026/12/04/YI5ZkoK0e_1300x655__1.jpg"
+      },
+      {
+        "title": "Bullrich aprovechó para volver a diferenciarse de Milei y criticó el video de los golpes a periodistas - Página|12",
+        "source": "Página|12",
+        "url": "https://www.pagina12.com.ar/2026/12/04/bullrich-aprovecho-para-volver-a-diferenciarse-de-milei-y-critico-el-video-de-los-golpes-a-periodistas/",
+        "date": "Fri, 04 Dec 2026 10:30:22 GMT",
+        "summary": "Bullrich aprovechó para volver a diferenciarse de Milei y criticó el video de los golpes a periodistas    Página|12    \"La libertad de expresión se la bancaron todos los presidentes, incluso Cristina\": crítica de Bullrich a Milei tras el video hecho con IA en el que aparece golpeando a periodistas    Clarin.com    La Academia Nacional de Periodismo",
+        "image": "https://www.pagina12.com.ar/resizer/v2/MGLMD3UHZNBRRDQDSZAYJ6SROU.jpg?smart=true&auth=1f36ab3e4a011f8cb3429dff04b709ba10802c0f5706cc95141d865871995da9&width=1200&height=630"
+      },
+      {
+        "title": "La figura de Rosario Central que está en duda para la semi contra Boca - Olé",
         "source": "Olé",
-        "url": "https://www.ole.com.ar/futbol-primera/huracan-entrenador-biscay-matias_0_VbiAgItcmI.html",
-        "date": "Thu, 03 Dec 2026 22:49:30 GMT",
-        "summary": "Huracán acordó la llegada de Matías Biscay como entrenador    Olé    Las dos piezas de River que Biscay se lleva a Huracán    TyC Sports    Matías Biscay, de futbolista de River y Huracán a la mano derecha de Gallardo: la historia del hombre que vuelve al Globo como DT    Clarin.com    Ex River: Rodrigo Mora se sumará al cuerpo técnico de Biscay en",
-        "image": "https://www.ole.com.ar/images/2019/03/13/YSrcZ_N6q_290x290__1.jpg"
-      },
-      {
-        "title": "La combinación de sueño corto y obesidad se asocia a un mayor riesgo de demencia, según un estudio - Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY0pxNU9QNzZZLUVFT1ludW1LcXhNOGtsSm9HdlJVWURvb2VLQzhWczZBaFhRNjUtQmRrWlNtWkxneVF6VVE0LWFXMDRwUEE0V2lzUWk0UDVoNHFaUWRGTWV2cVhhUF8wTUZCbUZpZGhEYU9BejU4dmRENTRpaXUwMTBQSzRRSUkzcnZJVlZiR3k3LWhjX0FLY3V3OFJSVjRzTUI4bDB2WF9rSFVMajFmSzYyNnFwRG5VcVpvRWpkUjJVc2xtQk1YNHZsS0tKdEZGc2hoQ0lPOEfSAfMBQVVfeXFMTzdRS282LTBZWWRMMGtTb3c2cERZOE15ZFEyWlJwVUpWcUZtNlRSTDlCUEpmUlBOR3o4N1U0OW9QU3NZZm1Nckl6QTcwZjRBQWllZmM5a09DdnhLR1I1UUpueDJINndyclM2cE9GbnNMNVIzaG16emJBMWwzb0NmVUUtUTFJQVhSUDZRVjlIY2RwNFRPQ0Jiclk3aEtjekNuR2wyM0RYTFB6OGxVcWcxZEFKcjRab3VNcEVoUGRDcWRKZGxWb1h0bHJ6NU1LZ1huSVRVNGdodWxRa0x2Yk1UWUVwaU8wODFMMzRTSzhlaTVBZ2Zn?oc=5",
-        "date": "Thu, 03 Dec 2026 22:31:00 GMT",
-        "summary": "La combinación de sueño corto y obesidad se asocia a un mayor riesgo de demencia, según un estudio    Infobae"
-      },
-      {
-        "title": "Es la tercera causa principal de muerte en el mundo; ¿habrá mejores tratamientos? - La Nación",
-        "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/sociedad/es-la-tercera-causa-principal-de-muerte-en-el-mundo-habra-mejores-tratamientos-nid03122026/",
-        "date": "Thu, 03 Dec 2026 22:29:00 GMT",
-        "summary": "Es la tercera causa principal de muerte en el mundo; ¿habrá mejores tratamientos?    La Nación    EPOC: Síntomas, diagnóstico y tratamiento    Canal 7 Argentina    Complicaciones peligrosas para las personas con enfermedad pulmonar obstructiva crónica.    Vietnam.vn    La \"tos del fumador\" altera la respiración y es potencialmente mortal: señales d",
-        "image": "https://www.lanacion.com.ar/resizer/v2/se-preve-que-esta-enfermedad-afecte-a-un-numero-7I4MODMKFZDRTCKOLKXCDFR77M.jpg?auth=30943d9ad741f254ae9318e8500afc92da91db2e34746d0ac9fcfeaf4089bffa&width=1200&height=800&quality=70&smart=true"
+        "url": "https://www.ole.com.ar/rosario-central/gaston-avila-rosario-central-baja-boca-semi-clausura_0_GJ48aOQy7y.html",
+        "date": "Fri, 04 Dec 2026 10:14:38 GMT",
+        "summary": "La figura de Rosario Central que está en duda para la semi contra Boca    Olé    Rosario Central, entre la ilusión que despierta Di María y una racha que incomoda a Boca    Clarin.com    Di María, Ovando y Gastón Ávila no se quieren perder el partido ante Boca pese a sus lesiones    DeporTV    Con la zaga central en duda, quiénes son los candidatos",
+        "image": "https://www.ole.com.ar/images/2026/10/31/qKg_5snQe_2000x1500__1.jpg"
       }
     ],
     "sports_local": [],
@@ -207,9 +202,10 @@
       {
         "title": "Neuquén Rugby Club presenta el libro de sus 50 años: testimonios, camadas y fotos inéditas - Lmneuquen.com",
         "source": "Lmneuquen.com",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb3o0dmV1OFdSMWdHcHNEVUJhSllJM3dHMDBHVGlrMDhWT01YWXluRS1iNllSMTZtRzhHaU1TRW0yM1M0UkR1SDBZN2xreHVKSzJGMkZ2bElfWWdnbmlCZ0pPRHJha1dsLW1RU3lTQ2dqdkszaWpWT0xGbmd4MmxqcjRmdEtvODJfMHRoTDJ3OGdNODlXbEdXZ2xiT01yMTZ6MGI4NjhBNUFEMk9aQlRxY1ZMaGlLOEdCeTdoZWdMb0x0aURHNkJhS9IBzgFBVV95cUxPaDBRekhqTC1odkNmTmRhVXlKczhjTzBibHVfS3JmR0JFVHFUYjNqNjdDUmxsUU51aHBDZzc0eGFIWjB2UFFMQVMwQnNIQm1kU3d1WVB4SzExYkNWN3pkSXA1TzFpdkZCcmJTbWtvc1ZCdHl5RDVKN2VqbU5leEpCNldBaEswQnhER19VcTZ0Mm56bnVrckFoRjFidk9qNDhBZEY4djMtVl9oVzUtSmxuNlZITzBWSjF2SzJnV0djb1Y2ODd6ZDBON2tVS2l1UQ?oc=5",
+        "url": "https://www.lmneuquen.com/deportes/neuquen-rugby-club-presenta-el-libro-sus-50-anos-testimonios-camadas-y-fotos-ineditas-n1263672",
         "date": "Thu, 03 Dec 2026 19:30:30 GMT",
-        "summary": "Neuquén Rugby Club presenta el libro de sus 50 años: testimonios, camadas y fotos inéditas    Lmneuquen.com"
+        "summary": "Este sábado 5 de diciembre, a las 11, el club presenta \"NRC 50 Años\" en su sede. La edición limitada de 500 ejemplares ya se puede comprar online.",
+        "image": "https://media.lmneuquen.com/p/3c9e234018cd9422103077e1b6aa14eb/adjuntos/195/imagenes/008/457/0008457277/1200x675/smart/neuquen-rugby-club-libro-50-anos.png"
       },
       {
         "title": "Cipolletti avanzará con una nueva cancha de hockey en Marabunta - NoticiasNQN",
@@ -222,12 +218,44 @@
     ],
     "sports_argentina": [
       {
-        "title": "¡Llegó el día! La gran final de la Copa de Penales de la Liga Profesional - Olé",
-        "source": "Olé",
-        "url": "https://www.ole.com.ar/argentina-patea/copadepenalesdelaligaprofesional-argentinapatea-lionelandresmessi-ezeiza_0_his2WHI6yt.html",
-        "date": "Thu, 03 Dec 2026 23:47:57 GMT",
-        "summary": "Este viernes 4 se define el torneo que más atrae a los fanas. Los hinchas que cambiaron la tribuna por el punto penal van por el trofeo con la camiseta del club de sus amores.",
-        "image": "https://www.ole.com.ar/images/2026/03/16/EIBcWhdwU_2000x1500__1.jpg"
+        "title": "Dónde y cómo ver en vivo y gratis Mavericks vs. Spurs hoy: TV y streaming online de los cuartos de final de la Copa NBA 2026 - Sporting News",
+        "source": "Sporting News",
+        "url": "https://www.sportingnews.com/ar/nba/news/donde-como-ver-en-vivo-gratis-maverick-spurs-cuartos-copa-nba/9490047f2c798e2b9f1838ca",
+        "date": "Fri, 04 Dec 2026 14:00:01 GMT",
+        "summary": "Los equipos texanos se enfrentan por un lugar entre los cuatro mejores de la Copa NBA.",
+        "image": "https://library.sportingnews.com/styles/crop_style_16_9_1280_webp/s3/2026-11/Victor%20Wembanyama%20%2813%29.jpg.webp?itok=xX1hIJfP"
+      },
+      {
+        "title": "Fin de semana cargado de deporte: Fórmula 1, semifinales del fútbol argentino y grandes partidos internacionales por TV - Radio Rafaela",
+        "source": "Radio Rafaela",
+        "url": "https://radiorafaela.com.ar/deportes/fin-de-semana-cargado-de-deporte-formula-1-semifinales-del-futbol-argentino-y-grandes-partidos-internacionales-por-tv",
+        "date": "Fri, 04 Dec 2026 13:45:00 GMT",
+        "summary": "Del viernes 4 al domingo 6 de diciembre habrá una intensa agenda deportiva, con Franco Colapinto en el Gran Premio de Abu Dhabi, las semifinales del Torneo Clausura, Colón buscando llegar a la final por el ascenso y destacados encuentros de las principales ligas europeas. Conocé los horarios y dónde ver cada competencia.",
+        "image": "https://cdnartic.ar/lDM3GxJIKGSU9aCga0Wv-P8_ew0=/1200x630/smart/filters:format(jpeg):quality(70)/https://radiorafaela.cdnartic.ar/media/2025/03/agenda.jpeg"
+      },
+      {
+        "title": "Dónde y cómo ver en vivo y gratis Hawks vs. 76ers hoy: TV y streaming online de los cuartos de final de la Copa NBA 2026 - Sporting News",
+        "source": "Sporting News",
+        "url": "https://www.sportingnews.com/ar/nba/news/donde-como-ver-en-vivo-gratis-hawks-76ers-cuartos-copa-nba/444fd0d8fee7c0733e2d740f",
+        "date": "Fri, 04 Dec 2026 12:00:01 GMT",
+        "summary": "El equipo de LeBron James enfrenta al de Jalen Johnson en los cuartos de final del torneo.",
+        "image": "https://library.sportingnews.com/styles/crop_style_16_9_1280_webp/s3/2026-11/2026-11-19T023104Z_1601750511_MT1USATODAY30369931_RTRMADP_3_NBA-PHILADELPHIA-76ERS-AT-ORLANDO-MAGIC.JPG.webp?itok=2n0YOTKC"
+      },
+      {
+        "title": "Matías Coria disfruta en Alemania, y su club se apresta a disputar la Champions League - puntal.com.ar",
+        "source": "puntal.com.ar",
+        "url": "https://www.puntal.com.ar/alemania/matias-coria-disfruta-alemania-y-su-club-se-apresta-disputar-la-champions-league-n269369/amp",
+        "date": "Fri, 04 Dec 2026 11:49:00 GMT",
+        "summary": "El jugador formado en Trinitarios, le dio lugar al estadístico de la Selección Mayor de Argentina. Este año le surgió la chance de ser técnico asistente del italiano Andrea Anastasi en el Berlin Recycling Volleys, que está en semifinales de la Copa Alemana",
+        "image": "https://media.puntal.com.ar/p/433d3f5310f699876069d15ba0b889be/adjuntos/279/imagenes/001/627/0001627951/1200x675/smart/4eca92d9-1552-460b-b53d-89041e02b8a1.jpg"
+      },
+      {
+        "title": "La final de la Copa Argentina generó un impacto en la provincia de $3 mil millones - El Liberal",
+        "source": "El Liberal",
+        "url": "https://www.elliberal.com.ar/nota/99988/2026/12/la-final-de-la-copa-argentina-genero-un-impacto-en-la-provincia-de-3-mil-millones",
+        "date": "Fri, 04 Dec 2026 09:00:00 GMT",
+        "summary": "El deporte es política de Estado. Esa decisión nos posiciona en el contexto nacional e internacional, destacó el gobernador Elías Suárez.",
+        "image": "https://www.elliberal.com.ar/img/publicaciones/2026/12/04/alta/2234451.webp"
       },
       {
         "title": "Hockey santacruceño: nueve títulos nacionales, crecimiento sostenido y el desafío de seguir haciendo historia - La Opinión Austral",
@@ -238,98 +266,65 @@
         "image": "https://laopinionaustral.com.ar/media/uploads/2026/12/Maxi-Rodriguez_hockey-pista_lu12-IMG_9071-OG.jpg"
       },
       {
-        "title": "Sociedades anónimas deportivas siguen suspendidas, por ahora, en fútbol argentino - Independent en Español",
-        "source": "Independent en Español",
-        "url": "https://www.independentespanol.com/deportes/sociedades-anonimas-deportivas-siguen-suspendidas-por-ahora-en-futbol-argentino-b3096556.html",
-        "date": "Thu, 03 Dec 2026 22:26:00 GMT",
-        "summary": "La Corte Suprema de Justicia de Argentina mantuvo vigente la suspensión de un decreto del presidente Javier Milei de 2023 que habilitaba las sociedades anónimas deportivas en el fútbol.",
-        "image": "https://static.independentespanol.com/2026/12/03/22/ARGENTINA_8_275.jpg?width=1200&height=800&crop=1200:800"
-      },
-      {
         "title": "Por el incendio en PECOM, suspendieron las actividades de hockey durante dos jornadas - Diario Crónica",
         "source": "Diario Crónica",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQazFQd2pEVFNjZnNiNVZmdHVtRzU5REtpdWk4U19PNlM2OGlSd0o3N1YyQkxUcEdGLUhOcVlWc2xyY2NBTHVLSlhXUXAwYWZtRTVuZ193UVJqUl81VjJlR0tYXzFQMjFfaFRCZnBrWFptRVZUdVJGMlBPYmN3eFBGTjhrZHBIUTdqNThiYmswa1VldldTSkFLZWJCeFJ4eTF2RUVjSEFmd09rWE9tYVZNWlJqaEd0ck5nYW1LZ1ZMYWNFSlVvT2N6SVhBdjBxRW54LWZZa0I5UUdFdERybndmOGpR0gHiAUFVX3lxTFBrMVB3akRUU2Nmc2I1VmZ0dW1HNTlES2l1aThTX082UzY4aVJ3Sjc3VjJCTFRwR0YtSE5xWVZzbHJjY0FMdUtKWFdRcDBhZm1FNW5nX3dRUmpSXzVWMmVHS1hfMVAyMV9oVEJmcGtYWm1FVlR1UkYyUE9iY3d4UEZOOGtkcEhRN2o1OGJiazBrVWV2V1NKQUtlYkJ4Unh5MXZFRWNIQWZ3T2tYT21hVk1aUmpoR3RyTmdhbUtnVkxhY0VKVW9PY3pJWEF2MHFFbngtZllrQjlRR0V0RHJud2Y4alE?oc=5",
         "date": "Thu, 03 Dec 2026 20:33:04 GMT",
         "summary": "Por el incendio en PECOM, suspendieron las actividades de hockey durante dos jornadas    Diario Crónica"
-      },
-      {
-        "title": "Liga Argentina: Mitre y un cierre de año a puro básquet - El Territorio",
-        "source": "El Territorio",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX1c4SmswZHBPWGpPUF9XZVZBUGNwd2NKbHVtSHBWQUVLeG9WcmhTRHg1N2pCdEZsS3RrUnR1MTlWU1hDVlJYbkk1c2lXSUdicDNmWkMtUW43TU41ZEJuSXNpeEFZc0VyYkF2ckEzenNGQm14VHVRbl9aWUNfTlBxdk9VRWJvR0R3d0dkUGUtVFNkaERwRUM2R1htZ1NxVW5tUHVIbVJ6SkRaU0ZiRk94UWFuQjdGbld10gG4AUFVX3lxTE1fVzhKazBkcE9Yak9QX1dlVkFQY3B3Y0psdW1IcFZBRUt4b1ZyaFNEeDU3akJ0RmxLdGtSdHUxOVZTWENWUlhuSTVzaVdJR2JwM2ZaQy1RbjdNTjVkQm5Jc2l4QVlzRXJiQXZyQTN6c0ZCbXhUdVFuX1pZQ19OUHF2T1VFYm9HRHd3R2RQZS1UU2RoRHBFQzZHWG1nU3FVbm1QdUhtUnpKRFpTRmJGT3hRYW5CN0ZuV3U?oc=5",
-        "date": "Thu, 03 Dec 2026 20:14:30 GMT",
-        "summary": "Liga Argentina: Mitre y un cierre de año a puro básquet    El Territorio"
-      },
-      {
-        "title": "Atlético Regina le ganó a Petrolero por un punto y aseguró su lugar en la Liga Federal de básquet 2027 - Diario Río Negro",
-        "source": "Diario Río Negro",
-        "url": "https://www.rionegro.com.ar/basquet/deportes/atletico-regina-le-gano-a-petrolero-por-un-punto-y-aseguro-su-lugar-en-la-liga-federal-de-basquet-2027-4824731/",
-        "date": "Thu, 03 Dec 2026 17:26:22 GMT",
-        "summary": "Atlético Regina venció a Petrolero en el juego decisivo en un final emocionante y se clasificó a la Liga Federal de básquet 2027.",
-        "image": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/dc07512c-f4d6-437c-9d22-06a4baa998c1-e1796317793958.jpg?w=1200&h=630&crop=1&resize=1200,630"
-      },
-      {
-        "title": "Boca campeón de la Copa Argentina - Salta Comparativa",
-        "source": "Salta Comparativa",
-        "url": "https://www.saltacomparativa.com.ar/noticias/deportes-8/boca-campeon-de-la-copa-argentina-85864",
-        "date": "Thu, 03 Dec 2026 15:45:22 GMT",
-        "summary": "El Xeneize consiguió su tercer título en lo que va del año. Aún puede salir campeón una vez más",
-        "image": "https://www.saltacomparativa.com.ar/public/images/noticias/85864-boca-campeon-de-la-copa-argentina.webp"
       }
     ],
     "sports_world": [
       {
-        "title": "Universitario homenajeó a dos figuras históricas del básquet crema - Universitario de Deportes",
-        "source": "Universitario de Deportes",
-        "url": "https://universitario.pe/noticias/universitario-homenajeo-a-dos-figuras-historicas-del-basquet-crema",
-        "date": "Fri, 04 Dec 2026 02:35:35 GMT",
-        "summary": "Universitario de Deportes homenajeó a dos figuras históricas del básquet crema: Ricardo Segura, «El Negro», y Tomás Sangio, «El Pulpo», en reconocimiento a su…",
-        "image": "https://universitario.pe/api/media/file/IMG_0414.JPG-1200x630.webp"
+        "title": "El Grupo Covadonga, epicentro del hockey femenino nacional durante estos días: “Estamos ilusionados con repetir la experiencia del año anterior” - La Nueva España",
+        "source": "La Nueva España",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMHNSVEx1cFlSNERoTWJYY2dvdXhHZENFYUpEaGdwb1l0bTR4WC1nbUFQY0MtTjVqd1Z6UzJzT01TdVdneUI2U29WVGFROFR5SERGaldyTVJQSTZuNlBoYk8wREpSSHJQN2o2Qm51MGlXN1NhWm9DYk51cHJwWG0zX2RZVmo2NHIyc3lkYkxZV3ItNmItNm1JSThpSjVaQ3pvV2JwTFlWX2lVUnVmeXfSAbMBQVVfeXFMTVV2bmwwZWh6OUpEcl9JQTRfdTZjRzYtRWhna1JtUXBiS2x4clB1TUdDYWsyVWRoWmZUVjdqRnhBc09oMU1HX1JrZUlfRzBzMGxmSFE3Rk0tMC0zc3BKbndSYU05bTBTTXZyTGhVTE4zaGluYUcyTjYyajlHSzNzVHQ3ajhKYmR1aklSbFBrX0hqOFJaYjh4dTNHWTV2bTRialpJdURQZ21lbVVaNGFpbC1PZ3M?oc=5",
+        "date": "Fri, 04 Dec 2026 13:58:18 GMT",
+        "summary": "El Grupo Covadonga, epicentro del hockey femenino nacional durante estos días: “Estamos ilusionados con repetir la experiencia del año anterior”    La Nueva España"
       },
       {
-        "title": "Sobre el terreno: Lamine Yamal, la NBA y el béisbol caribeño sacuden el mundo del deporte - Debate",
-        "source": "Debate",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQzVOdDktakVNU1ZROFZwVjhNZVI3ZmxCejZEQzh3T0pTVGZtaDl0ZUM4ak4wNTYyVlE5RS1VcHZIUHlzVTVZNktzaTUycEhSYW1Ddk1QY2kwZXpVeGpzVWJkSjlQdXFRQUVrRGluUEY4U2tDNEduTC1NSk4yVVpYeE5PVlZhQk5VUVl4ckhITDlDX2ZZYk9QVU10eU45U2NhZXd3UktUMWxNd2JJdm5hSE9pSDZSbmRtVm84aXU4SmJaZ3lPZldiMVRQbFFrMDBwZDlVOU8wdE0?oc=5",
-        "date": "Fri, 04 Dec 2026 02:08:33 GMT",
-        "summary": "Sobre el terreno: Lamine Yamal, la NBA y el béisbol caribeño sacuden el mundo del deporte    Debate"
+        "title": "Fin de semana cargado de deporte: Fórmula 1, semifinales del fútbol argentino y grandes partidos internacionales por TV - Radio Rafaela",
+        "source": "Radio Rafaela",
+        "url": "https://radiorafaela.com.ar/deportes/fin-de-semana-cargado-de-deporte-formula-1-semifinales-del-futbol-argentino-y-grandes-partidos-internacionales-por-tv",
+        "date": "Fri, 04 Dec 2026 13:45:00 GMT",
+        "summary": "Del viernes 4 al domingo 6 de diciembre habrá una intensa agenda deportiva, con Franco Colapinto en el Gran Premio de Abu Dhabi, las semifinales del Torneo Clausura, Colón buscando llegar a la final por el ascenso y destacados encuentros de las principales ligas europeas. Conocé los horarios y dónde ver cada competencia.",
+        "image": "https://cdnartic.ar/lDM3GxJIKGSU9aCga0Wv-P8_ew0=/1200x630/smart/filters:format(jpeg):quality(70)/https://radiorafaela.cdnartic.ar/media/2025/03/agenda.jpeg"
       },
       {
-        "title": "Ligas nacionales alzan la voz en pugna de poder del fútbol por temor a una 'Superliga global' - Los Angeles Times",
-        "source": "Los Angeles Times",
-        "url": "https://www.latimes.com/espanol/deportes/articulo/2026-12-03/ligas-nacionales-alzan-la-voz-en-pugna-de-poder-del-futbol-por-temor-una-superliga-global",
-        "date": "Fri, 04 Dec 2026 00:53:00 GMT",
-        "summary": "Las ligas nacionales, que son la base del fútbol profesional en todo el mundo, están alzando la voz en medio de una pugna de poder de cara a la votación para elegir al presidente de la FIFA y ante un plan para ampliar el Mundial de Clubes, que —según afirman— equivaldrían a “la creación de una…",
-        "image": "https://ca-times.brightspotcdn.com/dims4/default/139ae82/2147483647/strip/true/crop/6647x3490+0+471/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Ff7%2F0a%2Fbab40d3644729a9f359248e9c05e%2F6c8b97e6c30b4a60a4e72eb0a7612a92.jpg"
+        "title": "Selección Mexicana de Hockey 5s firma un arranque perfecto en Uruguay y busca el boleto al Mundial 2027 - Infobae",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/mexico/deportes/2026/12/04/seleccion-mexicana-de-hockey-5s-firma-un-arranque-perfecto-en-uruguay-y-busca-el-boleto-al-mundial-2027/",
+        "date": "Fri, 04 Dec 2026 13:42:00 GMT",
+        "summary": "El representativo nacional destacó por su poder ofensivo en Montevideo, donde busca conseguir uno de los tres boletos disponibles para la justa mundialista",
+        "image": "https://www.infobae.com/resizer/v2/ZG5FSM6XARA3PL62AGESWHHFWE.jpeg?auth=b9c442f05f607ba63a31ad80fa2dd561e19c9df3e9d826838843e6a4697f2688&smart=true&width=1024&height=512&quality=85"
       },
       {
-        "title": "Hockey: terminó la temporada del “Bata” con un título - Infoeme",
-        "source": "Infoeme",
-        "url": "https://www.infoeme.com/deportes/2026-12-3-21-23-11-hockey-termino-la-temporada-del-bata-con-un-titulo",
-        "date": "Fri, 04 Dec 2026 00:23:47 GMT",
-        "summary": "Durante el transcurso del último del domingo, el hockey de Estudiantes punto final a una gran temporada y fue con definición en dos categorías y fue con título en Sub19.",
-        "image": "https://pxbcdn.infoeme.com/infoeme/122026/1796343782619.webp?cw=1200&ch=630"
+        "title": "Básquet: el Iguazú Tenis Club cierra un año de crecimiento y apuesta a sumar nuevos jugadores - La Voz de Cataratas",
+        "source": "La Voz de Cataratas",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT1VKUWFJTEt1VjY5VUdnN0E2ZkFCOTJhUld2MXRZZG5KTWYtUGZ2UGl1empKM3ktODhzUDJuSHFQT3RseFRRQnloWlJJV19CQzdvVExMNU03YVREQ1psWlBydGZxWUtwN1ZOdndBU0VxZmprdVlnVklvSnJWSUNJTDUwOG44OXFVOG42ZjFfNzctbG9YNE1fM1BGUEU2T1FHRmVSdlByS2Z5aU9JbjZTdUhmdHVpbjl2MHJscGVia0x3azR4UV9GeWNNMnFIUQ?oc=5",
+        "date": "Fri, 04 Dec 2026 13:14:15 GMT",
+        "summary": "Con aproximadamente 25 alumnos distribuidos en cuatro categorías infantiles, la escuela de básquet del Iguazú Tenis Club realiza un balance positivo de la temporada 2026. La participación en encuentros deportivos, el aprendizaje y el acompañamiento de las familias marcaron un año de crecimiento, con nuevos objetivos para 2027."
       },
       {
-        "title": "La agenda de TV y streaming del viernes: Colapinto en la Fórmula 1, Mundial Sub 17, Ligas de Europa, Euroliga y el Mundial de natación - La Nación",
-        "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/deportes/la-agenda-de-tv-y-streaming-del-viernes-colapinto-en-la-formula-1-mundial-sub-17-ligas-de-europa-nid03122026/",
-        "date": "Fri, 04 Dec 2026 00:06:00 GMT",
-        "summary": "La actividad deportiva disponible a través de las pantallas",
-        "image": "https://www.lanacion.com.ar/resizer/v2/franco-colapinto-afronta-el-ultimo-fin-de-semana-QCOS5WRO3RHWXJMNCLLAKWPCJE.jpg?auth=3ac7cd0c3fb6e665874d581032dda4d21657ae5913e4171d2a6e4dccf1dc33b5&width=1200&height=800&quality=70&smart=true"
+        "title": "Trail Blazers sigue sumando victorias en la NBA - Líder en deportes",
+        "source": "Líder en deportes",
+        "url": "https://www.liderendeportes.com/basketball/nba/trail-blazers-sigue-sumando-victorias-en-la-nba/",
+        "date": "Fri, 04 Dec 2026 13:10:00 GMT",
+        "summary": "Deni Avdija anotó 27 puntos, repartió 10 asistencias y capturó ocho rebotes en el juego",
+        "image": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Deni-Avdija-1.jpg"
       },
       {
-        "title": "Hockey santacruceño: nueve títulos nacionales, crecimiento sostenido y el desafío de seguir haciendo historia - La Opinión Austral",
-        "source": "La Opinión Austral",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZkpHRENiQThlLXdfamt4QjBhQU8yR09IVmhvQUFjU3RJa0R1YjFOcjhkc2RVc3lXaW1fdHJuTkhENmIzcUtHWmRZaDZpcVJYWVlPcDVBRklscW9DcFlxUXV6TWRyRjFKUjBOUHppbGRGWF9qRXhwcmNZbHJIbkdQSU14TjB0UFZ4UWZNWlNjeFBtWWhIdk1BVFFuV0k4dmVBTDM1bm05Z3JxTWJJOFVlclBuNTF5Ykw5U0VmRE5VSDEtazVEcEN0eXoyU0hrZkRFUjF2OW9VQU5XWFlVSVFPMjA1bWJLUUtOcXlRWmZSN3ZZZw?oc=5",
-        "date": "Thu, 03 Dec 2026 23:35:42 GMT",
-        "summary": "Hockey santacruceño: nueve títulos nacionales, crecimiento sostenido y el desafío de seguir haciendo historia    La Opinión Austral"
+        "title": "Nuevo impulso al deporte con el inicio de las obras de un innovador campo de fútbol 11 - Revista 360y5",
+        "source": "Revista 360y5",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObnh5ZEhoLTRpdTFWRTExMlRRZGVnQXJGbEtpRjRNTzNVamtVdE1mcG1FdkFwVVVlbUJpd1ZEVlVsVGF4aVF0aGZVeV9nN3d4dGdtdkRDVTdoMzB2MGoxMUxNRlVRMlZ6MkgwQWo3aGpDMk1iWjdYVm5oSEE4ZjVLc2d1bmZ0QlVONnF3UGFEcW8xQXhRT0ZLZkpDNHRjaFlOU1dLZVZ2SQ?oc=5",
+        "date": "Fri, 04 Dec 2026 11:14:43 GMT",
+        "summary": "Nuevo impulso al deporte con el inicio de las obras de un innovador campo de fútbol 11    Revista 360y5"
       },
       {
-        "title": "El fútbol que se juega con los oídos: así viven este deporte las personas no videntes - El Universo",
-        "source": "El Universo",
-        "url": "https://www.eluniverso.com/deportes/campeonato-ecuatoriano/el-futbol-que-se-juega-con-los-oidos-asi-viven-este-deporte-las-personas-no-videntes-nota/",
-        "date": "Thu, 03 Dec 2026 20:43:00 GMT",
-        "summary": "Para estos deportistas, entrar a la cancha significa dejar atrás las preocupaciones y encontrar en el fútbol un motivo para seguir adelante.",
-        "image": "https://www.eluniverso.com/resizer/v2/PFXESOXQFZGKTM2IFQYAIBAMGQ.jpg?auth=edd21449bfe55f5039e83c03d17df3793ef8079e470b9790bfbea62f1f947e4f&width=1036&height=670&quality=75&smart=true"
+        "title": "Puerto Madryn llevará su propuesta de Fútbol Valorado a un encuentro patagónico - LA17",
+        "source": "LA17",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaER0ejFOd043OEk2Z2hfalVRa2NYbUZvTGNNU0pDcjE2V21tZVBYQW1GWmFjT2cyTWU3aktzNUpISkVTSzF1Mjd4NXZPcHNUTFMxOS1TQ1BFYWk3Y2VUT1JGMlRPcTZoVmxzc1I2WXVFOVEzN2t6U1MzTWFUSGl4UXpuSlMxR3FSeGZvbS1DMy02dl9pN2h6bVdicWdkSk1ZX2Jxc0R5UGRNbmNCUXFtalFhVQ?oc=5",
+        "date": "Fri, 04 Dec 2026 10:00:00 GMT",
+        "summary": "Puerto Madryn llevará su propuesta de Fútbol Valorado a un encuentro patagónico    LA17"
       }
     ],
     "seny": [
