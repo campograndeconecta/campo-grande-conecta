@@ -1,87 +1,118 @@
 {
-  "updated": "08/12/2026 21:03 UTC",
+  "updated": "09/12/2026 08:53 UTC",
   "sections": {
     "local": [],
     "rionegro": [
       {
+        "title": "Southern Energy inició el tendido del gasoducto submarino que abastecerá al Hilli Episeyo - El Cronista",
+        "source": "El Cronista",
+        "url": "https://www.cronista.com/negocios/southern-energy-inicio-el-tendido-del-gasoducto-submarino-que-abastecera-al-hilli-episeyo/",
+        "date": "Tue, 08 Dec 2026 23:07:48 GMT",
+        "summary": "Los trabajos comenzaron en Fuerte Argentino, a unos 35 kilómetros de Las Grutas, e incluyen el despliegue de una cañería de 20 pulgadas de diámetro y 5 kilómetros de longitud. En esta etapa participan unas 180 personas, tanto en tierra como en el mar.",
+        "image": "https://www.cronista.com/resizer/v2/SBCAWJWCMFHJ7GCWT5JX4E2FNI.jpeg?auth=0903d24414590c1b7e0fe2e256801b3446b92e44fb96a5d5b4de50bb065dffef&height=630&width=1200&quality=70&smart=true"
+      },
+      {
+        "title": "Día de la Policía: Weretilneck reivindicó la vocación y ratificó su compromiso con la fuerza - ANR :: Agencia de Noticias Roca",
+        "source": "ANR :: Agencia de Noticias Roca",
+        "url": "https://www.anroca.com.ar/noticias/2026/12/08/236267-dia-de-la-policia-weretilneck-reivindico-la-vocacion-y-ratifico-su-compromiso-con-la-fuerza",
+        "date": "Tue, 08 Dec 2026 21:51:23 GMT",
+        "summary": "Durante este mes, 280 nuevos policías se incorporarán a la fuerza, sumando personal para reforzar la prevención.",
+        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/89/47/2894776_cd9f53032e47d099e14a7b00e8b16b799fa0ab30541e79ee95552142c3560a2e/lg.webp?_v=v3-117"
+      },
+      {
+        "title": "Río Negro recordó que los medicamentos solo pueden venderse en farmacias habilitadas - Noticias de Bariloche",
+        "source": "Noticias de Bariloche",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWmxLNXJna0V5S1RRZjNZQVE0NUI1ZEJ5N1J2ZUJ4TnUxRUh1Q0t1XzUyb2xmeno4RWdQaUIxd1dQcDg0ZzVDZWs4UEFURnF3WFgwanh4R2t2TVlxeGpjaGktR0hvcFBaY1d6RjR1bmN3aU5kWWZhRWJ2QlNzcV9WN010dVNweWVTYjhDMDR5V3NyaUxuZm9odXJKTlNhSUNYeHFEYnBidVJjamFicjk4YWU3Y2s3RktwSFlTTkR5X3Q2UdIBxwFBVV95cUxQb09VT2Mxd3Jjd0tZbGJEUWRTNENWY1hmdHdGNEpQT2toU0NqVGF4T2tDMnI3NG9oc1doSlpWSkk2MW9EelhKTXFnX1lwNTBtSjVNRGhIRVI4ZUo1blBSeDloc3FkU0JLVkNjbW00MlRlS2VZczlCeGNWcUFKRGV0LVY4Z1BPNjlqWUJ3MzhteXpsbmt0dV9WaTV2RERoTmVxWmY4RENKcjNydTJVVGxPVmZoREdzZkt6N0tUdFM2WlVyUVJWVVE0?oc=5",
+        "date": "Tue, 08 Dec 2026 21:45:00 GMT",
+        "summary": "Río Negro recordó que los medicamentos solo pueden venderse en farmacias habilitadas    Noticias de Bariloche"
+      },
+      {
+        "title": "Southern Energy suma 180 personas al tendido de un ducto submarino de 5 kilómetros en Río Negro - LA17",
+        "source": "LA17",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUEo1WVpWckN6SFF1RkJVY09nUWtyeFpwWTlzZkJidGdjNlhUZXExRlVWVEh4SE9pQlFhRWU2WjFRbUdPV213UHZkZnVNcUxrYVZjdklFSEtNdHpETHBIVkFxY0ZhaEd4ZjRQdXZSaFVBNlVlNDR2RGh3Z1VwNXgzTTdIWFR5R1dESXE5TzlnLU1PYmJ5ZU4xaGEyLWJYeVFMYlQ2TFg4N0RMRmRsVURlZDNYNjVWWTlaUUI0MmFDYmEya0ZkTkZRZQ?oc=5",
+        "date": "Tue, 08 Dec 2026 21:35:00 GMT",
+        "summary": "Southern Energy suma 180 personas al tendido de un ducto submarino de 5 kilómetros en Río Negro    LA17"
+      },
+      {
         "title": "Río Negro en un libro: dos años de viajes para retratar los sabores, las historias y la identidad de la provincia - Diario El Cordillerano",
         "source": "Diario El Cordillerano",
-        "url": "https://www.elcordillerano.com.ar/noticias/2026/12/08/277469-rio-negro-en-un-libro-dos-anos-de-viajes-para-retratar-los-sabores-las-historias-y-la-identidad-de-la-provincia",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQajJsLWlNUEY5TUhsV0tpOEFpYlRraGg1a3hfZ3VRYkpzUG04clJYcDVTakpnTTNUSTBxLU5YV01LdTVLUkdVN3VJUU5yMnduYkxLOWNjM2RaTGdNZl9RR3JlbUdOeXFWeHB1eGFOdDk0bEJtUWthZW9zZGlFNG1wbDYyUExwRWJPS3Boc1hoOVpNYzNYZjVGR1FCWGNrZWl0Y3lwUmpYTmlsZVVfOXpmT3VrQ1lGRDFoX09fN0VZem52cnhlVjNPbWx6N1hKOUNCWUx4Z1NEaF9ROEFpc1ZZQ2M3ZFl6ZmVlWllVSWNyRUtBYTFpZmgxWjlrN3hPVGxNb0HSAYcCQVVfeXFMUGx0aHJpUkNaUWNaUE9Ea05ZNFBtV0pmdkxjMDhOdFhFN0hhUmdrTkl5WE9INmN1azJqRm9odzEwSGJfRjg0cmNKWkp6X1N0SkUyMGtUdnYyU1E2TTVWeVJCc2RzYksxMERMYW41RnJNcnk2b3dEYUY0eVNTOEd2YXI3TDdncjk0Nzh6X2xLeDJ5Y2ZmTlZZYkFqUWFkZ2QxNThIenBZZzZCdHV5MHQ2aE81d1lTMVZGMEJZc1l0YlkyNTFwdGdrd3V3UVZKUWlqRnN4c1ozUHg3bEJMQ3pDSE5WUmt4bkVrTDEzU2YtckI4RUlqeVViS1pocjRzX3ZGcjdXWVI3c0k?oc=5",
         "date": "Tue, 08 Dec 2026 19:09:08 GMT",
-        "summary": "Carlos Snaimon y el fotógrafo Chiwi Giambertone recorrieron distintos puntos de Río Negro para construir una obra colectiva que reúne a productores, cocineros y protagonistas de la gastronomía regional. “Es un libro donde están reflejados muchos sueños de muchas personas”, destacaron. El proyecto fue impulsado por la Agencia de Desarrollo Económico",
+        "summary": "Río Negro en un libro: dos años de viajes para retratar los sabores, las historias y la identidad de la provincia    Diario El Cordillerano",
         "image": "https://elcordillerano-s3.cdn.net.ar/s3i233/2026/12/elcordillerano/images/02/89/30/2893030_9c9d886f89c3e7deb75fb7a34156f227e5ad70c8511ee0cff63c6a2de2dd2b55/lg.webp?_v=v3-1222"
       },
       {
-        "title": "Weretilneck en Choele Choel: anunció obras en la rotonda, viviendas para policías y nuevas inversiones en seguridad - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://www.anroca.com.ar/noticias/2026/12/08/236213-weretilneck-en-choele-choel-anuncio-obras-en-la-rotonda-viviendas-para-policias-y-nuevas-inversiones-en-seguridad",
-        "date": "Tue, 08 Dec 2026 18:51:50 GMT",
+        "title": "Weretilneck en Choele Choel: anunció obras en la rotonda, viviendas para policías y nuevas inversiones en seguridad - Cipo360",
+        "source": "Cipo360",
+        "url": "https://www.cipo360.com.ar/noticias/2026/12/08/87035-weretilneck-en-choele-choel-anuncio-obras-en-la-rotonda-viviendas-para-policias-y-nuevas-inversiones-en-seguridad",
+        "date": "Tue, 08 Dec 2026 18:51:54 GMT",
         "summary": "Durante el acto por el Día Provincial de la Policía, el gobernador repasó las medidas implementadas en materia de seguridad, destacó la incorporación de tecnología y reconoció las dificultades salariales de los efectivos.",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/89/45/2894541_e5f9b95aa34b745d25f3f7fb155d0dfea4f87e21ec472bbff8435588d5b08a8f/lg.webp?_v=v3-117"
+        "image": "https://cipo360-s3.cdn.net.ar/s3i233/2026/12/cipo360/images/02/89/45/2894543_0f2663b601c1ca9c705f74cafca54ba3208a1c3633ab50a113fb0b01b5aed951/lg.webp?_v=v3-151"
+      },
+      {
+        "title": "Día de la Policía de Río Negro: por qué se celebra el 8 de diciembre y dónde serán los actos de hoy - LCR Diario Digital",
+        "source": "LCR Diario Digital",
+        "url": "https://www.lcr.com.ar/noticias/2026/12/08/61418-dia-de-la-policia-de-rio-negro-por-que-se-celebra-el-8-de-diciembre-y-donde-seran-los-actos-de-hoy",
+        "date": "Tue, 08 Dec 2026 18:08:49 GMT",
+        "summary": "La fecha fue establecida mediante un decreto provincial en 1969. Habrá ceremonias simultáneas en Roca y Choele Choel, sede del acto central.",
+        "image": "https://lcr-s3.cdn.net.ar/s3i233/2026/12/lcr/images/02/89/45/2894511_a91971ec39a3e5c27e0670cee5b1835793978cb97ec047e348cad39ee701fe8c/lg.webp?_v=v3-107"
       },
       {
         "title": "Interés de Japón en Vaca Muerta: empresas recorrieron yacimientos y evaluaron inversiones bajo el RIGI - Diario Río Negro",
         "source": "Diario Río Negro",
-        "url": "https://www.rionegro.com.ar/energia/interes-de-japon-en-vaca-muerta-empresas-recorrieron-yacimientos-y-evaluaron-inversiones-bajo-el-rigi-4829877/",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeUNhYnhCWExicHRmVFRWdXl4bTBKcngyakNvTkEtNm1ZdndIUUJpZGdyYURGNmNHNFBSSTFLZ21XaDNoVTNld1pueE9hSmZjOFgtNWVKS3lFVUJFWENJMGtkREVlRkQtcXJ5VVZuRnk1YjBaYUZlYnlUck51Q2k3NGdjSElFaFFXa2l6M0YtX3JGeTVTTExlQzc0V2dBSFdLMDdtazNidExIOEF5eW9XY0VlajR4ZVI2S1YzZ2dlOTFSa05JdnJhRzBQcnVScUNoVXFFQ1V3YjJYN1U1SzVZ0gHnAUFVX3lxTFBBR09OYlNCT1JpWHFiakpHWWZrT3A5bW9OYkpNUFhSNWJ6dGRqbWRJWEVBQUpSRmRzRkx6WkNYQzdvQzNJdGhBTmJCakZXU19EUjFzTmVsclhyT2NGOEdkR05fWWVuVWZOaGh6R09WTFRBVGVwMzlHdVZLX0VuLTh2MkdMRWJXeUdROG9KaDRuWkEzR18zN29KemNMWFFiSTY1aV9ZZzlEYWpRQmczUVFhdU9GQXpnSWpjMl9XYnEyMk9Cb3RPTUxEa1IxbXpPX1duYXdQRjg3a2poZkdmSksyU2MzSkJDZw?oc=5",
         "date": "Tue, 08 Dec 2026 17:48:03 GMT",
-        "summary": "Organizada por el organismo oficial JETRO, la delegación asiática integrada por 27 ejecutivos visitó las operaciones de Tecpetrol y Vista Energy en la Cuenca Neuquina, además de mantener encuentros clave en Buenos Aires con YPF, autoridades nacionales y el IAPG para analizar el potencial hidrocarburífero y las garantías legales del país.",
+        "summary": "Interés de Japón en Vaca Muerta: empresas recorrieron yacimientos y evaluaron inversiones bajo el RIGI    Diario Río Negro",
         "image": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/1796154083292.jpg?w=1200&h=630&crop=1&resize=1200,630"
-      },
-      {
-        "title": "Rutas 22 y 151: Weretilneck confirmó una nueva etapa de obras para 2027 - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://www.anroca.com.ar/noticias/2026/12/08/236204-rutas-22-y-151-weretilneck-confirmo-una-nueva-etapa-de-obras-para-2027",
-        "date": "Tue, 08 Dec 2026 16:36:11 GMT",
-        "summary": "El gobernador detalló las intervenciones que se realizan en distintos tramos de las rutas nacionales y anticipó una nueva etapa de trabajos entre febrero y marzo.",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/89/43/2894389_edf3bc2c2b4d02dc0e8902c1fd9c048664c1ebc6e7c210e03bb87848bbdd9100/lg.webp?_v=v3-117"
-      },
-      {
-        "title": "El Sistema Federal de Búsqueda de Personas enviará refuerzos para encontrar a Romina - Ahora Calafate",
-        "source": "Ahora Calafate",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaUwzUmVhMXBHcXAyaUdYeldhNW9RRWFmUElnOFlxa0JVT2pwdXQzVU9jNFNWSkhQNmhxRnRDNGtqNzctY0FyYmNLaUxFTXc3azBDQTctd1RXQ0VLQ3A4NjRONWpOLXVTTDctWk5KZ2dXMkxfeTBxTXVZTTRnS1hYbFVJVXBuR1RONTFNWUlNUnMxZHFpbVpLS0Q4b2Q4M0tXejZNVjhLbzBrUlRUX19Gcl9IYV9URDMwOEE00gG7AUFVX3lxTE9pTDNSZWExcEdxcDJpR1h6V2E1b1FFYWZQSWc4WXFrQlVPanB1dDNVT2M0U1ZKSFA2aHFGdEM0a2o3Ny1jQXJiY0tpTEVNdzdrMENBNy13VFdDRUtDcDg2NE41ak4tdVNMNy1aTkpnZ1cyTF95MHFNdVlNNGdLWFhsVUlVcG5HVE41MU1ZSU1SczFkcWltWktLRDhvZDgzS1d6Nk1WOEtvMGtSVFRfX0ZyX0hhX1REMzA4QTQ?oc=5",
-        "date": "Tue, 08 Dec 2026 16:27:00 GMT",
-        "summary": "El Sistema Federal de Búsqueda de Personas enviará refuerzos para encontrar a Romina    Ahora Calafate"
-      },
-      {
-        "title": "Las elecciones en Río Negro serán entre mayo y junio - NQN3",
-        "source": "NQN3",
-        "url": "https://nqn3.com/actualidad/las-elecciones-en-rio-negro-seran-entre-mayo-y-junio.htm",
-        "date": "Tue, 08 Dec 2026 15:37:41 GMT",
-        "summary": "Noticias de la provincia de neuquen",
-        "image": "https://nqn3.com/galeria/fotos/2026/12/08/o_1796744310.jpeg"
-      },
-      {
-        "title": "Día de la Policía de Río Negro: “El sacrificio del personal policial es lo que debemos valorar permanentemente” - NoticiasNet",
-        "source": "NoticiasNet",
-        "url": "https://www.noticiasnet.com.ar/noticias/2026/12/08/238733-dia-de-la-policia-de-rio-negro-el-sacrificio-del-personal-policial-es-lo-que-debemos-valorar-permanentemente",
-        "date": "Tue, 08 Dec 2026 14:49:04 GMT",
-        "summary": "El titular de la comisaría 1º, Andrés Quezada, habló con NoticiasNet y reflexionó en esta fecha tan particular. Sostuvo que la fecha permite renovar compromisos.",
-        "image": "https://noticiasnet-s3.cdn.net.ar/s3i233/2026/12/noticiasnet/images/02/89/41/2894151_8a238b7577f87dfbb2da5f6898a260addb325debc9f5207b24faf6d6cd93f36f/lg.webp?_v=v3-1240"
-      },
-      {
-        "title": "Día de la Policía de Río Negro: por qué se celebra el 8 de diciembre y dónde serán los actos de hoy - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://www.anroca.com.ar/noticias/2026/12/08/236168-dia-de-la-policia-de-rio-negro-por-que-se-celebra-el-8-de-diciembre-y-donde-seran-los-actos-de-hoy",
-        "date": "Tue, 08 Dec 2026 11:23:15 GMT",
-        "summary": "La fecha fue establecida mediante un decreto provincial en 1969. Habrá ceremonias simultáneas en Roca y Choele Choel, sede del acto central.",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/89/38/2893857_4ba7bcfa54a2ec05185db6c326db17c9fdcb79e0b957d89357d51d95d40744aa/lg.webp?_v=v3-117"
       }
     ],
     "neuquen": [
       {
+        "title": "Rolando Figueroa confirmó que buscará su reelección como gobernador de Neuquén - Clarin.com",
+        "source": "Clarin.com",
+        "url": "https://www.clarin.com/politica/rolando-figueroa-confirmo-buscara-reeleccion-gobernador-neuquen_0_URZet2Vw2z.html",
+        "date": "Tue, 08 Dec 2026 20:21:24 GMT",
+        "summary": "El actual gobernador irá por un nuevo mandato.Las elecciones se desarrollarán el 14 de febrero.Este viernes vence el plazo para la presentación de candidaturas.",
+        "image": "https://www.clarin.com/img/2026/11/09/ojYIfXHGi_2000x1500__1.jpg"
+      },
+      {
+        "title": "Figueroa anunció su candidatura a la reelección - NQN3",
+        "source": "NQN3",
+        "url": "https://nqn3.com/actualidad/figueroa-anuncio-su-candidatura-a-la-reeleccion.htm",
+        "date": "Tue, 08 Dec 2026 20:15:17 GMT",
+        "summary": "Noticias de la provincia de neuquen",
+        "image": "https://nqn3.com/galeria/fotos/2026/12/01/o_1796119963.jpg"
+      },
+      {
+        "title": "Figueroa buscará la reelección: empleo, inversiones y Vaca Muerta, los ejes de su candidatura - Diario 7 lagos",
+        "source": "Diario 7 lagos",
+        "url": "https://www.diario7lagos.com.ar/noticias/2026/12/08/81287-figueroa-va-por-la-reeleccion-para-profundizar-los-cambios-en-neuquen",
+        "date": "Tue, 08 Dec 2026 20:05:42 GMT",
+        "summary": "El gobernador anunció que competirá por un nuevo mandato en la elección del 14 de febrero. Neuquén lidera la generación de empleo y se prepara para exportar gas natural licuado.",
+        "image": "https://cdn4.diario7lagos.com.ar/s4/2026/11/30/diario7lagos/images/29/82/298244_4fa32718223cab6392c5f790f3336ee20e4e946668cf2afc4299b462b812caca/lg.webp?_v=v3-28"
+      },
+      {
         "title": "Rolando Figueroa anunció oficialmente que buscará la reelección como gobernador de Neuquén - NoticiasNQN",
         "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/08/363818-rolando-figueroa-anuncio-oficialmente-que-buscara-la-reeleccion-como-gobernador-de-neuquen",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTHROSkUyQXNMOGpkVlg5TnFFS192ZG80bXZfM0c2bGJRWVcwdkhYMEE5ajlBSWVxNmZBaEM3Z3l4MW5qVE91R0tHWFZNT25ucFJEaW9DZkFFaFhmblJfQ0VJNmE3QTZPc3JzODVrY2lYTjNRN2h2VUc3THhMYUpnUUNWak54ZFdsT3FKdGFha25TaGdYQ2FXVmdLTmdReUdDdnRTekxhNjVmQnR4bEhyZFhTVGVuSUFkdWlCV3lSSDlIOG94LUNvT1Fxd21XaXVFMlNkVFk0cy14VThTN3U3UmtR0gHnAUFVX3lxTE14dmYxRVQ0TzhLN2p6RUpuSkxaejc3RnpmbXNnU1lGLWRSWVduSzhLdmFBRWxTd203X1JwbmkxWmNwTWRlbXJKSXgzYXZEdUNxVGFTbi1xeUI2YktfNE5DSlZMd2RwY0hsdWJTdThBeFBoakhfRmdteFE5ZkpXVkZTMFFtS0Y2dHhWNDlhaVBBalF5SU1UOWxSX0VoRGF0R3JzRGphcndPWUNDUHA3X2xmNFBxR3VoSExualA5eWczRk10SmNwcGRjS3Q1NEVNSE5KS3p5WG1tLThOS0RtMHlDQWlJTkdrUQ?oc=5",
         "date": "Tue, 08 Dec 2026 19:58:48 GMT",
-        "summary": "El mandatario confirmó su decisión a través de un mensaje grabado desde la casa de sus abuelos, donde transcurrió parte de su infancia. Planteó que la provincia atraviesa un cambio generacional y aseguró que buscará continuar con el proceso de transformación.",
+        "summary": "Rolando Figueroa anunció oficialmente que buscará la reelección como gobernador de Neuquén    NoticiasNQN",
         "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2026/04/noticiasnqn/images/02/56/76/2567667_18c737e006771280f7d73161e38899e79f71cb7d85f3ff834631d221f9089ff0/lg.webp?_v=v3-245"
+      },
+      {
+        "title": "Crimen de la nena de 3 años: investigan antecedentes de violencia y el juicio podría realizarse en 2027 - LCR Diario Digital",
+        "source": "LCR Diario Digital",
+        "url": "https://www.lcr.com.ar/noticias/2026/12/08/61436-crimen-de-la-nena-de-3-anos-investigan-antecedentes-de-violencia-y-el-juicio-podria-realizarse-en-2027",
+        "date": "Tue, 08 Dec 2026 19:37:50 GMT",
+        "summary": "La investigación por el asesinato de la niña de tres años, oriunda de Pomona, continúa con medidas probatorias pendientes. Su padre, Carlos Arias, permanece en prisión preventiva, mientras que la querella trabaja en la reconstrucción de los antecedentes de violencia en la relación de pareja.",
+        "image": "https://lcr-s3.cdn.net.ar/s3i233/2026/12/lcr/images/02/89/46/2894630_c5b1799a0dfdf5008e34cf735885dc5deb22f88f11afb43e5ad8075fc7b2491e/lg.webp?_v=v3-107"
       },
       {
         "title": "El Niño favorecerá nuevas tormentas en Neuquén y anticipan un miércoles de mayor inestabilidad - NoticiasNQN",
         "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/08/363794-el-nino-favorecera-nuevas-tormentas-en-neuquen-y-anticipan-un-miercoles-de-mayor-inestabilidad",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORjJMenNveHVWbVR1ekY0ZTJKamtKczhsbXVzSXV1dDBUN1dGNlk1RVhrVDhMRmU2WEhHcUxhWmc0LXo3MlJhcTZEaXVmTmZoWl9KaDJGcHA2NEc2UkhIWjduTFJreGVWSGI5RE80LW54bFFkd0ptVUhlV1pSNEtBTzBGNU9hckwyUExKOV92UENBdFhZZ2FIVnFmN1JwdU5mRXhieGxmNWJCNEwwcmJNMFZObExoZlAtYkNSaWMzZzNCV3VPTHpEV08zSTZkNjBxcUxsNzNMTVZqc0dXRVBpWnhyWWQ1RlHSAewBQVVfeXFMTXkydm1RZFV6UHZaTVJ5b3RnWXhyMVVfN1V1TVJqOGFwYnhqNjZQd21nNC1mNWhSc2dRajBUbjBCSWRRaHRjWTJpcVBuN1RmSnViTjZZa05OU2lZenBQRWxIWDE2ZEE3NTc5S0wzRHNrVE1kRE13ZFlEVFl1NEdWTmtLWlpSOEJmUndCcTBlSUpWUHhSN1R2X0FXY0ItQS1hbERieTJNMEpvc1JRU0xtZ1owdl85d2QxLXBXbVMtRHgzUm9lcTZrTll3ODI0cWIydXdDVzQ0OGp2cnA5dFpBaXNkZ0hvc3VaYmNFRW8?oc=5",
         "date": "Tue, 08 Dec 2026 13:12:41 GMT",
-        "summary": "Las condiciones de inestabilidad se intensificarán este miércoles 9 de diciembre, principalmente en el norte neuquino. En la zona de la Confluencia podrían registrarse precipitaciones y actividad eléctrica durante la noche. No se esperan fenómenos intensos.",
+        "summary": "El Niño favorecerá nuevas tormentas en Neuquén y anticipan un miércoles de mayor inestabilidad    NoticiasNQN",
         "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2025/11/noticiasnqn/images/02/36/44/2364475_340c40f18a01bba50317cbc67c7731798589d8bf18a297809c5325676a363a78/lg.webp?_v=v3-245"
       },
       {
@@ -94,107 +125,76 @@
       {
         "title": "Como nunca antes, Neuquén multiplica las líneas de crédito - Diariamente Neuquén",
         "source": "Diariamente Neuquén",
-        "url": "https://www.diariamenteneuquen.com.ar/noticias/2026/12/08/24350-como-nunca-antes-neuquen-multiplica-las-lineas-de-credito",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ1VpNThnZG9raG5ZNXphNGlaYUFTRFlpTzAwX0wwVlI4UlA2MGcxb2ltZ19QaW1tb2JvaGFqdE5VdXR3cjJaRzFhOEhMTVh1R2txTnZqbzBGcVk1aDNXRnVuOHRETlYwOHBtR0x2UThrc3M5dlJpWkZYcy14TkhmaVgyMVFaa2lnSlh3NlJlaTkxQ1lpU01Zekt4RUdab1poQ2xZR2dZMkZwMl9mTXg2VktMQk9DSXFjNE14TXhB0gHDAUFVX3lxTFAyYmNza3pNMG05aVpiWnp1aUhkanAzXzRrTF9XcHk2dkdXYTkzc0JhcHBUU0hNQUdtYmpuX2xoZ29mNFBZUWs5ZkxqRjNPWm1vdHZic0NTZjhaTDFzSklFTTZwbXJaNE9wRFk1a2lWUUdyZkx0d1lTakQ1SEVNTk4xLVhUdDYwRUdTNlZUTW52SGFQcTVPNEVzRGp3SGdueFZVLVNHWkpXZnJ2VkJZRmFhdTBCaUlMb25JNWhVREZvdlFmdw?oc=5",
         "date": "Tue, 08 Dec 2026 13:06:13 GMT",
-        "summary": "Familias, jóvenes, emprendedores, industrias culturales y empresas cuentan hoy con herramientas financieras provinciales sin precedentes",
+        "summary": "Como nunca antes, Neuquén multiplica las líneas de crédito    Diariamente Neuquén",
         "image": "https://diariamenteneuquen-s3.cdn.net.ar/s3i233/2026/12/diariamenteneuquen/images/02/89/40/2894015_024b608e94c2d984855ec0116ca096368302c9871d4dc367b4580cabc913bc80/lg.webp?_v=v3-105"
-      },
-      {
-        "title": "La provincia del gas extiende sus redes internas - Diariamente Neuquén",
-        "source": "Diariamente Neuquén",
-        "url": "https://www.diariamenteneuquen.com.ar/noticias/2026/12/08/24347-la-provincia-del-gas-extiende-sus-redes-internas",
-        "date": "Tue, 08 Dec 2026 12:59:11 GMT",
-        "summary": "“No vamos a parar hasta mejorar la calidad de vida de cada habitante de la provincia”, aseguró el gobernador Rolando Figueroa",
-        "image": "https://diariamenteneuquen-s3.cdn.net.ar/s3i233/2026/12/diariamenteneuquen/images/02/89/40/2894009_27ee302488dc68728f3250bfff1bc01b6eda0403281df4b9a24d37790828effb/lg.webp?_v=v3-105"
-      },
-      {
-        "title": "Neuquén destinará hasta $10 millones para apoyar festivales y encuentros culturales independientes - NoticiasNQN",
-        "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/08/363767-neuquen-destinara-hasta-10-millones-para-apoyar-festivales-y-encuentros-culturales-independientes",
-        "date": "Tue, 08 Dec 2026 12:03:52 GMT",
-        "summary": "La tercera edición del programa provincial seleccionará 14 propuestas, dos por cada región. La convocatoria está abierta hasta el 10 de enero de 2027 y cubrirá hasta el 60% del costo de cada proyecto.",
-        "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2026/12/noticiasnqn/images/02/89/39/2893911_66a55f582314fa1cc3df2c286666feb27b7eb29243deef56cc6cc710c5a88923/lg.webp?_v=v3-245"
-      },
-      {
-        "title": "Organizan una prueba bimodal para trasladar insumos hacia Neuquén - LA17",
-        "source": "LA17",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOTFPS1U0VmQyU0E5TDR2RW1NbWFpY2hHVUdNWTNMczZCQ09pdFhjUklOdmZWTmh4RzBleU5CZFNUSXJVX0hzOWdIMXdodlRCWnMtbFVLSHFzZTZFc1VUVjdDMm9HV1BKOXMtYmx6WElJZ3llVXNhcUU2SGFRWmVMYVNJejR4ZTdXT291TXJrNEc5QWJtbVBIdzVyT0pfNE5W?oc=5",
-        "date": "Mon, 07 Dec 2026 22:48:00 GMT",
-        "summary": "Organizan una prueba bimodal para trasladar insumos hacia Neuquén    LA17"
-      },
-      {
-        "title": "Gran convocatoria en el primer Encuentro Provincial de Fiestas Populares Neuquinas - NQN3",
-        "source": "NQN3",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzVLVWlDRlRUV1d0OGVBTFRxMFZFekRfTm1YUTNkTHlTT19mYUZXS0FBQUlobG1RYi13VEFfZXJiNlBOVmhVRFNBUjEteF9wTFNTZGx5V1pBX3VUcEVxWkhiOGp2OGRXdDFLTC1iNWktbnBUcjR2TXVvM1BncGc2Yjd2S2dsTS1haGd5Q09veFZXQVMwdzZuX25CRTVEZWFjMEViWU9UX2RvdFFVeEcxOUoxRU3SAasBQVVfeXFMT3VUQ1Q5bExXbVZHdFFPbE5TQlEyb2dNOF9pMU9XMnZoLVYyVFpvYTJ3S05FcTVLMGxrZ0h1VmNGeF8xal91d2RZdmU0YnUzcFMtT25sWkxJS1E4WmtOMzgydEtVNlBHUDZ3ZGd2YkMzQlgxUWFXWFg0S1lnS1VBbTlHeGdPOHNHSzJtdHNZUFVCT19KVlUxWUllV21XM014VDJQdWhLUXlGWjdz?oc=5",
-        "date": "Mon, 07 Dec 2026 21:47:38 GMT",
-        "summary": "Gran convocatoria en el primer Encuentro Provincial de Fiestas Populares Neuquinas    NQN3",
-        "image": "https://nqn3.com/galeria/fotos/2026/12/07/o_1796680140.jpg"
       }
     ],
     "argentina": [
       {
-        "title": "Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del entretenimiento”, dijo el Presidente - La Nación",
+        "title": "Murió Vitico, histórico bajista de Riff y leyenda del rock argentino - La Nación",
         "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-si-yo-tuviera-que-invertir-lo-haria-en-el-sector-del-nid08122026/",
-        "date": "Tue, 08 Dec 2026 20:50:00 GMT",
-        "summary": "Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del entretenimiento”, dijo el Presidente    La Nación   Ver más títulos y perspectivas en Google Noticias",
-        "image": "https://www.lanacion.com.ar/resizer/v2/la-juventud-de-la-libertad-avanza-cierra-sus-Q7QACLHFWZCFJNVHNNPOTWKZYQ.jpg?auth=e4f01d54e564ea33ac276165b19190392addd6b9b5b6e2fb9951a673f8f67faf&width=1200&height=675&quality=70&smart=true"
+        "url": "https://www.lanacion.com.ar/espectaculos/musica/murio-vitico-historico-bajista-de-riff-y-leyenda-del-rock-argentino-nid08122026/",
+        "date": "Wed, 09 Dec 2026 05:51:00 GMT",
+        "summary": "Murió Vitico, histórico bajista de Riff y leyenda del rock argentino    La Nación    Vitico, canciller y gladiador    Página|12    Murió Vitico, histórico bajista de Riff y figura clave del rock pesado argentino    Infobae    Adiós a Vitico, emblema del rock duro argentino y el mejor ladero de Pappo    Clarin.com    Murió Vitico: adiós al Canciller",
+        "image": "https://www.lanacion.com.ar/resizer/v2/murio-vitico-leyenda-del-rock-QDVULSHXIZGM5FHRZTGNDLLGX4.jpg?auth=14fe96f7c7a673cffd76c63d273af6f70abbb9828bf04e5c998cb679c0ad6f5f&width=1200&height=800&quality=70&smart=true"
       },
       {
-        "title": "El Gobierno redobló su ataque al periodismo y apuntó contra Nelson Castro por una opinión sobre Malvinas - La Nación",
+        "title": "Mamdani va a fondo con su plan socialista en Nueva York y desafía a la élite económica con nuevos impuestos - La Nación",
         "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/politica/el-gobierno-redoblo-su-ataque-al-periodismo-y-apunto-contra-nelson-castro-nid08122026/",
-        "date": "Tue, 08 Dec 2026 20:33:00 GMT",
-        "summary": "El Gobierno redobló su ataque al periodismo y apuntó contra Nelson Castro por una opinión sobre Malvinas    La Nación    Pablo Quirno cruzó a Nelson Castro por Malvinas y la base en Ushuaia para blindar a Milei    Cuestión Entrerriana    Nelson Castro habló de las Malvinas y recibió duras críticas: \"Es imposible frenar a los ingleses\"    Vía País  ",
-        "image": "https://www.lanacion.com.ar/resizer/v2/el-presidente-javier-milei-y-el-periodista-nelson-TRL2NCHRQZCN3FJRHJ3YB4YGEA.jpeg?auth=a57a38bb4f36ce32fcce1a71fffc527c7bd327124cdc06fa9a9b8efa2cd7bc21&width=1200&height=800&quality=70&smart=true"
+        "url": "https://www.lanacion.com.ar/estados-unidos/mamdani-va-a-fondo-con-su-plan-socialista-en-nueva-york-y-desafia-a-la-elite-economica-con-nuevos-nid08122026/",
+        "date": "Wed, 09 Dec 2026 05:01:00 GMT",
+        "summary": "Mamdani va a fondo con su plan socialista en Nueva York y desafía a la élite económica con nuevos impuestos    La Nación    \"Tax the rich\": Mamdani revela su plan para aumentar los impuestos a los ricos    CNN en Español    La gobernadora de Nueva York propone más impuestos a los ricos para el cuidado infantil    Clarin.com    El alcalde de Nueva Y",
+        "image": "https://www.lanacion.com.ar/resizer/v2/el-alcalde-de-nueva-york-zohran-mamdani-en-un-5MOUNHOOCJAFLKIBJIUC7UVMTQ.jpg?auth=71370a2e1149fb91bd2115d71fd8ebda3ea3d6df565a73ddc3b3883a9ecad1d4&width=1200&height=800&quality=70&smart=true"
       },
       {
-        "title": "Wall Street avanza de la mano de las tecnológicas y en vísperas de la reunión de la Fed - Ambito",
-        "source": "Ambito",
-        "url": "https://www.ambito.com/finanzas/wall-street-rebota-la-mano-nvidia-y-las-tecnologicas-la-mira-puesta-la-fed-n6353608",
-        "date": "Tue, 08 Dec 2026 20:13:54 GMT",
-        "summary": "Wall Street avanza de la mano de las tecnológicas y en vísperas de la reunión de la Fed    Ambito    Wall Street frenó su repunte, espantado por las tribulaciones de la IA y la Fed    Ambito    Wall Street cierra en rojo y el Nasdaq baja el 1,49 % lastrado por Nvidia y Tesla    Infobae    Wall Street cierra a la baja por Nvidia y el frustrado acerc",
-        "image": "https://media.ambito.com/p/5d9f3a0ea68477973d43069750677edf/adjuntos/239/imagenes/043/284/0043284703/1200x675/smart/mercados-merval-bolsa-acciones-cedears-5.jpg"
-      },
-      {
-        "title": "La Fed definirá mañana la tasa de interés y suma presión sobre la deuda argentina - La Nación",
+        "title": "Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acerca al pedido de los rectores, que definen hoy su postura - La Nación",
         "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/economia/la-fed-definira-manana-la-tasa-de-interes-y-suma-presion-sobre-la-deuda-argentina-nid08122026/",
-        "date": "Tue, 08 Dec 2026 19:50:00 GMT",
-        "summary": "La Fed definirá mañana la tasa de interés y suma presión sobre la deuda argentina    La Nación    Milei sugirió una posible recompra de deuda: \"Uno puede explorar hacer un rescate\"    Clarin.com    \"Desaparece el riesgo país\": Milei abrió la puerta a recomprar deuda si continúa bajando el precio de los bonos    Infobae    Javier Milei anticipó una ",
-        "image": "https://www.lanacion.com.ar/resizer/v2/el-presidente-javier-milei-planteo-la-posibilidad-2KFRGB7UKNERNBKTXXQG7KV4HE.png?auth=0f21938caff095700f9a7330e3baf7fc37c71daff329cd525b2bf0a3f1cf1b52&width=1200&height=800&quality=70&smart=true"
+        "url": "https://www.lanacion.com.ar/politica/presupuesto-universitario-el-gobierno-evalua-flexibilizar-sus-numeros-y-se-acerca-al-pedido-de-los-nid08122026/",
+        "date": "Wed, 09 Dec 2026 04:52:00 GMT",
+        "summary": "Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acerca al pedido de los rectores, que definen hoy su postura    La Nación    El Gobierno define la oferta de fondos para las universidades y busca destrabar el Presupuesto 2027    Infobae    \"Jurisdicción 91\": qué es y cómo funciona la partida que puede destrabar la negocia",
+        "image": "https://www.lanacion.com.ar/resizer/v2/patricia-bullrich-durante-el-informe-del-jefe-de-45GIRAXFYNFYLBVMMYA6N6UL64.jpg?auth=2197a09f8160b7a19bcda60879b06014b9afef5b534182634a6c9f42c29b6619&width=1200&height=800&quality=70&smart=true"
       },
       {
-        "title": "Encontraron muerta a Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate - Página|12",
-        "source": "Página|12",
-        "url": "https://www.pagina12.com.ar/2026/12/08/encontraron-muerta-a-romina-soledad-lescano-diaz-la-turista-desaparecida-en-el-calafate/",
-        "date": "Tue, 08 Dec 2026 18:57:24 GMT",
-        "summary": "Encontraron muerta a Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate    Página|12    Encontraron el cuerpo sin vida de Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate    Infobae    Buscan en una grieta del cerro Calafate a la turista desaparecida hace ocho días    TN    Encontraron muerta a Romina, la turista",
-        "image": "https://www.pagina12.com.ar/resizer/v2/GLYRMQNKNRF65OMHZQD3ZAKFPU.jpg?smart=true&auth=966bba2ced9f3917719d61e0a241283e14d077389962cbd60266c40f6ac79cfa&width=1200&height=630"
-      },
-      {
-        "title": "Corte de agua en Comodoro: qué zonas se quedan sin suministro desde hoy - ADNSUR",
-        "source": "ADNSUR",
-        "url": "https://www.adnsur.com.ar/sociedad/corte-de-agua-en-comodoro--que-sectores-se-quedan-sin-suministro-este-martes-y-miercoles_a6b18280dfb2f2a8ccae501c2",
-        "date": "Tue, 08 Dec 2026 18:55:51 GMT",
-        "summary": "Corte de agua en Comodoro: qué zonas se quedan sin suministro desde hoy    ADNSUR    CORTE PROGRAMADO DE AGUA EN COMODORO PARA RECUPERAR RESERVAS    SCPL    Corte de agua en Comodoro: se interrumpe el servicio por zona para recuperar reservas    Diario Crónica    Comodoro tendrá cortes de agua de 12 horas por zona    El Patagónico    Corte de agua ",
-        "image": "https://adnsur-app.tadevel-cdn.com/hostname/www.adnsur.com.ar/api/v1/image/article/6b18280dfb2f2a8ccae501c2/facebook?v=e4572cc88f989f5fe7bf056b0cb01c2c&s=4e10c03b82ec25dc9cdea0c0b06df35d"
-      },
-      {
-        "title": "Lanzaron al mercado un muñeco inspirado en Lionel Messi: la reacción del jugador al verlo y cuánto cuesta - Infobae",
+        "title": "Duki reveló cómo logró bajar 20 kilos y las peleas que tiene con Emilia Mernes por la comida: \"Me tiene cagando\" - Infobae",
         "source": "Infobae",
-        "url": "https://www.infobae.com/deportes/2026/12/08/lanzaron-al-mercado-un-muneco-inspirado-en-lionel-messi-la-reaccion-del-jugador-al-verlo-y-cuanto-cuesta/",
-        "date": "Tue, 08 Dec 2026 18:04:00 GMT",
-        "summary": "Lanzaron al mercado un muñeco inspirado en Lionel Messi: la reacción del jugador al verlo y cuánto cuesta    Infobae    Barbie lanza el Ken Messi, vestido de Adidas: cuánto cuesta y dónde se consigue    Clarin.com    Leo Messi tiene su propio Ken vestido con los colores de Argentina: “Es increíble tener un muñeco así”    TN    Mattel lanzó un muñec",
-        "image": "https://www.infobae.com/resizer/v2/SNFYWJVFD5HT5BNYL2OGWDSAZY.jpg?auth=0641b4b126733fd16eee297f33f0851ade8b4147cdd9a5e1b5865a4d5923808e&smart=true&width=1024&height=512&quality=85"
+        "url": "https://www.infobae.com/teleshow/2026/12/09/duki-revelo-como-logro-bajar-20-kilos-y-las-peleas-que-tiene-con-emilia-mernes-por-la-comida-me-tiene-cagando/",
+        "date": "Wed, 09 Dec 2026 03:37:00 GMT",
+        "summary": "Duki reveló cómo logró bajar 20 kilos y las peleas que tiene con Emilia Mernes por la comida: \"Me tiene cagando\"    Infobae    Programa completo del 08/12/26 - Duki, el rey indiscutido del rap argentino, con Mario Pergolini en Otro día perdido    eltrecetv    Otro día perdido: Duki habló de su amor por la comida y admitió que es un tema por el que ",
+        "image": "https://www.infobae.com/resizer/v2/4JKOSMMHRNH4NNZU63HQRN7AOQ.png?auth=c8bee8a54a5d29196a0f3dba03bb044a5dd3973650d451240db3de4d6a49aa4b&smart=true&width=1024&height=512&quality=85"
       },
       {
-        "title": "Súper Niño en Argentina, EN VIVO: lanzan alertas por tormentas en 16 provincias y algunas se elevan a nivel naranja - Clarin.com",
-        "source": "Clarin.com",
-        "url": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-lanzan-alertas-tormentas-16-provincias-elevan-nivel-naranja_0_pLQ8Rf1F6a.html",
-        "date": "Tue, 08 Dec 2026 17:51:43 GMT",
-        "summary": "Súper Niño en Argentina, EN VIVO: lanzan alertas por tormentas en 16 provincias y algunas se elevan a nivel naranja    Clarin.com    El Niño se mantendrá muy fuerte durante el verano, según el 80% de los modelos climáticos    TN    La superficie de agua de la Amazonía brasileña cae un 10,4 % en un año    Infobae    El pronóstico para las últimas se",
-        "image": "https://www.clarin.com/img/2026/03/31/aOoTzVyYP_2000x1500__1.jpg"
+        "title": "Entradas para la final River-Rosario Central: cuándo se venden, precios y los detalles del reparto - TyC Sports",
+        "source": "TyC Sports",
+        "url": "https://www.tycsports.com/river-plate/entradas-river-rosario-central-final-clausura-venta-de-entradas-reparto-cuando-salen-id774611.html",
+        "date": "Wed, 09 Dec 2026 02:27:31 GMT",
+        "summary": "Entradas para la final River-Rosario Central: cuándo se venden, precios y los detalles del reparto    TyC Sports    Torneo Clausura 2026 - Venta de entradas para la final    https://www.riverplate.com/    Venta de entradas para la Final    Liga Profesional de Fútbol    River: Otamendi no está lesionado y podrá jugar la finalísima con Central    Pág",
+        "image": "https://media.tycsports.com/files/2026/12/08/1010392/estadio-unico-diego-armando-maradona-de-la-plata_862x485.webp?v=1"
+      },
+      {
+        "title": "La triste despedida a Romina Lescano Díaz, la turista encontrada muerta en El Calafate: “Nunca nos vamos a olvidar de ella” - TN",
+        "source": "TN",
+        "url": "https://tn.com.ar/sociedad/2026/12/08/la-triste-despedida-a-romina-lescano-diaz-la-turista-encontrada-muerta-en-el-calafate-nunca-nos-vamos-a-olvidar-de-ella/",
+        "date": "Wed, 09 Dec 2026 02:23:00 GMT",
+        "summary": "La triste despedida a Romina Lescano Díaz, la turista encontrada muerta en El Calafate: “Nunca nos vamos a olvidar de ella”    TN    Encontraron muerta a Romina Soledad Lescano Díaz, la turista desaparecida en El Calafate    Página|12    Romina Lescano Diaz, la mujer que murió en El Calafate, habría caído desde una altura de más de 30 metros    La ",
+        "image": "https://tn.com.ar/resizer/v2/romina-soledad-lescano-diaz-desaparecio-el-30-de-noviembre-cuando-subia-el-calafate-despues-de-ocho-dias-fue-encontrada-muerta-foto-instagram-rominalescanodiaz-TOBZTIEM2ZD67NPZYT44FJCJVQ.jpg?auth=b7cd96580af5b16049410e5e988f91d71fdfe6975ca51ab909c08914ef7c13b1&width=1023"
+      },
+      {
+        "title": "Así fue la tensa pelea que involucró a Leandro Paredes y Miguel Merentiel en una panchería - Ambito",
+        "source": "Ambito",
+        "url": "https://www.ambito.com/deportes/asi-fue-la-tensa-pelea-que-involucro-leandro-paredes-y-miguel-merentiel-una-pancheria-n6353809",
+        "date": "Wed, 09 Dec 2026 00:42:00 GMT",
+        "summary": "Así fue la tensa pelea que involucró a Leandro Paredes y Miguel Merentiel en una panchería    Ambito    Paredes y Merentiel, involucrados en una pelea con otras personas en una panchería    Página|12    Video: la pelea en la que quedó involucrado Leandro Paredes en la puerta de una panchería    Infobae    Paredes y Merentiel, las figuras de Boca, s",
+        "image": "https://media.ambito.com/p/156d8bc3102283964bdfcbbd7ce3a6cf/adjuntos/239/imagenes/043/823/0043823000/1200x675/smart/paredes-merentiel-pelea.jpg"
+      },
+      {
+        "title": "Fin del reinado del rack escandinavo de la TV: la nueva tendencia más elegante y práctica para el 2027 - TN",
+        "source": "TN",
+        "url": "https://tn.com.ar/sociedad/2026/12/08/fin-del-reinado-del-rack-escandinavo-de-la-tv-la-nueva-tendencia-mas-elegante-y-practica-para-el-2027/",
+        "date": "Wed, 09 Dec 2026 00:09:00 GMT",
+        "summary": "El cambio no pasa sólo por la forma del mueble sino que también hay una transformación en los materiales y colores que se utilizan para decorar los ambientes.",
+        "image": "https://tn.com.ar/resizer/v2/fin-del-reinado-del-rack-escandinavo-de-la-tv-la-nueva-tendencia-mas-elegante-y-practica-para-el-2027-foto-imagen-ilustrativa-hecha-con-ia-gemini-YCQ4ZPZSDZGOXLLIQIFZ5OIM6Y.png?auth=eff29c29c144fe5aa1fd10905c619aae14795049f7439d043ed4b67b19e807af&width=1023"
       }
     ],
     "sports_local": [],
@@ -206,6 +206,14 @@
         "date": "Tue, 08 Dec 2026 20:38:52 GMT",
         "summary": "La Liga Deportiva Confluencia dio a conocer la programación de la primera instancia eliminatoria. Siete partidos se jugarán este miércoles y el restante será el jueves, con Deportivo Roca como protagonista.",
         "image": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/SnapInsta.to_928336353_18445157860179390_1435803327433441384_n.jpg?w=1200&h=630&crop=1&resize=1200,630"
+      },
+      {
+        "title": "Cipolletti y Marabunta firmaron un convenio para construir una segunda cancha de hockey - Cipo360",
+        "source": "Cipo360",
+        "url": "https://www.cipo360.com.ar/noticias/2026/12/08/87041-cipolletti-y-marabunta-firmaron-un-convenio-para-construir-una-segunda-cancha-de-hockey",
+        "date": "Tue, 08 Dec 2026 19:14:44 GMT",
+        "summary": "acuerdo permitirá avanzar con los trabajos de movimiento de suelo y la colocación de la carpeta sintética.",
+        "image": "https://cipo360-s3.cdn.net.ar/s3i233/2026/12/cipo360/images/02/89/45/2894579_8929ebbfc6d3f9cda84eccbf20ba55bb963a83fac22dde7b9edd382257854a53/lg.webp?_v=v3-151"
       },
       {
         "title": "Se definieron los cruces de octavos de final de la Copa de la Liga Confluencia - Diario Río Negro",
@@ -227,7 +235,7 @@
         "title": "El municipio de Cipolletti avanzará con una nueva cancha de hockey en Marabunta Rugby Club - MejorInformado.com",
         "source": "MejorInformado.com",
         "url": "https://www.mejorinformado.com/deportes/municipio-cipolletti-avanzara-nueva-cancha-hockey-marabunta-rugby-club_1796675659",
-        "date": "Mon, 07 Dec 2026 21:25:37 GMT",
+        "date": "Mon, 07 Dec 2026 21:24:00 GMT",
         "summary": "Se firmó un convenio para realizar el movimiento de suelo y colocar la carpeta sintética de un nuevo terreno de juego",
         "image": "https://pxcdn.mejorinformado.com/mejorinformado/122026/1796675195030.jpg?cw=1200&ch=630"
       },
@@ -238,134 +246,118 @@
         "date": "Mon, 07 Dec 2026 12:10:07 GMT",
         "summary": "La propuesta deportiva está destinada a personas desde los 9 años y se desarrollará durante la temporada 2026/2027 en la cancha de arena multideporte. Las clases se organizarán por edades los lunes, miércoles y viernes, con turnos desde las 18.",
         "image": "https://cdn4.cipollettidigital.com.ar/s4/2026/12/07/cipollettidigital/images/29/96/299663_fc67be8d7376d07505b18e58c79d0b696f097e848d3e349ddf8763d4aaa943df/lg.webp?_v=v3-16"
-      },
-      {
-        "title": "Club Olimpo - Club Cipolletti, 07/12/2026 - Federal A - Fase Reválida Playoff - Match sheet - Transfermarkt",
-        "source": "Transfermarkt",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YRWpoNTZCV0tldWxWTDA2YXQ1UmhHZUlyRXhSSlc0NGtxRmZzdVF2UF9Vd2RTQnA1eTdQZVFyaU1ZcVBtQzNHZ185ZGZSUnlNekRVcTV6NHFzeDlXYkM3SzJQbXBteXVrYXcxZHRxdUpMUlBuZVRISA?oc=5",
-        "date": "Mon, 07 Dec 2026 05:54:01 GMT",
-        "summary": "Club Olimpo - Club Cipolletti, 07/12/2026 - Federal A - Fase Reválida Playoff - Match sheet    Transfermarkt"
-      },
-      {
-        "title": "Cipolletti venció a Olimpo en Bahía Blanca en la final de ida por el segundo ascenso del Federal A - Vermouth Deportivo",
-        "source": "Vermouth Deportivo",
-        "url": "https://www.vermouth-deportivo.com.ar/cipolletti-vencio-a-olimpo-en-bahia-blanca-en-la-final-de-ida-por-el-segundo-ascenso-del-federal-a/",
-        "date": "Mon, 07 Dec 2026 01:31:49 GMT",
-        "summary": "Cipolletti logró un valioso triunfo por 1-0 ante Olimpo de Bahía Blanca en el partido de ida de la final por el segundo ascenso del Federal A. El conjunto de Rí…",
-        "image": "https://www.vermouth-deportivo.com.ar/wp-content/uploads/2026/12/IMG_8020.webp"
       }
     ],
     "sports_argentina": [
       {
-        "title": "Resultados de Fútbol - ESPN Argentina",
+        "title": "Champions League: Arsenal y Real Madrid protagonizan este miércoles el cierre de la sexta fecha - Diario Neuquino",
+        "source": "Diario Neuquino",
+        "url": "https://diarioneuquino.com.ar/champions-league-arsenal-y-real-madrid-protagonizan-este-miercoles-el-cierre-de-la-sexta-fecha/",
+        "date": "Wed, 09 Dec 2026 08:47:42 GMT",
+        "summary": "La principal competencia europea de clubes completa este 9 de diciembre su sexta jornada con nueve partidos. Atlético de Madrid visitará al PSV, Inter enfrentará al Borussia Dortmund y Liverpool recibirá al Porto. Todos los horarios y las transmisiones en vivo para Argentina.     La Champions League 2026/27 tendrá este miércoles una nueva jornada [",
+        "image": "https://diarioneuquino.com.ar/wp-content/uploads/2026/12/arsenal-vs-real-madrid-1.jpg"
+      },
+      {
+        "title": "Calendario de fútbol 2026 - ESPN Argentina",
         "source": "ESPN Argentina",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wUDY5c0VYYUxyTmI2YzJoVm0xel9jSW9fSjRQTzM5TlJEd3JjNHFyd2trQXViVUZiTW4xTnh5WEFaaHV4SXE0eUN0V182eE83aEtHM0JxZndtcUlGWlVnX2JNYnRSOEVo?oc=5",
-        "date": "Tue, 08 Dec 2026 20:49:32 GMT",
-        "summary": "Resultados de Fútbol    ESPN Argentina"
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EYy1FeVltaXBudFJqcTBQSExiTXFPLWRIZngxVFl4cHUwZEphcGhMUWRPUFVKOW8tQXo4c3JZSHlfNEgzdDhMUEVzNUU1am1wbXJtLTd1RGdvZkw0TzRNWkhFNEJhbjNpdlJwTkVYMEp1NE10d21Z?oc=5",
+        "date": "Wed, 09 Dec 2026 06:30:43 GMT",
+        "summary": "Calendario de fútbol 2026    ESPN Argentina"
       },
       {
-        "title": "Las Leonas estrenan su título mundial en la Pro League: cuándo juegan y dónde ver los partidos - La Gaceta",
-        "source": "La Gaceta",
-        "url": "https://www.lagaceta.com.ar/nota/1166186/deportes/leonas-estrenan-titulo-mundial-pro-league-cuando-juegan-donde-ver-partidos.html",
-        "date": "Tue, 08 Dec 2026 20:29:02 GMT",
-        "summary": "El seleccionado argentino de hockey disputará cuatro encuentros en Córdoba frente a China y Gran Bretaña. El campeón del certamen conseguirá la clasificación directa a los Juegos Olímpicos de Los Ángeles 2028.",
-        "image": "https://img.lagaceta.com.ar/fotos/notas/2026/12/08/leonas-son-vigentes-campeonas-mundo-1166186-172858.jpg"
+        "title": "El Hockey M-30 cerró el año con una gran fiesta provincial y nuevos desafíos para 2027 - Provincia 23",
+        "source": "Provincia 23",
+        "url": "https://www.provincia23.com.ar/2026/12/09/el-hockey-m-30-cerro-el-ano-con-una-gran-fiesta-provincial-y-nuevos-desafios-para-2027/",
+        "date": "Wed, 09 Dec 2026 03:10:45 GMT",
+        "summary": "El gimnasio Anexo del Polideportivo Carlos Margalot fue escenario del segundo Torneo Provincial de Hockey Pista M-30, una convocatoria que reunió a nueve equipos de Río Grande y Ushuaia.\r\n\r\nRío Grande.- El gimnasio Anexo del Polideportivo Carlos Margalot fue el escenario elegido para desarrollar el",
+        "image": "https://www.provincia23.com.ar/wp-content/uploads/2026/12/depo-tapa-scaled.jpg"
       },
       {
-        "title": "Del podio mundial a jugar en casa: Las Leonas y Los Leones debutan en la Pro League - Olé",
-        "source": "Olé",
-        "url": "https://www.ole.com.ar/poli/lasleonas-losleones-fihproleague-losangeles2028_0_aD0oXR5Vzq.html",
-        "date": "Tue, 08 Dec 2026 20:12:41 GMT",
-        "summary": "Los seleccionados juegan este miércoles en Córdoba después de sus históricas medallas en los Mundiales. La baja en Las Leonas, los rivales, el fixture y cómo ver los partidos.",
-        "image": "https://www.ole.com.ar/images/2026/12/08/tCR4VMX-D_2000x1500__1.jpg"
+        "title": "Dónde ver Memphis Grizzlies vs San Antonio Spurs EN VIVO: canales y streaming de NBA Cup - 365Scores",
+        "source": "365Scores",
+        "url": "https://www.365scores.com/es/news/donde-ver-memphis-grizzlies-san-antonio/",
+        "date": "Wed, 09 Dec 2026 00:46:00 GMT",
+        "summary": "Memphis Grizzlies vs San Antonio Spurs por la NBA Cup 2026: conoce los canales, las plataformas de streaming y el horario de la semifinal.",
+        "image": "https://www.365scores.com/es/news/wp-content/uploads/2026/12/photo_4953996084904660242_y.jpg"
       },
       {
-        "title": "Comienza la Basketball Champions League América para los equipos uruguayos - la diaria",
-        "source": "la diaria",
-        "url": "https://ladiaria.com.uy/deporte/articulo/2026/12/comienza-la-basketball-champions-league-america-para-los-equipos-uruguayos/",
-        "date": "Tue, 08 Dec 2026 20:09:42 GMT",
-        "summary": "Peñarol debuta el miércoles, Aguada el jueves y Biguá el sábado; el conjunto de Villa Biarritz será local en Paysandú, mientras que los otros dos equipos uruguayos comienzan su participación en Argentina.",
-        "image": "https://ladiaria.com.uy/media/photologue/photos/cache/RS379441_20261028-RVA_4932-lpr_GHvECUY_article_main.webp?r=tq0XgyFPfQy1Whjh"
+        "title": "Enzo Yunis Tanabe, el juvenil con raíces virasoreñas que brilla en El Coatí: \"Sueño con la NBA\" - Radio Dos Corrientes",
+        "source": "Radio Dos Corrientes",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3hYbS1mTm81cjdFcVliQ2xGbVB0WlBpMjlTZGdva0VLc3BQRTlMUkswVF9JLUE2U0hadWs2V1ZJS3gwbDNONmQyUnU3T0JYZDltYVJhUEYzWVl2bU5QZ241WXFxRkJDQmE1RjN4OEZBZDNkV3o5emlPLWY4WTlwTFJhVXNoeGlsUlVvdmYtdFpHUGVhZnV2ZTd1LS1vakN6TDFmZ3pkRF9RMUhRdUpBcHMxYm0yWUVvTWtfSjFlU2kxNm9x?oc=5",
+        "date": "Tue, 08 Dec 2026 23:52:20 GMT",
+        "summary": "Enzo Yunis Tanabe, el juvenil con raíces virasoreñas que brilla en El Coatí: \"Sueño con la NBA\"    Radio Dos Corrientes"
       },
       {
-        "title": "Por qué no juega Lisandro Martínez hoy en Manchester United vs. RB Leipzig por la UEFA Champions League - Bolavip Argentina",
-        "source": "Bolavip Argentina",
-        "url": "https://bolavip.com/ar/europa/por-que-no-juega-lisandro-martinez-hoy-en-manchester-united-vs-rb-leipzig-por-la-uefa-champions-league",
-        "date": "Tue, 08 Dec 2026 19:09:09 GMT",
-        "summary": "El defensor de la Selección Argentina otra vez está ausente en un partido crucial de los Red Devils en este momento adverso.",
-        "image": "https://media.bolavip.com/wp-content/uploads/sites/18/2026/12/08160502/Lisandro-Martinez-defensor-argentino-de-Manchester-United-1200x740.webp"
+        "title": "El hockey de élite llegó a Córdoba: Los Leones y Las Leonas debutan este miércoles - Cadena 3 Argentina",
+        "source": "Cadena 3 Argentina",
+        "url": "https://www.cadena3.com/noticia/deportes/el-hockey-de-elite-llego-a-cordoba-los-leones-y-las-leonas-debutan-este-miercoles_620455",
+        "date": "Tue, 08 Dec 2026 23:41:50 GMT",
+        "summary": "La FIH Pro League se disputa en el estadio Soledad García del Polo Deportivo Kempes. Argentina recibirá a Francia, China y Gran Bretaña, en una competencia que forma parte del camino hacia los Juegos Olímpicos de Los Ángeles 2028.",
+        "image": "https://images-tools.cadena3.com/tools/r/b93dbb52-8658-456c-b792-64352c8f609d.jpg?width=1200&height=828"
       },
       {
-        "title": "La Basketball Champions League Américas arranca en Ferro - Uno Contra Uno",
-        "source": "Uno Contra Uno",
-        "url": "https://www.unocontraunoweb.com/2026/12/08/basketball-champions-league-americas-ferro-sede-grupo-b/",
-        "date": "Tue, 08 Dec 2026 18:06:29 GMT",
-        "summary": "Ferro recibe a Peñarol y Minas del 9 al 11 de diciembre por el Grupo B de la Basketball Champions League Américas. Fixture, horarios y entradas.",
-        "image": "https://www.unocontraunoweb.com/wp-content/uploads/2026/12/ferro-basketball-champions-league-americas-2026-27.jpg"
-      },
-      {
-        "title": "Victoria Miranda dice presente con las “Leonas” en Córdoba - Al Toque Deportes",
-        "source": "Al Toque Deportes",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU1NScjJVMU1LTkVOY2hMODFrTk80S0Z1Mk9RQmQtc0d4Qi1wRVhPN1dNQ29Mamhic0JqMzZtcl8zQWRxYmhYN2FLTGRBV1owZ0dZb1FRcjVZVkJhd04wUEFZRU1rX2FuWXFhT0t6SlFQXzdSd2xFaWFQT1QxQXc1eVVTQmpVUUZTdE9EQnRoZ2xuQQ?oc=5",
-        "date": "Tue, 08 Dec 2026 14:45:11 GMT",
-        "summary": "Victoria Miranda dice presente con las “Leonas” en Córdoba    Al Toque Deportes"
+        "title": "Lionel Scaloni volvió a Deportivo La Coruña, confesó su deseo de dirigirlo y evitó hablar de la selección argentina - La Nación",
+        "source": "La Nación",
+        "url": "https://www.lanacion.com.ar/deportes/futbol/lionel-scaloni-volvio-a-deportivo-la-coruna-confeso-su-deseo-de-dirigirlo-y-evito-hablar-de-la-nid08122026/",
+        "date": "Tue, 08 Dec 2026 21:56:00 GMT",
+        "summary": "“Sería un sueño”, reconoció el entrenador, que tiene contrato con la AFA hasta 2030; fue recibido con una ovación",
+        "image": "https://www.lanacion.com.ar/resizer/v2/lionel-scaloni-participo-de-un-partido-de-VOJ2ZAYBONHSVLXCYELZ2E3DRE.jpg?auth=f9994ef0b12469943f1041c837afc7faa2def88f925ae8fb3cc6eecfb1440329&width=1200&height=800&quality=70&smart=true"
       }
     ],
     "sports_world": [
       {
-        "title": "Barcelona - Manchester City, en directo hoy el partido de la Champions League - RTVE.es",
-        "source": "RTVE.es",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEhsVFR0MWNqdDZabm5JVnotYUlpSWNWbG95YTlsZUdQM2VNaXlSWW9rTUs2NDQ0YWEzVk8yMVNiVUE3VkNCV1JWZVBOWXdzcFFYa25qQmRYZE9uSHI4dEl1UklEU0ZCdDFSckg2TG9pV19NMi1tMWp3UkdGbG9GdVhJbm5XWXFGdTI5UjZmendIUTIxazZwdl9QbURrMnlsbnRyVFdGcGhzQi1XQUcxV1o0MkRjRThSekYwU0h1X3Y5RFZiOUE?oc=5",
-        "date": "Tue, 08 Dec 2026 20:30:00 GMT",
-        "summary": "Barcelona - Manchester City, en directo hoy el partido de la Champions League    RTVE.es"
+        "title": "Brillan bajacalifornianos con México en Hockey 5 - El Vigía",
+        "source": "El Vigía",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ2RsaFJsYnF1TnhWbVk0eFBEZlVmX0NKUHgyaUlfU1NTdFZOV09qemJmOEpuZ21rMXE0T29NeEZYQjJtS01zUW9nbjdQWjJrQm1HUXhWYUd2RTRuNXNBWVl3Z1JMYjNXSnZHSWlvRzgyZ200X2tqNnUxa3FKWjhKMkY0RGtOai1oU3pXMjNjcXhWMk5HMEF5MWZlSUJIR3pEVmhvQTR3?oc=5",
+        "date": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "summary": "Brillan bajacalifornianos con México en Hockey 5    El Vigía"
       },
       {
-        "title": "Las Leonas estrenan su título mundial en la Pro League: cuándo juegan y dónde ver los partidos - La Gaceta",
-        "source": "La Gaceta",
-        "url": "https://www.lagaceta.com.ar/nota/1166186/deportes/leonas-estrenan-titulo-mundial-pro-league-cuando-juegan-donde-ver-partidos.html",
-        "date": "Tue, 08 Dec 2026 20:29:02 GMT",
-        "summary": "El seleccionado argentino de hockey disputará cuatro encuentros en Córdoba frente a China y Gran Bretaña. El campeón del certamen conseguirá la clasificación directa a los Juegos Olímpicos de Los Ángeles 2028.",
-        "image": "https://img.lagaceta.com.ar/fotos/notas/2026/12/08/leonas-son-vigentes-campeonas-mundo-1166186-172858.jpg"
+        "title": "La Fórmula 1 confirmó las diez carreras sprint para 2027 - Diario Castellanos",
+        "source": "Diario Castellanos",
+        "url": "https://diariocastellanos.com.ar/deportes/2026/12/09/la-formula-1-confirmo-las-diez-carreras-sprint-para-2027.htm",
+        "date": "Wed, 09 Dec 2026 07:13:49 GMT",
+        "summary": "La Fórmula 1 dio a conocer los Grandes Premios que tendrán carreras sprint durante la temporada 2027, que contará con diez fines de semana bajo este formato. La modalidad, que ofrece una competencia corta además de la carrera principal, volverá a formar parte de distintos tramos del campeonato. La primera sprint del año se disputará […]",
+        "image": "https://cdn.diariocastellanos.com.ar/wp-content/uploads/2026/12/09033021/IMG-20261208-WA0111.jpg"
       },
       {
-        "title": "En directo: F.C. Barcelona - Manchester City de Champions League, en vivo - Onda Cero",
-        "source": "Onda Cero",
-        "url": "https://www.ondacero.es/deportes/futbol/champions/directo-barcelona-manchester-city-champions-league-vivo_202612086b185f1fd5ef9f61f4bcaba0.html",
-        "date": "Tue, 08 Dec 2026 19:48:47 GMT",
-        "summary": "Los azulgranas disputan el duelo clave de la jornada seis con la baja sensible de Lamine Yamal, que no estará disponible por lesión. Los de Hansi Flick se juegan tres puntos decisivos para certificar el pase directo a los octavos de final.",
-        "image": "https://image.ondacero.es/clipping/cmsimages02/2026/12/08/4C85452C-1500-439A-867A-F5BBAC4FF66A/jugadores-barcelona-previa-encuentro-manchester-city_69.jpg?crop=5459,3071,x0,y336&width=1280&height=720&optimize=low&format=webply"
+        "title": "Wembanyama aporta 35 puntos y 14 rebotes a Spurs, que vencen a Grizzlies y van a final de Copa NBA - Los Angeles Times",
+        "source": "Los Angeles Times",
+        "url": "https://www.latimes.com/espanol/deportes/articulo/2026-12-08/wembanyama-aporta-35-puntos-y-14-rebotes-spurs-que-vencen-grizzlies-y-van-final-de-copa-nba",
+        "date": "Wed, 09 Dec 2026 05:56:00 GMT",
+        "summary": "Victor Wembanyama anotó 35 puntos y capturó 14 rebotes para que los Spurs de San Antonio aplastaran el martes 109-91 a los Grizzlies de Memphis, con lo que se instalaron en la final de la Copa NBA.",
+        "image": "https://ca-times.brightspotcdn.com/dims4/default/c521d84/2147483647/strip/true/crop/5954x3126+0+422/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F0e%2Fb3%2F1f6db99f43588779650eb671c53b%2F4e710daec6584164957f7453281ba4d6.jpg"
       },
       {
-        "title": "Barcelona vs Manchester City: horario y partidos de Champions - Diario Primicia",
-        "source": "Diario Primicia",
-        "url": "https://primicia.com.ve/deportes/champions-league-barcelona-manchester-city-horario-partidos/",
-        "date": "Tue, 08 Dec 2026 19:33:55 GMT",
-        "summary": "La sexta jornada de la Champions League comienza este martes con el duelo entre Barcelona y Manchester City.",
-        "image": "https://primicia.com.ve/wp-content/uploads/2026/12/Jugadores-uefa-champions-league.webp"
+        "title": "Exestrella de la NBA Malik Beasley prevé declararse culpable por cargos de apuestas - AP News",
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTdqNGVvd2tidWRxRHZXeU9JdGlVc0lZcUFSWUdaOVRFak4yUVozSGktTnF0UGFwZ2wyX2M0M3p1ZzAybHZ4MnJ0c1NQUXp6SFVXU1hhalY2TXhnNi1BR3g0cnZqWnQ3ckd3T2dfeGVQcnJKWXdwNUJBc2NYZXVrSjFfTXc1aktVaHo4ekg4VFJkVW9TSkNMTg?oc=5",
+        "date": "Wed, 09 Dec 2026 05:41:00 GMT",
+        "summary": "Exestrella de la NBA Malik Beasley prevé declararse culpable por cargos de apuestas    AP News"
       },
       {
-        "title": "Con Vicky Miranda, Las Leonas ya palpitan el debut contra China en la Pro League - puntal.com.ar",
-        "source": "puntal.com.ar",
-        "url": "https://www.puntal.com.ar/leonas/con-vicky-miranda-las-leonas-ya-palpitan-el-debut-contra-china-la-pro-league-n269592",
-        "date": "Tue, 08 Dec 2026 19:03:39 GMT",
-        "summary": "Los primeros cuatro partidos del torneo se jugarán en el estadio Soledad García de Córdoba",
-        "image": "https://media.puntal.com.ar/p/91d53ac093685eacf39c5e8bbfa392e7/adjuntos/270/imagenes/001/620/0001620760/1200x675/smart/miranda-leonas-1.jpg"
+        "title": "Alineaciones Arsenal vs Real Madrid | Champions League 2026/2027 - EL PAÍS",
+        "source": "EL PAÍS",
+        "url": "https://elpais.com/deportes/resultados/futbol/champions/2026_2027/directo/regular-a-6-6a92d4a865cdd56/alineaciones/",
+        "date": "Wed, 09 Dec 2026 05:13:41 GMT",
+        "summary": "Consulta las alineaciones confirmadas del partido entre Arsenal vs Real Madrid de Champions League 2026/2027 que tiene lugar hoy a las 21:00",
+        "image": "https://imagenes.elpais.com/resizer/ml47sIkEKn0_fWj64xFx9vSB98Q=/arc-anglerfish-eu-central-1-prod-prisa/public/DS6BXTAC4BEUTFQXKEWIOKDSWA.png"
       },
       {
-        "title": "Deportes En Línea - LIDOM #Escogido blanquea #Gigantes #Aguilas vencen #Estrellas #Licey vence #Toros / NBA #Curry regresa con 47 puntos / MLB #Clase y #Ortiz hallados culpables - El Nuevo Diario",
-        "source": "El Nuevo Diario",
-        "url": "https://elnuevodiario.com.do/tv/deportes-en-linea-lidom-escogido-blanquea-gigantes-aguilas-vencen-estrellas-licey-vence-toros-nba-curry-regresa-con-47-puntos-mlb-clase-y-ortiz-hallados-culpables/",
-        "date": "Tue, 08 Dec 2026 16:30:43 GMT",
-        "summary": "Este canal se ha establecido como una plataforma multimedia innovadora que extiende la cobertura periodística del periódico al formato audiovisual. Ofreciendo una programación variada que incluye noticias en tiempo real, análisis político, reportajes especiales, entrevistas exclusivas y programas de entretenimiento",
-        "image": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/LIDOM-Escogido-blanquea-Gigantes-Aguilas-vencen-Estrellas-Licey-vence-Toros-NBA-Curry-regresa-con-47-puntos-MLB-Clase-y-Ortiz-hallados-culpables.png?fit=300%2C169&quality=100&ssl=1"
+        "title": "Champions League: Barcelona venció 2-1 a Manchester City y es el nuevo líder | 8 de diciembre de 2026 - Hoy Día Córdoba",
+        "source": "Hoy Día Córdoba",
+        "url": "https://hoydia.com.ar/deportes/futbol/champions-league-barcelona-vencio-2-1-a-manchester-city-y-es-el-nuevo-lider/",
+        "date": "Wed, 09 Dec 2026 05:12:41 GMT",
+        "summary": "Con goles de Fermín López y Raphinha en el Camp Nou, el equipo de Hansi Flick llegó a 15 puntos, alcanzó a Real Madrid en la cima y dejó décimos a los ingleses.",
+        "image": "https://hoydia.com.ar/wp-content/uploads/2026/12/Champions-League-Barcelona-vencio-2-1-a-Manchester-City-y-es-el-nuevo-lider-1024x683-optimized.webp"
       },
       {
-        "title": "Heredera de Walmart, favorita para sede NBA en Las Vegas - www.noroeste.com.mx",
-        "source": "www.noroeste.com.mx",
-        "url": "https://www.noroeste.com.mx/deportes/mas-deportes/heredera-de-walmart-favorita-para-sede-nba-en-las-vegas-OE27896769",
-        "date": "Tue, 08 Dec 2026 16:04:30 GMT",
-        "summary": "Nancy Walton Laurie y Bill Laurie se han perfilado como los principales candidatos para hacerse con la franquicia de expansión de la NBA en Las Vegas, según informaron fuentes a ESPN este martes. Se estima que la operación alcanzaría una valoración de 10 mil 500 millones de dólares por el equipo, a ...",
-        "image": "https://www.noroeste.com.mx/binrepository/768x432/0c0/0d0/none/12707/WSUK/nba-las-vegas_1-15216483_20261208100325.jpg"
+        "title": "Cuatro bajacalifornianos, campeones panamericanos de hockey 5 con México - PoderMX",
+        "source": "PoderMX",
+        "url": "https://podermx.tv/deportes/cuatro-bajacalifornianos-campeones-panamericanos-de-hockey-5-con-mexico/",
+        "date": "Wed, 09 Dec 2026 00:39:07 GMT",
+        "summary": "André Benedith, Sebastián Sandoval, Óscar Copado e Isidro Santillán ganaron el Panamericano de Hockey 5 con México y clasificaron al Mundial 2027.",
+        "image": "https://podermx.tv/wp-content/uploads/2026/12/foto-1-campeones.jpg"
       }
     ],
     "seny": [
