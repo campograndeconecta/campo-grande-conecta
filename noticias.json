@@ -1,204 +1,229 @@
 {
-  "updated": "14/12/2026 00:23 UTC",
+  "updated": "14/12/2026 18:17 UTC",
   "sections": {
     "local": [],
     "rionegro": [
       {
+        "title": "A partir de los buenos resultados en Río Negro, Patagonia Gold desembarca en Mendoza - LCR Diario Digital",
+        "source": "LCR Diario Digital",
+        "url": "https://www.lcr.com.ar/noticias/2026/12/14/61870-a-partir-de-los-buenos-resultados-en-rio-negro_patagonia-gold-desembarca-en-mendoza",
+        "date": "Mon, 14 Dec 2026 16:17:21 GMT",
+        "summary": "La minera que opera Calcatreu, la primera mina de oro y plata rionegrina, completó la compra del proyecto Don Sixto, en Malargüe, frenado desde 2007 por una ley mendocina. La operación llega mientras la compañía multiplica sus ventas: en el tercer trimestre vendió cinco veces más oro de Calcatreu que en el segundo y casi triplicó sus ingresos.",
+        "image": "https://lcr-s3.cdn.net.ar/s3i233/2026/12/lcr/images/02/90/25/2902583_60cea71213f052ac124418840c82db5cc32c385098594487a303db83e33f2ea1/lg.webp?_v=v3-107"
+      },
+      {
+        "title": "El TV de 55” del último anticipado del Patagonia Telebingo del año quedó en Río Negro - ANR :: Agencia de Noticias Roca",
+        "source": "ANR :: Agencia de Noticias Roca",
+        "url": "https://www.anroca.com.ar/noticias/2026/12/14/237070-el-tv-de-55-del-ultimo-anticipado-del-patagonia-telebingo-del-ano-quedo-en-rio-negro",
+        "date": "Mon, 14 Dec 2026 14:58:19 GMT",
+        "summary": "Río Negro se quedó con varios de los premios principales del sorteo extraordinario de diciembre. Cuánto se repartió y qué premios estarán en juego el próximo fin de semana.",
+        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/90/24/2902450_4d7be3d1985ac34fb2937d987e156a4176e91a19baafa8d8742df2888f49e0c9/lg.webp?_v=v3-117"
+      },
+      {
+        "title": "Banco Patagonia: descuentos de hasta el 40% y cuotas sin interés para las Fiestas en Río Negro - LCR Diario Digital",
+        "source": "LCR Diario Digital",
+        "url": "https://www.lcr.com.ar/noticias/2026/12/14/61837-banco-patagonia-descuentos-de-hasta-el-40por_ciento-y-cuotas-sin-interes-para-las-fiestas-en-rio-negro",
+        "date": "Mon, 14 Dec 2026 11:52:12 GMT",
+        "summary": "Las promociones de diciembre incluyen supermercados, jugueterías, indumentaria, gastronomía y electrodomésticos. Qué días conviene comprar y cuáles son los topes de reintegro.",
+        "image": "https://lcr-s3.cdn.net.ar/s3i233/2026/12/lcr/images/02/90/19/2901996_30499accc17b4bb41ea2411467c0f6176a81c377b5ba81a6b5dac8a2966178ea/lg.webp?_v=v3-107"
+      },
+      {
+        "title": "Río Negro refuerza vigilancia epidemiológica y seguimiento ante la actualización nacional por sarampión - ANR :: Agencia de Noticias Roca",
+        "source": "ANR :: Agencia de Noticias Roca",
+        "url": "https://www.anroca.com.ar/noticias/2026/12/14/237025-rio-negro-refuerza-vigilancia-epidemiologica-y-seguimiento-ante-la-actualizacion-nacional-por-sarampion",
+        "date": "Mon, 14 Dec 2026 11:24:07 GMT",
+        "summary": "Síntomas y recomendaciones a tener en cuenta sobre el sarampión.",
+        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/90/19/2901967_16e0d09be2fc8ef31a8fb5b329bac8fbd6623790e6c5ecbbd823c3bbd576cb3e/lg.webp?_v=v3-117"
+      },
+      {
+        "title": "Ruta 22: Duplicarán la calzada y habrá cuatro carriles entre Neuquén y Río Negro - Vaca Muerta News",
+        "source": "Vaca Muerta News",
+        "url": "https://vacamuertanews.com/actualidad/ruta-22-duplicaran-la-calzada-y-habra-cuatro-carriles-entre-neuquen-y-rio-negro.htm",
+        "date": "Sun, 13 Dec 2026 23:16:26 GMT",
+        "summary": "Periódico regional temático sobre Vaca Muerta, editado desde el epicentro de este importante desarrollo, en Anelo, provincia de Neuquén, en la Patagonia Argentina. Clasificados gratuitos.",
+        "image": "https://nqn3.com/galeria/fotos/2026/12/13/o_1797204026.jpg"
+      },
+      {
         "title": "Weretilneck acompañó la gran final del Campeonato Rionegrino de Jineteadas - ANR :: Agencia de Noticias Roca",
         "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://www.anroca.com.ar/noticias/2026/12/13/236980-weretilneck-acompano-la-gran-final-del-campeonato-rionegrino-de-jineteadas",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc0pMdkR6eFVLNW5GLUFYazUzMktLMTlBalNRSWJ5S3NtanRQRERZYzczZV9KMzlTUXpBSlBWRFBEQmtUZk52WFBOSTIwTzAtd2VDVGsyREVualFNZF9DZDhLTHZOVTN0TXJWZktwbDRpcDFMaFE4VVdWNVU1R2xEeTVyNEM0bmMwU3lwajh3SU9uUWxGWFUwQVVESUFKc0kwb1RfWkZQdmcyMUl0eE1USTA4blJqaFhnMTlKd3hpdHBnMU9PRUHSAcsBQVVfeXFMUEVkeWtObVZET0UzeF9sUmZia2VvVmVHRXVfX01aV1M1cGx2ZmZaQTNlUUktWU5NRmtWSDlBZHQ3V2FjSl9CLW96dzNvdUVuZzhHT1U1UTcwSkJLbnZMa2FoYjZYNXA1RGM0NjBwY21rSEpCanJvTWRrRVZzWXc2ckQ2UXdqX0w3NC02LS1oNnAwZkpNeGxNdjNLVkJ0alJycXplV05CY3dNakZsd1RNdWZ3NmVQSG1za1BLVGlhVGFOQnh4THZoY1RVMmc?oc=5",
         "date": "Sun, 13 Dec 2026 21:32:38 GMT",
-        "summary": "El gobernador estuvo en la definición del torneo que clasifica a Jesús María y destacó que Río Negro es la provincia con más fechas del país.",
+        "summary": "Weretilneck acompañó la gran final del Campeonato Rionegrino de Jineteadas    ANR :: Agencia de Noticias Roca",
         "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/90/15/2901562_a33681902c6ee7aad0c8892d1f7e352397250eb3250c1fa40a321076d5be217d/lg.webp?_v=v3-117"
+      },
+      {
+        "title": "Río Negro lideró el crecimiento de las conexiones a internet en Argentina - Noticias de Bariloche",
+        "source": "Noticias de Bariloche",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX3REVU9ia2lpYWI3OTh1VV83eVcybUFSVi1rUVViVVpSbHBObE1QTDNTU2FuWUIteHB1akhkSEU0US1MbGpDOTFMUlhkb2REZ0tteWpQNEp0c214b0ZwRWRsSTFLeG1tM3V2ZzJRcEFQNE5ueGYxWE1obVFuaFV3UkEtQzYxLW1MWmdRRFJlUkk5RmJpM1JsVTRoZGNrRWVtVHNnc0dkOW13R3BSaFNQVnBVUdIBuAFBVV95cUxOcENaLVFwUFlpc1pkNC1tb21qTXpCMUZ5bGRpS3lBTFh3a0JOX293eS1tSEVuS29jZnlfLVJ0aXNIaFhkeVhDUHFWYlEzbWFaYUpxQk13RnhqTlVsYlQ5My1jTkFGTEk4Rnc1bzhOVF9oN1lCVnZSLVNjSTBhdUhjTDlCX2s3TlVXYUhUUGhrMllfbVk2aXE5ZmJaODRYR0lkVUN5M2Q5TUZyZ1YtN3RBU3k2LUdjOFJY?oc=5",
+        "date": "Sun, 13 Dec 2026 16:17:28 GMT",
+        "summary": "Río Negro lideró el crecimiento de las conexiones a internet en Argentina    Noticias de Bariloche"
       },
       {
         "title": "Río Negro dio un paso clave: comenzó el tendido del primer caño para exportar GNL - Diario Crónica",
         "source": "Diario Crónica",
-        "url": "https://www.diariocronica.com.ar/noticias/2026/12/13/183106-rio-negro-dio-un-paso-clave-comenzo-el-tendido-del-primer-cano-para-exportar-gnl",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX05wNEtkSWZWTFEzd2hWczl1SjFtekhtZWdrcVNmRTJKeEd1WU44MUM3VHc5VnhmSGZla1p4TlJKZTFSZUsweFJZOHMtbWdUUDVaeUtvUmV2WkxiaVR1OU9yNk1nV1d6d0VqOUluby1SczF3bUNnc2FIMUdUYWhwaHExZXRqazlDeFNJalpsamdGNGowSVI1NDZSV05qVTQ0QjN4TEZOUEZNTmdTN2xoRGhpa3J0UTMzSlhNelBtb2NkcjQ4VURmSm1LLWx4M0VteVlyNWVyTdIB3AFBVV95cUxNUGttN2JsZTBxLUltZUwwNnVUMWRJUTNhbmh5NlN2SVRpQ1Nzc0stSWRFVzBxNGdySzY2QkxFalNIQU1PT2h3aDBsODdING1ScnczOGZnMlZJM09BS1RlUkFVYnh6azdLbDY1SzhranAzRGdjN1h6em1wYUNFMEpUZGw2UEtoNV8zd3VXSXFHQk14R1dRVjFfeTkyTGlITzB6bEZSSzBDUlM5eWNYc3JVVDQtbXNyRmJzLUZyMEJld2s0dFZSb2t0eER0Y19BSzVDeW92Ri0xWmZSYkVt?oc=5",
         "date": "Sun, 13 Dec 2026 15:31:23 GMT",
-        "summary": "Southern Energy inició el tendido de una cañería submarina en el Golfo San Matías, frente a Fuerte Argentino, para conectar las instalaciones terrestres con el buque licuefactor Hilli Episeyo. La infraestructura forma parte del proyecto que prevé comenzar a exportar gas natural licuado (GNL) desde Río Negro en 2027. En paralelo, avanza la construcc",
+        "summary": "Río Negro dio un paso clave: comenzó el tendido del primer caño para exportar GNL    Diario Crónica",
         "image": "https://diariocronica-s3.cdn.net.ar/s3i233/2026/12/diariocronica/images/02/90/12/2901281_668d181bb8ccf17086a2e326ebc9bc339f6ec1b826b48ea843d71d30b766a2b0/lg.webp?_v=v3-186"
-      },
-      {
-        "title": "Con jornadas en el Alto Valle, cerraron las campañas 2026 de recepción de envases de fitosanitarios en Río Negro - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://www.anroca.com.ar/noticias/2026/12/13/236926-con-jornadas-en-el-alto-valle-cerraron-las-campanas-2026-de-recepcion-de-envases-de-fitosanitarios-en-rio-negro",
-        "date": "Sun, 13 Dec 2026 15:21:07 GMT",
-        "summary": "Las últimas etapas del calendario itinerante de CampoLimpio se realizaron en Cipolletti y Allen, completando un recorrido por ocho localidades productivas de la provincia.",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/90/12/2901230_bcb6f6109737726353d2ea5248790d9790c4f5407f0056f9389abe0ac6d4cea4/lg.webp?_v=v3-117"
-      },
-      {
-        "title": "Río Negro lideró el crecimiento de la conectividad a internet en el país - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://www.anroca.com.ar/noticias/2026/12/13/236908-rio-negro-lidero-el-crecimiento-de-la-conectividad-a-internet-en-el-pais",
-        "date": "Sun, 13 Dec 2026 13:25:46 GMT",
-        "summary": "Según datos del Indec correspondientes al tercer trimestre de 2026, la provincia registró una suba interanual del 8,3% y superó las 706 mil conexiones fijas y móviles, muy por encima del promedio nacional.",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/90/10/2901090_05ecf847ed89c1e1c6c60fa9a7986db53cccf11db6201fb0ad13ae409becd742/lg.webp?_v=v3-117"
-      },
-      {
-        "title": "Río Negro es la provincia donde más crece la conectividad a internet - LCR Diario Digital",
-        "source": "LCR Diario Digital",
-        "url": "https://www.lcr.com.ar/noticias/2026/12/13/61777-rio-negro-es-la-provincia-donde-mas-crece-la-conectividad-a-internet",
-        "date": "Sun, 13 Dec 2026 13:18:59 GMT",
-        "summary": "En plena etapa de expansión productiva y económica, Río Negro también crece en conectividad. La provincia registró el mayor incremento interanual de accesos a internet del país, con un 8,3%. En este escenario, ALTEC cumple un rol estratégico en la modernización del Estado y la integración tecnológica del territorio, acompañando el desarrollo provin",
-        "image": "https://lcr-s3.cdn.net.ar/s3i233/2026/12/lcr/images/02/90/10/2901078_492f20635bc0ae0fcea7a932f201f06aa747f844c54b2dc8ccae9a98061ddbb3/lg.webp?_v=v3-107"
-      },
-      {
-        "title": "Nuevos radares en Guerrico, Allen y Las Grutas: qué cambia en las rutas de Río Negro este verano - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://www.anroca.com.ar/noticias/2026/12/13/236905-nuevos-radares-en-guerrico-allen-y-las-grutas-que-cambia-en-las-rutas-de-rio-negro-este-verano",
-        "date": "Sun, 13 Dec 2026 13:12:12 GMT",
-        "summary": "Se anunciaron más controles para la temporada y nuevos puntos de medición de velocidad, dos de ellos a pocos kilómetros de Roca. Cuándo empezarían las multas.",
-        "image": "https://anroca1.cdn.net.ar/252/anroca/images/01/64/13/1641326_0b1974d15bed98dc751cfd08a764850e07f75d9144912970de5a09f5a305e10c/lg.webp?_v=v3-117"
-      },
-      {
-        "title": "A dos meses de su desaparición, la familia de Raúl Moyano pidió al gobierno de Río Negro que colabore con Tucumán - Enterate Noticias",
-        "source": "Enterate Noticias",
-        "url": "https://www.enteratenoticias.com.ar/actualidad/la-familia-de-raul-moyano-pide-al-gobierno-de-rio-negro-que-colabore-con-tucuman-para-su-busqueda/",
-        "date": "Sun, 13 Dec 2026 11:46:14 GMT",
-        "summary": "Su hija Suyay elevó una nota formal al gobernador Alberto Weretilneck y al intendente de Cipolletti para articular recursos por el docente jubilado extraviado en el cerro Ñuñorco.",
-        "image": "https://www.enteratenoticias.com.ar/wp-content/uploads/2026/10/Raul-Alfredo-Moyano.webp"
-      },
-      {
-        "title": "Atención Weretilneck porque Pedro Pesatti encendió motores - Urgente24",
-        "source": "Urgente24",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM2x5ckJ5Ri1zNlhvXzZXbGN1SG4zSW9HaU9FU3pjZnRqQ3pRemVTd2RKZzBEQ0UyZk9kQ2RVZXM0dHFmaXBZV0FBZlZnRmN4MGlGVGhoNXc2S3JVMW5QaVRiRlQzNDQxcmZzQ01XdnNUQUVPXzAtUWhoUFVLRG0xR3BDbmVGSGhsMzFuQUptQWVHZTBFdkJnU2lsMkZsNWxC0gGmAUFVX3lxTE1oQ3FUX3RJa19PMnVHZzFybksycFRCSVJWcExqdE1FcmZOVW5zQTBaNVk5aWNOalh1cGU5U0xPcTV1X2pKbXhac3UtVGNKbzR2TC1UUnhONmZGVlUzQUlmMWltcnIxMmUxN0x5X0FWV1NXQzlHaUVJX0NZY3VnQ0ZJSG9NVEcxNmo5OTRYaGkyV2dGdFRWMzJYVjNqVVJGc2N6VEkzRXc?oc=5",
-        "date": "Sat, 12 Dec 2026 21:42:06 GMT",
-        "summary": "Atención Weretilneck porque Pedro Pesatti encendió motores    Urgente24",
-        "image": "https://media.urgente24.com/p/ecae68c4f7aec30aa6e94455078c1f76/adjuntos/319/imagenes/003/523/0003523911/1200x675/smart/pesatti2.jpeg"
       }
     ],
     "neuquen": [
       {
+        "title": "Viajó a Neuquén por trabajo, se metió al río con dos amigos y seis días después lo encontraron muerto en otra provincia - Revista GENTE",
+        "source": "Revista GENTE",
+        "url": "https://www.revistagente.com/actualidad/policiales/viajo-a-neuquen-por-trabajo-se-metio-al-rio-con-dos-amigos-y-seis-dias-despues-lo-encontraron-muerto-en-otra-provincia/",
+        "date": "Mon, 14 Dec 2026 14:14:09 GMT",
+        "summary": "Ignacio Marino Blanco tenía 23 años y era oriundo de La Pampa. La intervención de un vecino resultó clave para el hallazgo que su madre confirmó este domingo.",
+        "image": "https://www.revistagente.com/wp-content/uploads/2026/12/Ignacio-Marino-Blanco-1200x800.png"
+      },
+      {
+        "title": "Más de 220 escuelas de Neuquén tendrán obras durante el receso de verano: cuánto se invertirá - NoticiasNQN",
+        "source": "NoticiasNQN",
+        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/14/364609-mas-de-220-escuelas-de-neuquen-tendran-obras-durante-el-receso-de-verano-cuanto-se-invertira",
+        "date": "Mon, 14 Dec 2026 14:02:34 GMT",
+        "summary": "Neuquén realizará obras en más de 220 escuelas durante el verano 2026-2027. La inversión superará los $224 mil millones y alcanzará a las siete regiones.",
+        "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2026/12/noticiasnqn/images/02/90/23/2902333_a8c0a6e30c827f9c467ed064fe91c45465d64e2f7d6d11f8d9d12cf5352dca79/lg.webp?_v=v3-245"
+      },
+      {
+        "title": "Chubut está entre las provincias más caras del país para sostener una familia - Diario Crónica",
+        "source": "Diario Crónica",
+        "url": "https://www.diariocronica.com.ar/noticias/2026/12/14/183241-chubut-esta-entre-las-provincias-mas-caras-del-pais-para-sostener-una-familia",
+        "date": "Mon, 14 Dec 2026 13:00:23 GMT",
+        "summary": "Un relevamiento nacional ubicó la compra mensual de supermercado en la provincia por encima del millón de pesos, impulsada por el alto costo de alimentos, servicios y transporte.",
+        "image": "https://diariocronica-s3.cdn.net.ar/s3i233/2026/12/diariocronica/images/02/90/21/2902193_4d89047cd78b291b55668de0ae7c5cef617c2059b465399ae28717b107144003/lg.webp?_v=v3-186"
+      },
+      {
+        "title": "Neuquén proyecta un Arena para 8.000 personas y un estadio de fútbol para 25.000 - NQN3",
+        "source": "NQN3",
+        "url": "https://nqn3.com/actualidad/neuquen-proyecta-un-arena-para-8000-personas-y-un-estadio-de-futbol-para-25000.htm",
+        "date": "Mon, 14 Dec 2026 12:16:52 GMT",
+        "summary": "Noticias de la provincia de neuquen",
+        "image": "https://nqn3.com/galeria/fotos/2026/12/14/o_1797250693.jpeg"
+      },
+      {
+        "title": "Sarampión: los vacunatorios habilitados en Neuquén - NQN3",
+        "source": "NQN3",
+        "url": "https://nqn3.com/actualidad/confirmaron-segundo-caso-de-sarampion-y-refuerzan-politicas-sanitarias-para-evitar-nuevos-casos-neuquen-informa.htm",
+        "date": "Mon, 14 Dec 2026 10:57:47 GMT",
+        "summary": "Noticias de la provincia de neuquen",
+        "image": "https://nqn3.com/galeria/fotos/2026/12/14/o_1797246501.jpg"
+      },
+      {
+        "title": "Elecciones 2027: habrá seis opciones para la gobernación de Neuquén - NQN3",
+        "source": "NQN3",
+        "url": "https://nqn3.com/actualidad/elecciones-2027-habra-seis-opciones-para-la-gobernacion-de-neuquen.htm",
+        "date": "Sun, 13 Dec 2026 23:43:50 GMT",
+        "summary": "Noticias de la provincia de neuquen",
+        "image": "https://nqn3.com/galeria/fotos/2023/04/15/o_1681575001.jpg"
+      },
+      {
+        "title": "Ruta 22: Duplicarán la calzada y habrá cuatro carriles entre Neuquén y Río Negro - Vaca Muerta News",
+        "source": "Vaca Muerta News",
+        "url": "https://vacamuertanews.com/actualidad/ruta-22-duplicaran-la-calzada-y-habra-cuatro-carriles-entre-neuquen-y-rio-negro.htm",
+        "date": "Sun, 13 Dec 2026 23:16:26 GMT",
+        "summary": "Periódico regional temático sobre Vaca Muerta, editado desde el epicentro de este importante desarrollo, en Anelo, provincia de Neuquén, en la Patagonia Argentina. Clasificados gratuitos.",
+        "image": "https://nqn3.com/galeria/fotos/2026/12/13/o_1797204026.jpg"
+      },
+      {
         "title": "Confirmaron un segundo caso de sarampión en Neuquén y desplegaron un operativo sanitario casa por casa para evitar más contagios - Actualidad Jachallera",
         "source": "Actualidad Jachallera",
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNemU3NXFkTU9XbGVQNlZ0eFVHY3luemQxYVR0TEJUdURUQ3E1N1ZLSFJLa2Z6ZTE5Y0t1V2NLLVJpa3pLd3lMOGV3d3FqSzJoZ01VcnphLWExSVROTHZRaVZ3QXpLbWRYdTJ0aEtqQy0ySjlWdHpSN1IwM1lCSjgtZTlWSjNra1ZzdUxWMENVeGsteWtJOHZvV2tjSlJvb0E4M1FGaW1rWk9JV2M1WXhpTVNVR1ZpSlQtcWJ1SkR3X2lZbm5hX3FxbVBqVXdnQ2RrWS1zNUZuMzhMdHRwUWhXN0h2TmNPYTNyS2RPRzZaZXdjTFlNOFV5SGZ5d3R3ZHAzN1VGSHo3bw?oc=5",
-        "date": "Sun, 13 Dec 2026 22:05:42 GMT",
+        "date": "Sun, 13 Dec 2026 22:05:38 GMT",
         "summary": "Confirmaron un segundo caso de sarampión en Neuquén y desplegaron un operativo sanitario casa por casa para evitar más contagios    Actualidad Jachallera"
-      },
-      {
-        "title": "Confirmaron un segundo caso de sarampión en Neuquén e instan a vacunarse para la prevención - Filo News",
-        "source": "Filo News",
-        "url": "https://www.filo.news/noticia/2026/12/13/confirmaron-un-segundo-caso-de-sarampion-en-neuquen-e-instan-a-vacunarse-para-la-prevencion",
-        "date": "Sun, 13 Dec 2026 13:50:50 GMT",
-        "summary": "El paciente es un contacto estrecho del primer contagiado —que había viajado a México— y permanece aislado bajo seguimiento médico mientras se despliegan postas sanitarias.",
-        "image": "https://assets.dev-filo.dift.io/img/2026/12/13/capturadepantalla_2026-12-13_1252211796_re.png"
-      },
-      {
-        "title": "Segundo caso de sarampión en Neuquén: intensifican el seguimiento epidemiológico - Diario Crónica",
-        "source": "Diario Crónica",
-        "url": "https://www.diariocronica.com.ar/noticias/2026/12/13/183070-segundo-caso-de-sarampion-en-neuquen-intensifican-el-seguimiento-epidemiologico",
-        "date": "Sun, 13 Dec 2026 13:13:36 GMT",
-        "summary": "El Ministerio de Salud de Neuquén confirmó un segundo caso de sarampión en la provincia. Se trata de una persona de Centenario que mantuvo contacto estrecho con el primer paciente diagnosticado, quien tenía antecedente de viaje a México. Tras permanecer bajo estudio epidemiológico, el nuevo contagio obtuvo confirmación diagnóstica y la persona se e",
-        "image": "https://diariocronica-s3.cdn.net.ar/s3i233/2026/12/diariocronica/images/02/90/10/2901075_99c4de047fc595404f73e8acb5d9db89db4d9c25578b08df3afd5599a2e7099d/lg.webp?_v=v3-186"
-      },
-      {
-        "title": "Neuquén crece y moderniza su entramado vial - Diariamente Neuquén",
-        "source": "Diariamente Neuquén",
-        "url": "https://www.diariamenteneuquen.com.ar/noticias/2026/12/13/24424-neuquen-crece-y-moderniza-su-entramado-vial",
-        "date": "Sun, 13 Dec 2026 12:38:10 GMT",
-        "summary": "La coordinación entre Provincia y Municipio permite proyectar una ciudad preparada para el crecimiento productivo, turístico y poblacional",
-        "image": "https://diariamenteneuquen-s3.cdn.net.ar/s3i233/2026/12/diariamenteneuquen/images/02/90/10/2901024_10fd1cfa3fb297055f274cb32505938215a016fffb4a3dc0bb2c48d98d268be7/lg.webp?_v=v3-105"
-      },
-      {
-        "title": "Cuatro provincias patagónicas tienen déficit primario y solo Neuquén está en positivo - LA17",
-        "source": "LA17",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalk2LUoybXpsWnY4c2tMb1Z5ck1VTGtjYmt5aEIwMnI3QW8wbHM4Z0dOcUNfZE9fZFFHajluSHdMcF9sUDFmNWI0SmFIeUJVQUtGZWRrVVZiMEczdEVhSDlxc1pyQXp6cTRSdmFJZXlCNEtnRXd5U3QtQTdleXpOWjliQnA1QmNqTVpaek52RzRIdnlNVkRmUmZlMHFrRTRRT1dQTGZDcVdhU1BiZ3FVdHJSUW1lbkIwZkd3?oc=5",
-        "date": "Sun, 13 Dec 2026 12:14:00 GMT",
-        "summary": "Cuatro provincias patagónicas tienen déficit primario y solo Neuquén está en positivo    LA17"
-      },
-      {
-        "title": "Clima hoy en Neuquén, el pronóstico del tiempo para este 13 diciembre 2026 - Infocampo",
-        "source": "Infocampo",
-        "url": "https://www.infocampo.com.ar/clima-hoy-en-neuquen-el-pronostico-del-tiempo-para-este-13-diciembre-2026/",
-        "date": "Sun, 13 Dec 2026 04:00:32 GMT",
-        "summary": "El Servicio Meteorológico Nacional anticipa el clima para Neuquén, pronostico del tiempo Neuquén. ¿Cómo estará el cielo? ¿Cuál es la probabilidad de lluvi",
-        "image": "https://www.infocampo.com.ar/wp-content/uploads/2020/05/Clima-Lluvia-1.jpg"
-      },
-      {
-        "title": "Solo Corrientes, Neuquén y Santiago del Estero logran mantener aumentos de salarios públicos - El Litoral | Novedades de Corrientes",
-        "source": "El Litoral | Novedades de Corrientes",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVmNnWEw5ZEtyZndETTlZVTdjXzFUZ0pld2NSZVJQU2Roc1RkYTYyOFI3Q0ZINWVMeUpST0JJYkdGRHlSbXl6Smg2amlEWklldVdZODVvamNLTFhZckhvRjVkMlltaGtGLVFQeDRzT0JkNWR4OUFEQk11T3NJazdqZ0EzUG9jcXlwNWdTeGJrbzFxNmlta2I3SzAzZ3hYS3NsT3FRdGlMU0MtU0ZjSHA0ZzFnMUJadVNGNm10eGtySTM1enh4b2RSbDFqYk40eXpuaTAtSEdtdnNXQ0VoYmZsQ1BvM2o?oc=5",
-        "date": "Sun, 13 Dec 2026 02:52:00 GMT",
-        "summary": "Solo Corrientes, Neuquén y Santiago del Estero logran mantener aumentos de salarios públicos    El Litoral | Novedades de Corrientes",
-        "image": "https://pxcdn.ellitoral.com.ar/litoral/122026/1797130364819.jpg?&cw=1200&ch=630"
-      },
-      {
-        "title": "Espeleólogos suman alta tecnología para estudiar el patrimonio subterráneo de Neuquén - Lmneuquen.com",
-        "source": "Lmneuquen.com",
-        "url": "https://www.lmneuquen.com/neuquen/espeleologos-suman-alta-tecnologia-estudiar-el-patrimonio-subterraneo-neuquen-n1264464",
-        "date": "Sun, 13 Dec 2026 02:50:00 GMT",
-        "summary": "Se realizó una campaña en la zona del Cordón del Salado, donde se utilizó por primera vez un escáner 3D LiDAR para el relevamiento de cavidades naturales.",
-        "image": "https://media.lmneuquen.com/p/ee4fc1cf1d14530a20f6c2e9e8a9cd08/adjuntos/195/imagenes/008/462/0008462936/1200x675/620x344:640x364/espeleologo.png"
       }
     ],
     "argentina": [
       {
-        "title": "Javier Milei, EN VIVO: el Presidente viaja a Miami para la cumbre del G20 - Clarin.com",
-        "source": "Clarin.com",
-        "url": "https://www.clarin.com/politica/javier-milei-vivo-presidente-viaja-miami-cumbre-g20_0_ofbbjEiHLK.html",
-        "date": "Mon, 14 Dec 2026 00:07:09 GMT",
-        "summary": "Javier Milei, EN VIVO: el Presidente viaja a Miami para la cumbre del G20    Clarin.com    Milei encara su viaje número 20 por EE.UU: cuánto lleva gastado y qué dicen los datos oficiales sobre las giras    Página|12    Caputo viajó al G20 y hay expectativas de un encuentro con Bessent    Clarin.com    \"Puño de hierro\": el pacto con gobernadores y e",
-        "image": "https://www.clarin.com/images/2026/12/04/NSusSXfEe_2000x1500__1.jpg"
-      },
-      {
-        "title": "Elecciones en Independiente, EN VIVO: cabeza a cabeza y máxima tensión - Olé",
-        "source": "Olé",
-        "url": "https://www.ole.com.ar/independiente/independiente-elecciones-nakis-gaudio-sacco-rojo-avellaneda_0_xreol3HAyY.html",
-        "date": "Mon, 14 Dec 2026 00:05:11 GMT",
-        "summary": "Elecciones en Independiente, EN VIVO: cabeza a cabeza y máxima tensión    Olé    El incómodo momento que vivió Patricia Bullrich al ir a votar a Independiente: “¡Afuera, vendepatria!”    La Nación    Elecciones récord en Independiente: se superó la cifra de mayor participación en la historia    Olé    Abuchearon a Patricia Bullrich cuando fue a vot",
-        "image": "https://www.ole.com.ar/images/2026/12/13/LERux86Zs_2000x1500__1.jpg"
-      },
-      {
-        "title": "El controvertido sketch de Robert De Niro y Mick Jagger en Saturday Night Live - La Nación",
+        "title": "Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de seis días y una cena con Donald Trump - La Nación",
         "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/espectaculos/personajes/el-controvertido-sketch-de-robert-de-niro-y-mick-jagger-en-saturday-night-live-nid13122026/",
-        "date": "Sun, 13 Dec 2026 23:06:00 GMT",
-        "summary": "El controvertido sketch de Robert De Niro y Mick Jagger en Saturday Night Live    La Nación    Mick Jagger se viste de mujer junto a Robert De Niro para recrear el nacimiento de Jesús    La Vanguardia    Desopilante. Mick Jagger sorprendió en Saturday Night Live interpretando a la madre de la Virgen María    La Voz del Interior    Mick Jagger (The ",
-        "image": "https://www.lanacion.com.ar/resizer/v2/robert-de-niro-y-mick-jagger-protagonizaron-un-7TMUQ2B7BBAB5LSKMWM4ZSI6KU.JPG?auth=9808b6e352d2d954ca0686b6ba4459239045397adb635b7d101e35a174fe3101&width=1200&height=800&quality=70&smart=false&focal=1424,277"
+        "url": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-presidente-llego-a-miami-con-una-agenda-de-seis-dias-y-nid14122026/",
+        "date": "Mon, 14 Dec 2026 18:10:00 GMT",
+        "summary": "Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de seis días y una cena con Donald Trump    La Nación    Cumbre del G20: Milei vuelve a verse con Trump en busca de más respaldo    Página|12    Javier Milei participa del acto inaugural de la cumbre del G20 y se cruzó con Donald Trump    La Nación    Javier Milei",
+        "image": "https://www.lanacion.com.ar/resizer/v2/javier-milei-y-donald-trump-volveran-a-S2SJQPL4NVEV3MBST7WPU6RT6A.jpg?auth=afe59687212a85b778ff3480d279f18901a7d5c193728d2aa187ebf538636a39&width=1200&height=675&quality=70&smart=true"
       },
       {
-        "title": "¡EN VIVO! Colón y Deportivo Madryn juegan la final de ida del Reducido de la Primera Nacional - ESPN Argentina",
-        "source": "ESPN Argentina",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV3N2TjJzYkZXWndET2lNVC1jLUpZSmZXWDVWZldES3ZOZGktRVhwLTREdEVGejlKNEVTX0t3c1lfNTJSUFQ2dDJFd183RktfYUF6bmxoOVJOYkl0dkFoMDAtNEFUZWtWakNwLWE0Z1o0Nl9xYlV6UGxPYTdUVFlPUVZndXJNWGd0bUNNbGd3X3lucFFjdVFCMUlZVDFSdklGVkV4UnhidFJEOU1rbi1DV0gzMEMxNjdCa1pHRlRUUEprRTFONGN0QnRwZw?oc=5",
-        "date": "Sun, 13 Dec 2026 23:01:00 GMT",
-        "summary": "¡EN VIVO! Colón y Deportivo Madryn juegan la final de ida del Reducido de la Primera Nacional    ESPN Argentina    Colón vs. Deportivo Madryn EN VIVO por la Primera Nacional: arrancó la ida de la final    Olé    Pelota Libre de riesgo: ver partido de Colón vs. Deportivo Madryn EN VIVO, por TV y online    El Gráfico    Colón y Madryn empiezan a juga"
+        "title": "El riesgo país escala por encima de los 960 puntos y los ADRs avanzan hasta 5,6% - Ambito",
+        "source": "Ambito",
+        "url": "https://www.ambito.com/finanzas/el-riesgo-pais-vuelve-superar-los-950-puntos-una-nueva-baja-los-bonos-dolares-n6355590",
+        "date": "Mon, 14 Dec 2026 16:35:05 GMT",
+        "summary": "El riesgo país escala por encima de los 960 puntos y los ADRs avanzan hasta 5,6%    Ambito    Suben las acciones argentinas, mientras caen los bonos y se eleva el riesgo país    Infobae    Mercados: el riesgo país vuelve a subir y supera los 950 puntos, mientras que las acciones rebotan 5%    La Nación    El riesgo país arranca la semana al alza mi",
+        "image": "https://media.ambito.com/p/1af7eda53545ad44e8280027ba96bce4/adjuntos/239/imagenes/043/404/0043404289/1200x675/smart/mercados-bolsas-acciones-vivo-adr-riesgo-pais-merval.jpg"
       },
       {
-        "title": "Súper Niño en Argentina, EN VIVO: cuándo llegará el pico de las lluvias y cuáles serán las provincias más afectadas - Clarin.com",
-        "source": "Clarin.com",
-        "url": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-llegara-pico-lluvias-provincias-afectadas_0_0wwWHTR3lQ.html",
-        "date": "Sun, 13 Dec 2026 22:52:17 GMT",
-        "summary": "Súper Niño en Argentina, EN VIVO: cuándo llegará el pico de las lluvias y cuáles serán las provincias más afectadas    Clarin.com    El fenómeno de El Niño golpea al país: evacuados en Formosa, diluvio en Santa Fe y alerta por la crecida de los ríos    Diario Digital Conclusión    La crecida de los ríos y los fuertes temporales mantienen en alerta ",
-        "image": "https://www.clarin.com/images/2026/12/13/wcsloO-sg_2000x1500__1.jpg"
+        "title": "El dólar minorista opera estable en los bancos y bajan las cotizaciones financieras - Infobae",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/economia/2026/12/14/el-dolar-minorista-opera-estable-en-los-bancos-y-bajan-las-cotizaciones-financieras/",
+        "date": "Mon, 14 Dec 2026 16:02:00 GMT",
+        "summary": "El dólar minorista opera estable en los bancos y bajan las cotizaciones financieras    Infobae    El dólar oficial opera en máximos, mientras el blue trepa vuelve a tocar los $1.700    Ambito    Dólar hoy: a cuánto cotizan el oficial y sus diferentes tipos de cambio este lunes 14 de diciembre    Clarín    Dólar hoy y dólar blue hoy: cuál es la coti",
+        "image": "https://www.infobae.com/resizer/v2/6G2YUZ3WUZEJDAPDX7LBU5OSGU.JPG?auth=ef4978ad49a1fec53ee72d0e123988abeb8f3633ac7c7970d0dd7a04e7c786a0&smart=true&width=1024&height=512&quality=85"
       },
       {
-        "title": "Netanyahu llamó a intensificar las protestas contra el gobierno de Eisenkot - Página|12",
-        "source": "Página|12",
-        "url": "https://www.pagina12.com.ar/2026/12/13/netanyahu-llamo-a-intensificar-las-protestas-contra-el-gobierno-de-eisenkot/",
-        "date": "Sun, 13 Dec 2026 22:26:28 GMT",
-        "summary": "Netanyahu llamó a intensificar las protestas contra el gobierno de Eisenkot    Página|12    Eisenkot busca recomponer los lazos de Israel con sus aliados y se reunirá con Trump en Florida    La Nación    Violenta protesta en Israel: manifestantes convocados por Netanyahu chocaron con la Policía y lanzaron consignas racistas    Perfil    Israel camb",
-        "image": "https://www.pagina12.com.ar/resizer/v2/374RVLJUABF23O6VEGU2DHCI24.JPG?smart=true&auth=fc6cd96feee35b3d13cbbbf3f5e5c1188312cdc5ab60dc0b021bfb3141d466a3&width=1200&height=630"
-      },
-      {
-        "title": "En el G20 en Miami, un Trump debilitado mide su influencia global en una cumbre marcada por fuertes tensiones - La Nación",
+        "title": "Inflación: tras el dato porteño, varias consultoras bajaron sus proyecciones y noviembre podría marcar el piso del año - La Nación",
         "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/estados-unidos/en-el-g20-en-miami-un-trump-debilitado-mide-su-influencia-global-en-una-cumbre-marcada-por-fuertes-nid13122026/",
-        "date": "Sun, 13 Dec 2026 21:56:00 GMT",
-        "summary": "En el G20 en Miami, un Trump debilitado mide su influencia global en una cumbre marcada por fuertes tensiones    La Nación    Con uno de los mayores operativos de seguridad de la historia, Miami espera la llegada de Milei y todos los líderes del G20    Clarin.com    Los líderes del G20 se reúnen en EE.UU con un Trump debilitado políticamente    Pág",
-        "image": "https://www.lanacion.com.ar/resizer/v2/el-presidente-donald-trump-tras-bajar-del-air-H6CZXH7OYJEKXGPCU6AHVMMMPM.JPG?auth=7d9fd9c0dbd93de93fb313ea6983e59adc54cc5fa80ba96e3911ddb62ce73c32&width=1200&height=800&quality=70&smart=true"
+        "url": "https://www.lanacion.com.ar/economia/inflacion-tras-el-dato-porteno-varias-consultoras-bajaron-sus-proyecciones-y-noviembre-podria-marcar-nid14122026/",
+        "date": "Mon, 14 Dec 2026 15:28:00 GMT",
+        "summary": "Inflación: tras el dato porteño, varias consultoras bajaron sus proyecciones y noviembre podría marcar el piso del año    La Nación    El INDEC difunde esta semana la inflación: qué esperan las consultoras    iProfesional    El Gobierno afronta una semana con datos que pondrán en perspectiva el programa económico    El Litoral    Inflación de novie",
+        "image": "https://www.lanacion.com.ar/resizer/v2/para-la-consultora-outlier-incluso-podria-haber-DPJB6UTLRJEJDLWCFALK7QNEPQ.jpeg?auth=e931d5aa5490f8bba2793aa1c091897722dc64fb4e807f0ca9767a870cfca82d&width=1200&height=800&quality=70&smart=true"
       },
       {
-        "title": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos - BBC",
-        "source": "BBC",
-        "url": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo",
-        "date": "Sun, 13 Dec 2026 21:54:44 GMT",
-        "summary": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos    BBC    Video Comienzan los trabajos de reconstrucción en Serbia tras la megaexplosión    Clarin.com    Serbia, de duelo por las víctimas, investiga las causas de la explosión    Página|12    Novak Djokovic anunció ayuda solidaria a",
-        "image": "https://ichef.bbci.co.uk/news/1200/branded_mundo/1eaf/live/f1fc2800-f6f9-11f1-8356-f92457f632dc.jpg"
+        "title": "Peritos de la Corte cotizaron la quinta de Pilar vinculada a la AFA en casi USD 9 millones, cinco veces su valor de escritura - Infobae",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/judiciales/2026/12/14/peritos-de-la-corte-cotizaron-la-quinta-de-pilar-vinculada-a-la-afa-en-casi-usd-9-millones-cinco-veces-su-valor-de-escritura/",
+        "date": "Mon, 14 Dec 2026 15:13:00 GMT",
+        "summary": "Peritos de la Corte cotizaron la quinta de Pilar vinculada a la AFA en casi USD 9 millones, cinco veces su valor de escritura    Infobae    Apareció una nueva propiedad de los presuntos testaferros de Toviggino: la AFA pagaba sus gastos    Clarin.com    Un nuevo peritaje determinó que la mansión de Villa Rosa costaba casi US$ 9 millones cuando la c",
+        "image": "https://www.infobae.com/resizer/v2/MRFIZBOGRFB3ZJATFEMGNPEVZU.jpg?auth=5d3b5e2ab5dfad1e47c9b06898697916c079111cb64c07fd0b081f77915eb72f&smart=true&width=1024&height=512&quality=85"
+      },
+      {
+        "title": "India Ortega habló de la actitud de Julieta Prandi tras su separación de Emanuel: “Un día desapareció” - Infobae",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/teleshow/2026/12/14/india-ortega-hablo-de-la-actitud-de-julieta-prandi-tras-su-separacion-de-emanuel-un-dia-desaparecio/",
+        "date": "Mon, 14 Dec 2026 14:55:00 GMT",
+        "summary": "India Ortega habló de la actitud de Julieta Prandi tras su separación de Emanuel: “Un día desapareció”    Infobae    La hija de Emanuel Ortega contó cómo está su papá tras separarse de Julieta Prandi y fue letal: “Más relajado”    Ciudad Magazine    India Ortega confesó sin filtros cómo está Emanuel Ortega en su nueva vida sin Julieta Prandi: “Con ",
+        "image": "https://www.infobae.com/resizer/v2/3V4JERP3ZFDKFNKDOQWJW34KOU.jpg?auth=d52f20ed3775cfaf8840eb0848e10748c93f45b902a0a118193d135c653eb25d&smart=true&width=1024&height=512&quality=85"
+      },
+      {
+        "title": "Los candidatos a suceder a Vasseur en Ferrari y por qué Horner no llegaría al equipo - TyC Sports",
+        "source": "TyC Sports",
+        "url": "https://www.tycsports.com/automovilismo/los-candidatos-a-suceder-a-fred-vasseur-en-ferrari-y-por-que-christian-horner-no-llegaria-al-equipo-id775275.html",
+        "date": "Mon, 14 Dec 2026 14:53:50 GMT",
+        "summary": "Los candidatos a suceder a Vasseur en Ferrari y por qué Horner no llegaría al equipo    TyC Sports    Ferrari suma otro problema: renunció Vasseur en medio de la pelea Leclerc-Hamilton    TyC Sports    ¿Quiénes podrían ser los candidatos para reemplazar a Fred Vasseur como jefe del equipo Ferrari de F1?    Motorsport.com Latinoamérica | F1, MotoGP,",
+        "image": "https://media.tycsports.com/files/2026/12/14/1011502/vasseur-horner_1440x810.webp"
+      },
+      {
+        "title": "Juicio Hotesur - Los Sauces, en vivo: cómo habría funcionado el lavado en los hoteles Las Dunas y La Aldea del Chaltén - Infobae",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/judiciales/2026/12/14/juicio-hotesur-los-sauces-en-vivo-se-conoce-la-ultima-parte-de-la-acusacion-de-la-fiscalia/",
+        "date": "Mon, 14 Dec 2026 14:50:00 GMT",
+        "summary": "Juicio Hotesur - Los Sauces, en vivo: cómo habría funcionado el lavado en los hoteles Las Dunas y La Aldea del Chaltén    Infobae    Juicio por Hotesur-Los Sauces: Cristina y Máximo Kirchner serán indagados en Comodoro Py entre febrero y marzo    Clarin.com    Trabajaban en Piedrabuena y les pagaban hotel en El Calafate: los insólitos contratos de ",
+        "image": "https://www.infobae.com/resizer/v2/FHV24ZZ44NFGFGGG7NA7IXYAEA.jpg?auth=bd428ca8329d0bcb3fbeee856cd226365a50e5437248c58d4876fb7905eef1b5&smart=true&width=1024&height=512&quality=85"
       }
     ],
     "sports_local": [],
     "sports_region": [
+      {
+        "title": "Copa de la Liga Confluencia: Deportivo Roca ganó el clásico y se viene otro cruce con Regina - Diario Río Negro",
+        "source": "Diario Río Negro",
+        "url": "https://www.rionegro.com.ar/deportes/copa-de-la-liga-confluencia-deportivo-roca-gano-el-clasico-y-se-viene-otro-cruce-con-regina-4836161/",
+        "date": "Mon, 14 Dec 2026 15:11:52 GMT",
+        "summary": "El Naranja venció 1-0 a Argentinos del Norte en el clásico roquense. En semifinales se enfrentará a Atlético Regina. Por el otro lado del cuadro habrá duelo de cipoleños entre La Amistad y San Martín. Los detalles.",
+        "image": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/image_eb0495-e1797260718658.png?w=1200&h=630&crop=1&resize=1200,630"
+      },
+      {
+        "title": "Lanzamiento: el Neuquén Arena se construirá en la meseta norte junto a un estadio de fútbol - Neuquén Al Instante",
+        "source": "Neuquén Al Instante",
+        "url": "https://www.neuquenalinstante.com.ar/noticias/2026/12/14/150577-lanzamiento-el-neuquen-arena-se-construira-en-la-meseta-norte-junto-a-un-estadio-de-futbol",
+        "date": "Mon, 14 Dec 2026 13:40:12 GMT",
+        "summary": "El Concejo Deliberante autorizó el uso de un predio municipal de 10 hectáreas en el cruce de la Autovía Norte y la Ruta 67. El complejo para espectáculos tendrá capacidad para unas 8.000 personas y el estadio podrá recibir a 25.000.",
+        "image": "https://neuquenalinstante-s3.cdn.net.ar/s3i233/2026/12/neuquenalinstante2/images/02/90/22/2902285_d4d45b90c1b620c52db85706589ad7b463e8e9536fbbf4d06828cb7958a93d58/lg.webp?_v=v3-68"
+      },
+      {
+        "title": "Neuquén proyecta un Arena para 8.000 personas y un estadio de fútbol para 25.000 - NQN3",
+        "source": "NQN3",
+        "url": "https://nqn3.com/actualidad/neuquen-proyecta-un-arena-para-8000-personas-y-un-estadio-de-futbol-para-25000.htm",
+        "date": "Mon, 14 Dec 2026 12:16:52 GMT",
+        "summary": "Noticias de la provincia de neuquen",
+        "image": "https://nqn3.com/galeria/fotos/2026/12/14/o_1797250693.jpeg"
+      },
       {
         "title": "Fútbol: Cipolletti venció a Olimpo y ascendió a la Primera Nacional tras 25 años - YaTeCuento",
         "source": "YaTeCuento",
@@ -208,166 +233,142 @@
         "image": "https://www.yatecuento.com.ar/storage/noticias/53208/6b1f2bdf66a4cGOLDECIPOLLETTIANTEOLIMPO(ASCENSO).png"
       },
       {
-        "title": "En el año del Centenario, Cipolletti festejó a lo grande: vuelve a la segunda categoría del fútbol argentino - Mejor Informado",
-        "source": "Mejor Informado",
+        "title": "En el año del Centenario, Cipolletti festejó a lo grande: vuelve a la segunda categoría del fútbol argentino - MejorInformado.com",
+        "source": "MejorInformado.com",
         "url": "https://www.mejorinformado.com/deportes/ano-centenario-cipolletti-festejo-grande-vuelve-segunda-categoria-futbol-argentino_1797201872",
-        "date": "Sun, 13 Dec 2026 22:50:55 GMT",
+        "date": "Sun, 13 Dec 2026 22:51:41 GMT",
         "summary": "Dos décadas y media después el albinegro retornó a la Primera Nacional donde jugará en el 2027, tras ganarle por 2 a 0 a Olimpo de Bahía Blanca en una Visera rebalsada.",
         "image": "https://pxcdn.mejorinformado.com/mejorinformado/122026/1797200936069.jpg?cw=1200&ch=630"
       },
       {
-        "title": "Neuquén tendrá un Arena para 8.000 personas y un estadio de fútbol para 25.000 espectadores - Alerta Digital",
-        "source": "Alerta Digital",
-        "url": "https://www.alertadigital.ar/noticias/2026/12/13/185404-neuquen-tendra-un-arena-para-8000-personas-y-un-estadio-de-futbol-para-25000-espectadores",
-        "date": "Sun, 13 Dec 2026 20:15:01 GMT",
-        "summary": "Provincia y Municipio presentaron los proyectos deportivos y culturales que se desarrollarán en la intersección de la Ruta 67 y la Autovía Norte.",
-        "image": "https://cdn4.alertadigital.ar/s4/2026/12/13/alertadigital/images/30/09/300927_c2a1c84227b3d6449152fc6780ae326c93d6c239a8c5a6080fc79340c616a069/lg.webp?_v=v3-22"
+        "title": "Figueroa, Gaido y Pasqualini anunciaron el \"Neuquén Arena\" y un nuevo estadio de fútbol en la Autovía Norte - Patagonia Press",
+        "source": "Patagonia Press",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOS2RpM0xuRzdnN0czV2hjeGc0R0JMMGlpbm1lZTM2a2hWcmE5Q3JxRnREcjhLMnVTNDhXZk9CX0RnamxaYWF2cFdSUS1VU01FcWRPMTNDMlgwOV94Z1FNQkRWMWR3TWpNMmJJSG9Sa2pNTDVLZ0JfV1ZjdFJkWVgzMUtrYmFoR2pjeW8zWnM1X1IwQ1VRbFVoUk53MjdTcFhFWUxfX05uUG5YMktGNTl2Z09rdkdTbVFEeTBibG5TaUYwT1Nsd0g4UXVLdEhrbWoxc2dNR091ejAxbWIzRmEyX0dkcDJwU2dOMlhWSXFBUXdHWi0xaHlqUQ?oc=5",
+        "date": "Sun, 13 Dec 2026 21:52:13 GMT",
+        "summary": "Figueroa, Gaido y Pasqualini anunciaron el \"Neuquén Arena\" y un nuevo estadio de fútbol en la Autovía Norte    Patagonia Press"
       },
       {
-        "title": "Fútbol libre de riesgo, EN VIVO: dónde ver Cipolletti vs. Olimpo, por TV y ONLINE - El Gráfico",
-        "source": "El Gráfico",
-        "url": "https://www.elgrafico.com.ar/articulo/futbol-de-ascenso/104443/futbol-libre-de-riesgo-en-vivo-donde-ver-cipolletti-vs-olimpo-por-tv-y-online",
-        "date": "Sun, 13 Dec 2026 19:37:20 GMT",
-        "summary": "Fútbol libre de riesgo, EN VIVO: dónde ver Cipolletti vs. Olimpo, por TV y ONLINE    El Gráfico",
-        "image": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/58/9f/589fd950d1cd99adf8a4d7b949a599e69a27888a.jpg"
-      },
-      {
-        "title": "Gaido, Figueroa y Pasqualini lanzaron el Neuquén Arena y un estadio de fútbol para 25 mil personas: \"Una noticia histórica\" - Lmneuquen.com",
-        "source": "Lmneuquen.com",
-        "url": "https://www.lmneuquen.com/neuquen/gaido-figueroa-y-pasqualini-lanzaron-el-neuquen-arena-y-un-estadio-futbol-25-mil-personas-una-noticia-historica-n1264761",
-        "date": "Sun, 13 Dec 2026 16:54:00 GMT",
-        "summary": "Los tres recorrieron el predio este domingo. Los proyectos quedaron habilitados a partir de la aprobación de la ordenanza en el Concejo Deliberante.",
-        "image": "https://media.lmneuquen.com/p/b3b2f95f7cdfb713aa2223c1b4befe82/adjuntos/195/imagenes/008/465/0008465019/1200x675/smart/figueroa-pasqualini-gaido-neuquen-arena-estadio.jpg"
-      },
-      {
-        "title": "Figueroa, Gaido y Pasqualini desde el predio del Neuquén Arena y el nuevo estadio de futbol: dónde queda y cómo será - Diario Río Negro",
-        "source": "Diario Río Negro",
-        "url": "https://www.rionegro.com.ar/politica/figueroa-gaido-y-pasqualini-desde-el-predio-del-neuquen-arena-y-el-estadio-donde-queda-y-como-sera-4835589/",
-        "date": "Sun, 13 Dec 2026 16:37:59 GMT",
-        "summary": "Tras la ordenanza aprobada el jueves por el Concejo Deliberante, el municipio y la provincia presentaron el complejo de 10 hectáreas en Bajada de Maida. El plan contempla inversión privada y obras viales financiadas con el bono de YPF.",
-        "image": "https://www.rionegro.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-13.28.20.jpeg?w=1200&h=630&crop=1&resize=1200,630"
-      },
-      {
-        "title": "Neuquén será el punto de partida de una nueva etapa del básquet argentino - NoticiasNQN",
-        "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/12/364417-neuquen-sera-el-punto-de-partida-de-una-nueva-etapa-del-basquet-argentino",
-        "date": "Sat, 12 Dec 2026 16:48:19 GMT",
-        "summary": "La Confederación Argentina de Básquetbol lanzará en Neuquén su gira federal el 14 de diciembre, con nuevos sponsors, alianzas y la mirada puesta en Qatar 2027.",
-        "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2025/11/noticiasnqn/images/02/37/31/2373139_93089f684a630c8a3a9955dadecf2bba0b9d44c334c70e51b392ed9d5350893a/lg.webp?_v=v3-245"
+        "title": "Neuquén será el punto de partida de una nueva etapa del básquet argentino - MejorInformado.com",
+        "source": "MejorInformado.com",
+        "url": "https://www.mejorinformado.com/deportes/neuquen-sera-punto-partida-nueva-etapa-basquet-argentino_1797102435",
+        "date": "Sat, 12 Dec 2026 19:30:36 GMT",
+        "summary": "La Confederación Argentina de Básquetbol lanzará en el Polo Científico Tecnológico de la capital provincial su gira federal este 14 de diciembre, con nuevos sponsors, alianzas y la mirada puesta en el Mundial de Qatar 2027",
+        "image": "https://pxcdn.mejorinformado.com/mejorinformado/122026/1797101941100.jpg?cw=1200&ch=630"
       }
     ],
     "sports_argentina": [
       {
-        "title": "Vicky Sauze anunció su retiro de Las Leonas: la historia de una tucumana que llegó a la cima del mundo - La Gaceta",
-        "source": "La Gaceta",
-        "url": "https://www.lagaceta.com.ar/nota/1166868/deportes/vicky-sauze-anuncio-retiro-leonas-historia-tucumana-llego-cima-mundo.html",
-        "date": "Mon, 14 Dec 2026 00:20:14 GMT",
-        "summary": "Después de 10 años en el seleccionado, la jugadora se despide con dos medallas olímpicas y una consagración mundial. Su recorrido dejó una huella en el hockey argentino y en el deporte tucumano.",
-        "image": "https://img.lagaceta.com.ar/fotos/notas/2026/12/13/punto-final-vicky-sauze-cierra-decada-leonas-dos-medallas-olimpicas-titulo-mundial-1166868-211912.jpg"
+        "title": "Campeones del mundo y el torneo de fútbol paga como si jugaran en un descampado - Cadena 3 Argentina",
+        "source": "Cadena 3 Argentina",
+        "url": "https://www.cadena3.com/noticia/mas-que-numeros/campeones-del-mundo-y-el-torneo-de-futbol-paga-como-si-jugaran-en-un-descampado_621910",
+        "date": "Mon, 14 Dec 2026 17:19:40 GMT",
+        "summary": "El fútbol argentino entrega uno de los premios más bajos de Sudamérica, pese a los millonarios ingresos que obtuvo la AFA en los últimos años. El contraste entre los recursos de la entidad y la realidad económica de los clubes.",
+        "image": "https://images-tools.cadena3.com/tools/r/c7902d43-b677-4e33-b881-3a708cc74868.jpg?width=1200&height=740"
       },
       {
-        "title": "La tucumana Vicky Sauze anunció su retiro de \"Las Leonas\" - LV12",
-        "source": "LV12",
-        "url": "https://www.lv12.com.ar/vicky-sauze/la-tucumana-vicky-sauze-anuncio-su-retiro-las-leonas-n207990",
-        "date": "Sun, 13 Dec 2026 23:59:00 GMT",
-        "summary": "Después de una década defendiendo la camiseta argentina, Victoria \"Vicky\" Sauze anunció que llegó el momento de cerrar su etapa en Las Leonas.",
-        "image": "https://media.lv12.com.ar/p/b5712aca2d6efbfa210f79e4df799c43/adjuntos/261/imagenes/002/072/0002072182/1200x675/smart/600x400_vicky-sauze-anuncio-retiro-leonas-me-voy-vacia-completa-vez-1166856-200654.webp"
+        "title": "Las Leonas cerraron una ventana de la Pro League perfecta en Córdoba: cuatro triunfos y puntaje ideal - Sol Play 91.5",
+        "source": "Sol Play 91.5",
+        "url": "https://www.sol915.com.ar/las-leonas-ventana-perfecta-cordoba-pro-league-cuatro-triunfos/",
+        "date": "Mon, 14 Dec 2026 16:45:28 GMT",
+        "summary": "Las Leonas vencieron 1 a 0 a Gran Bretaña y cerraron la ventana de Córdoba con cuatro triunfos y 12 puntos. Los Leones empataron y perdieron los shoot-outs.",
+        "image": "https://www.sol915.com.ar/wp-content/uploads/2026/12/Las-Leonas.png"
       },
       {
-        "title": "Del debut a la élite en cuatro años: el básquet adaptado jujeño se ganó un lugar en el Súper 8 - palpalainforma.com",
-        "source": "palpalainforma.com",
-        "url": "https://palpalainforma.com/jujuy-basquet-adaptado-subcampeon-final-four-alta-gracia-ascenso-super-8-maxima-categoria/",
-        "date": "Sun, 13 Dec 2026 22:53:59 GMT",
-        "summary": "El equipo perdió la final del Final Four de Alta Gracia por apenas cuatro puntos, pero el subcampeonato le dio el ascenso a la máxima categoría del básquet adaptado argentino. Es su tercer ascenso desde 2023.",
-        "image": "https://palpalainforma.com/wp-content/uploads/2026/12/jujuy-basquet-adaptado-subcampeon-final-four-alta-gracia-asc.jpg"
+        "title": "Así quedó la tabla de posiciones de la Pro League 2026-2027, con las Leonas y tras la primera ventana de partidos - La Nación",
+        "source": "La Nación",
+        "url": "https://www.lanacion.com.ar/deportes/hockey/asi-quedo-la-tabla-de-posiciones-de-la-pro-league-2026-2027-con-las-leonas-y-tras-la-primera-ventana-nid14122026/",
+        "date": "Mon, 14 Dec 2026 15:32:00 GMT",
+        "summary": "La selección argentina ganó los cuatro encuentros que disputó en Córdoba y quedó en lo más alto de la clasificación; hay cuatro equipos que todavía no debutaron",
+        "image": "https://www.lanacion.com.ar/resizer/v2/las-leonas-ganaron-los-cuatro-partidos-que-PRXZMAEVO5BYHOIC6DJVZ7EFOE.JPEG?auth=19f99dc61a8961aff49cff9af202b887a25b684043f36c529b199cbe28e36c6a&width=1200&height=800&quality=70&smart=true"
       },
       {
-        "title": "Sacachispas, a la Copa Argentina 2027: el original posteo para festejar la clasificación - Olé",
-        "source": "Olé",
-        "url": "https://www.ole.com.ar/copa-argentina/sacachispas-clasificado-copa-argentina-2027-reducido-primera-c-campeon-berazategui-lujan-canuelas_0_1bNuzPoHob.amp.html",
-        "date": "Sun, 13 Dec 2026 22:40:27 GMT",
-        "summary": "El popular club de Villa Soldati accedió al torneo federal gracias al ascenso de Berazategui. Y lo celebró en redes sociales.",
-        "image": "https://www.ole.com.ar/2026/12/13/WtRto2Kiv_1200x630__1.jpg"
+        "title": "Mitre quiere ratificar ante Salta Basket su recuperación en la Liga Argentina - De la Tribuna TV",
+        "source": "De la Tribuna TV",
+        "url": "https://delatribunatv.com/deportes/basquet/mitre-quiere-ratificar-ante-salta-basket-su-recuperacion-en-la-liga-argentina/",
+        "date": "Mon, 14 Dec 2026 15:17:11 GMT",
+        "summary": "Motivado por la victoria Mitre recibe a un exigente rival, que se encuentra en la cima de la conferencia Norte.",
+        "image": "https://delatribunatv.com/wp-content/uploads/2026/12/mitre-recibe-a-Salta.jpg"
       },
       {
-        "title": "Always Ready, campeón de la Liga Profesional del fútbol boliviano 2026 - El Potosí",
-        "source": "El Potosí",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVzNmVmxZXzZ2b1dTbFpfcEhUYzVlUTlMNE40QjctdXNtaVV0cWNLckpMQnRZMEdETG9vbDgyS2N2NlNQQjhjYzBfaWdjTEhuRnUzaFJ2N2hGRzlzM3NPQVc0cGNNdFRadUJSUjNMQkFBcXR5c1M3T3FlZTNwMFB4NTNzeDVoRXB1NENEdVNRMjJMMmkwRG5WWUZFeGVySkY5QXF3WUF4azRQejZVSEtiOFdn?oc=5",
-        "date": "Sun, 13 Dec 2026 22:24:58 GMT",
-        "summary": "Always Ready, campeón de la Liga Profesional del fútbol boliviano 2026    El Potosí"
+        "title": "La Selección Argentina ya conoce a sus rivales para el Mundial de fútbol femenino de Brasil 2027 - Aire de Santa Fe",
+        "source": "Aire de Santa Fe",
+        "url": "https://www.airedesantafe.com.ar/deportes/la-seleccion-argentina-ya-conoce-sus-rivales-el-mundial-futbol-femenino-brasil-2027-n680093",
+        "date": "Mon, 14 Dec 2026 14:36:00 GMT",
+        "summary": "Tras el sorteo realizado en Río de Janeiro, el equipo dirigido por Germán Portanova quedó en el Grupo C. Conocé a los rivales de la Selección Argentina.",
+        "image": "https://media.airedesantafe.com.ar/p/8fb5fbe22dda94c54a2a2c2cb30791fe/adjuntos/268/imagenes/003/981/0003981001/1200x675/smart/seleccion-argentina-femenina-sorteo-mundial-1.jpg"
       },
       {
-        "title": "Fútbol libre de riesgo, EN VIVO: dónde ver Colón vs. Deportivo Madryn, por TV y ONLINE - El Gráfico",
-        "source": "El Gráfico",
-        "url": "https://www.elgrafico.com.ar/articulo/futbol-de-ascenso/104436/futbol-libre-de-riesgo-en-vivo-donde-ver-colon-vs-deportivo-madryn-por-tv-y-online",
-        "date": "Sun, 13 Dec 2026 22:17:20 GMT",
-        "summary": "Fútbol libre de riesgo, EN VIVO: dónde ver Colón vs. Deportivo Madryn, por TV y ONLINE    El Gráfico",
-        "image": "https://www.elgrafico.com.ar/media/cache/pub_news_details_large/media/i/e7/2c/e72c632e43e9819ddd2c6a849ca7fb1ea9289aa4.jpg"
+        "title": "Panathinaikos mandó en el clásico y París Basketball extendió su gran racha en la Euroliga - Uno Contra Uno",
+        "source": "Uno Contra Uno",
+        "url": "https://www.unocontraunoweb.com/2026/12/14/panathinaikos-mando-en-el-clasico-y-paris-basketball-extendio-su-gran-racha-en-la-euroliga/",
+        "date": "Mon, 14 Dec 2026 13:26:24 GMT",
+        "summary": "Panathinaikos venció a Olympiacos para subirse a lo más alto. A la par, el París Basketball alcanzó nueve triunfos consecutivos.",
+        "image": "https://www.unocontraunoweb.com/wp-content/uploads/2026/12/topic-1796069741-1024x683-1.webp"
       },
       {
-        "title": "Pergamino Básquet recibe a Centenario en su último partido del año como local - La Opinión | Pergamino",
-        "source": "La Opinión | Pergamino",
-        "url": "https://laopinionline.ar/articulo/pergamino-basquet-recibe-a-centenario-en-su-ultimo-partido-del-ano-como-local",
-        "date": "Sun, 13 Dec 2026 21:30:00 GMT",
-        "summary": "El “Equipo de la Ciudad” se medirá este lunes ante el elenco de Venado Tuerto en el \"Ricardo ‘Dorado’ Merlo” . Buscará cortar una racha de tres derrotas...",
-        "image": "https://laopinionline.ar/api/og/pergamino-basquet-recibe-a-centenario-en-su-ultimo-partido-del-ano-como-local.jpg?v=1797206594730"
+        "title": "Fiebre por las Leonas y los Leones en Córdoba: 25 mil personas dijeron presente en el Kempes - Cba24n",
+        "source": "Cba24n",
+        "url": "https://www.cba24n.com.ar/deportes/fiebre-por-las-leonas-y-los-leones-en-cordoba--25-mil-personas-dijeron-presente-en-el-kempes_a6b1fdf767382cb207af9d6cb",
+        "date": "Mon, 14 Dec 2026 12:29:00 GMT",
+        "summary": "La FIH Pro League desembarcó en La Docta con un saldo positivo. El certamen, que reunió a los seleccionados de Argentina, China, Francia y Gran Bretaña, llegó a su última jornada este domingo.",
+        "image": "https://srt-app.tadevel-cdn.com/hostname/www.cba24n.com.ar/api/v1/image/article/6b1fdf767382cb207af9d6cb/facebook?v=a90fc00cbbc9d29c589c9753e7b311dc&s=520dc7d6e29772681f93070a57d61866"
       }
     ],
     "sports_world": [
       {
-        "title": "Vicky Sauze anunció su retiro de Las Leonas: la historia de una tucumana que llegó a la cima del mundo - La Gaceta",
-        "source": "La Gaceta",
-        "url": "https://www.lagaceta.com.ar/nota/1166868/deportes/vicky-sauze-anuncio-retiro-leonas-historia-tucumana-llego-cima-mundo.html",
-        "date": "Mon, 14 Dec 2026 00:20:14 GMT",
-        "summary": "Después de 10 años en el seleccionado, la jugadora se despide con dos medallas olímpicas y una consagración mundial. Su recorrido dejó una huella en el hockey argentino y en el deporte tucumano.",
-        "image": "https://img.lagaceta.com.ar/fotos/notas/2026/12/13/punto-final-vicky-sauze-cierra-decada-leonas-dos-medallas-olimpicas-titulo-mundial-1166868-211912.jpg"
+        "title": "Celtics consiguieron la victoria tras la Copa NBA - El Periodiquito",
+        "source": "El Periodiquito",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTkNmaVU5VllaUUFXZlBwbExqRVUxNy1ZcVdVSVJsZmZQSEd5V3l3RzdCQWlNeFpmOUtyQUpNS042ZEVTSmhGRGlCYmFWQ0Z1MlMxOS16YU0xbzdvNzVTeEFrU3BTb2RpM0h2QWNtU1FHbnpaQnc3c2doX1ZpNVdjMGJSQWNHcUtsYXR6dGQ0UVh1WktZVlFzWg?oc=5",
+        "date": "Mon, 14 Dec 2026 18:02:17 GMT",
+        "summary": "Celtics consiguieron la victoria tras la Copa NBA    El Periodiquito"
       },
       {
-        "title": "México consigue el tercer lugar en el Mundial de Para Ice Hockey - Medios OBSON",
-        "source": "Medios OBSON",
-        "url": "https://mediosobson.com/2026/12/13/mexico-consigue-el-tercer-lugar-en-el-mundial-de-para-ice-hockey/",
-        "date": "Mon, 14 Dec 2026 00:04:09 GMT",
-        "summary": "La Selección Nacional de México, integrada por hombres y mujeres, obtuvo el tercer lugar del Campeonato Mundial de Para Ice Hockey C-Pool, luego de caer 2-4 ante Austria en un encuentro disputado en la pista de hielo de Santa Fe. El partido se celebró ante un público entusiasta que llenó las tribunas para apoyar al […]",
-        "image": "https://mediosobson.com/wp-content/uploads/2026/12/HOMXDEPORTES-1024x644.png"
+        "title": "NBA: HORA EXACTA para ver todos los partidos de HOY lunes 14 de diciembre en México - TV Azteca",
+        "source": "TV Azteca",
+        "url": "https://www.tvazteca.com/aztecadeportes/otros-deportes/nba-hora-exacta-para-ver-todos-los-partidos-de-hoy-lunes-14-de-diciembre-en-mexico/",
+        "date": "Mon, 14 Dec 2026 17:53:07 GMT",
+        "summary": "Además, este lunes juegan los Capitanes de Ciudad de México por la NBA G League",
+        "image": "https://tvazteca-tvazteca-prod.web.arc-cdn.net/resizer/v2/VIQS3FPS7NAKFMHFXE3ANCC5QU.jpg?smart=true&auth=6b5088a9f50c56e76802318f773d92556d87788d9fa6acfe78098aa9f70cf15c&width=1200&height=630"
       },
       {
-        "title": "Del debut a la élite en cuatro años: el básquet adaptado jujeño se ganó un lugar en el Súper 8 - palpalainforma.com",
-        "source": "palpalainforma.com",
-        "url": "https://palpalainforma.com/jujuy-basquet-adaptado-subcampeon-final-four-alta-gracia-ascenso-super-8-maxima-categoria/",
-        "date": "Sun, 13 Dec 2026 22:53:59 GMT",
-        "summary": "El equipo perdió la final del Final Four de Alta Gracia por apenas cuatro puntos, pero el subcampeonato le dio el ascenso a la máxima categoría del básquet adaptado argentino. Es su tercer ascenso desde 2023.",
-        "image": "https://palpalainforma.com/wp-content/uploads/2026/12/jujuy-basquet-adaptado-subcampeon-final-four-alta-gracia-asc.jpg"
+        "title": "Fórmula 1: Ferrari se desarma y anuncia su primera salida para 2027 por malos resultados - Revista Semana",
+        "source": "Revista Semana",
+        "url": "https://www.semana.com/deportes/articulo/formula-1-ferrari-se-desarma-y-anuncia-su-primera-salida-para-2027-por-malos-resultados/202638/",
+        "date": "Mon, 14 Dec 2026 17:03:45 GMT",
+        "summary": "La escudería italiana ha tomado medidas drásticas tras acumular otro año sin títulos y a la sombra de Mercedes.",
+        "image": "https://www.semana.com/resizer/v2/OKEYNJOKEBBR5FFSNBEQT44JEI.jpg?auth=bbf42d8adf87278aa4d305fcf95d0b5a54e9bb58f318241ba8ee1fbaab855b17&smart=true&quality=75&width=1280&height=720"
       },
       {
-        "title": "Leandro Romagnoli vuelve al fútbol argentino: dirigirá a Gimnasia de Jujuy en 2027 - Agencia NOVA",
-        "source": "Agencia NOVA",
-        "url": "https://www.agencianova.com/nota.asp?n=2026_12_13&id=176559&id_tiponota=7",
-        "date": "Sun, 13 Dec 2026 21:55:16 GMT",
-        "summary": "Leandro Romagnoli tendrá un nuevo desafío en su carrera como entrenador. El exfutbolista de San Lorenzo, conocido popularmente como “Pipi”, fue confirmado como nuevo director técnico de Gimnasia y Esgrima de Jujuy, donde estará al frente del equipo en la Primera Nacional durante la temporada 2027.",
-        "image": "https://www.agencianova.com/data/fotos2/bbx_868129367_bb424837357PIPI-ROMAGNOLI.jpg"
+        "title": "Las Leonas cerraron una ventana de la Pro League perfecta en Córdoba: cuatro triunfos y puntaje ideal - Sol Play 91.5",
+        "source": "Sol Play 91.5",
+        "url": "https://www.sol915.com.ar/las-leonas-ventana-perfecta-cordoba-pro-league-cuatro-triunfos/",
+        "date": "Mon, 14 Dec 2026 16:45:28 GMT",
+        "summary": "Las Leonas vencieron 1 a 0 a Gran Bretaña y cerraron la ventana de Córdoba con cuatro triunfos y 12 puntos. Los Leones empataron y perdieron los shoot-outs.",
+        "image": "https://www.sol915.com.ar/wp-content/uploads/2026/12/Las-Leonas.png"
       },
       {
-        "title": "Mercados de Predicción Deportiva Hoy – Precios Sí/No (1¢–99¢), Fútbol y NBA | All Football - 懂球帝",
-        "source": "懂球帝",
-        "url": "https://m.dongqiudi.com/es/prediction-markets",
-        "date": "Sun, 13 Dec 2026 21:14:12 GMT",
-        "summary": "Precios justos en mercados de predicción deportiva: convierte probabilidades 1X2 de fútbol, NBA y campeón de liga en contratos Sí/No (1¢–99¢) y detecta valor +EV.",
-        "image": "https://m.dongqiudi.com/allfootball/icon-192.png"
+        "title": "Las Leonas cerraron el año con puntaje perfecto en la FIH Pro League, despidieron a dos históricas y en 202... - Rosario3",
+        "source": "Rosario3",
+        "url": "https://www.rosario3.com/deportes/las-leonas-cerraron-el-ano-con-puntaje-perfecto-en-la-fih-pro-league-y-despidieron-a-dos-historicas-20261214-0027.html",
+        "date": "Mon, 14 Dec 2026 16:20:00 GMT",
+        "summary": "El seleccionado argentino femenino de hockey venció 1-0 a Gran Bretaña en Córdoba y completó una primera ventana de la FIH Pro League ideal, con cuatro triunfos en cuatro partidos. Además, María Paula Ortiz y Victoria Sauze disputaron su último encuentro con la camiseta nacional y recibieron un emotivo homenaje. En febrero, Las Leonas jugarán en el",
+        "image": "https://www.rosario3.com/__export/1797265122291/sites/rosario3/img/2026/12/14/las_leonas.jpg_506286608.jpg"
       },
       {
-        "title": "College Basketball Scoreboard (20/12/26) - Stream en vivo - ESPN Deportes",
-        "source": "ESPN Deportes",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRlMyZEZYQThRdjYxY0I2VE5YZGlyOEJHNWktN3pxNWpHamJ3TXBjMThfMU04MWV4eTUyQXBUbzFIWm9zOXZHaXZFM1ZDSUMydjVaOWNxMGVESUVheW5HXzhyOUcwOFJlZzlxZDNzQkNvOU1xTGgyS0hHX25qallFNTcxTXY2MlBpT051Vg?oc=5",
-        "date": "Sun, 13 Dec 2026 20:49:44 GMT",
-        "summary": "College Basketball Scoreboard (20/12/26) - Stream en vivo    ESPN Deportes"
+        "title": "El fútbol vasco se une para ganar fuerza - Deia",
+        "source": "Deia",
+        "url": "https://www.deia.eus/futbol/2026/12/14/futbol-vasco-une-ganar-fuerza-federaciones-euskal-selekzioa-11855940.amp.html",
+        "date": "Mon, 14 Dec 2026 15:41:16 GMT",
+        "summary": "La Federación Vasca y las homólogas de Araba, Bizkaia y Gipuzkoa formalizan un acuerdo que aparca diferencias y pretende optimizar la coordinación institucional",
+        "image": "https://estaticosgn-cdn.deia.eus/clip/7cb69440-55a8-40b8-a422-93244aad9695_16-9-aspect-ratio_default_0.jpg"
       },
       {
-        "title": "Un histórico piloto de la Fórmula 1 anunció su retiro: \"Cada año se siente como cinco\" - Lmneuquen.com",
-        "source": "Lmneuquen.com",
-        "url": "https://www.lmneuquen.com/deportes/un-historico-piloto-la-formula-1-anuncio-su-retiro-cada-ano-se-siente-como-cinco-n1264628",
-        "date": "Sun, 13 Dec 2026 14:00:00 GMT",
-        "summary": "El corredor aseguró que le pondrá punto final a su trayectoria al término de su contrato, en 2029.",
-        "image": "https://media.lmneuquen.com/p/c3fea07feb2eb7c5c1ba1cd4e73dfe72/adjuntos/195/imagenes/008/464/0008464200/1200x675/smart/checo-perez-bottas-cadillac.jpg"
+        "title": "El ex River que estuvo preso y recibió dos años de suspensión por una pelea: ahora será DT en el fútbol argentino - Vía País",
+        "source": "Vía País",
+        "url": "https://viapais.com.ar/deportes/ex-river-preso-recibio-anos-suspension-pelea-ahora-dt-futbol-argentino_0_zSAcY4tXeZ.html",
+        "date": "Mon, 14 Dec 2026 14:33:59 GMT",
+        "summary": "Mientras encara una etapa clave en su vida laboral, resurge el polémico episodio del pasado que amenazó con arruinar su camino deportivo.",
+        "image": "https://viapais.com.ar/images/2026/12/14/afDY6O6Eb6_1200x675.jpg"
       }
     ],
     "seny": [
