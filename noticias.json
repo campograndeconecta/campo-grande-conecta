@@ -1,5 +1,5 @@
 {
-  "updated": "17/12/2026 09:06 UTC",
+  "updated": "17/12/2026 17:29 UTC",
   "sections": {
     "local": [],
     "rionegro": [
@@ -69,6 +69,52 @@
     ],
     "neuquen": [
       {
+        "title": "Neuquén Habita: tres familias de San Martín firmaron los primeros créditos para construir su casa - San Martín a Diario",
+        "source": "San Martín a Diario",
+        "url": "https://sanmartinadiario.com.ar/economia/41147-neuquen-habita-tres-familias-de-san-martin-firmaron-los-primeros-creditos-para-construir-su-casa.html",
+        "date": "Thu, 17 Dec 2026 16:07:21 GMT",
+        "summary": "Las hipotecas se firmaron en el despacho del intendente Carlos Saloniti con el presidente de ADUS-IPVU, Pablo Dietrich, y el primer desembolso llegaría en 10 a 15 días. El programa provincial ofrece créditos no bancarios de hasta $150 millones para construir, a 20 años, y de hasta $75 millones para ampliar o refaccionar.",
+        "image": "https://www.sanmartinadiario.com.ar/fotos/41147_48604.jpg"
+      },
+      {
+        "title": "Neuquén y la Ciudad de Buenos Aires quedaron por encima de la inflación nacional de noviembre - LA17",
+        "source": "LA17",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWjZGTHgtR1BBbXpDeW03eXBfaVIySHplSDdUSE4tdl9OeEJMUXFsUmYtTjJDRUFTZUZfcE4zS1VLWVBlaEhJdzVjT3ZWWUVhNjdZOWZ3S1V5U25kamhGY0RMX1JkRTJzNGMwWl9Db2pFTVZFTi10ZEt0Q0QxeFZOQVUwTmFsRS13ZzR6c0tUNU85Uy1RWEdjNm1WMzVpRHdmU1lhT1dDekFqbFphYktUNkwtaUcwSHVnYTVsVHdKM3lIbkp6LUE?oc=5",
+        "date": "Thu, 17 Dec 2026 15:02:00 GMT",
+        "summary": "Neuquén y la Ciudad de Buenos Aires quedaron por encima de la inflación nacional de noviembre    LA17"
+      },
+      {
+        "title": "Un hombre provocó destrozos en una sucursal del BPN de Cutral Co - NoticiasNQN",
+        "source": "NoticiasNQN",
+        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/17/365068-un-hombre-provoco-destrozos-en-una-sucursal-del-bpn-de-cutral-co",
+        "date": "Thu, 17 Dec 2026 13:40:15 GMT",
+        "summary": "El episodio ocurrió en una sede ubicada cerca del Reloj. El individuo rompió vidrios, destruyó mobiliario y causó daños en una oficina. Empleados y clientes vivieron momentos de tensión.",
+        "image": "https://cdn4.noticiasnqn.com.ar/s4/2026/12/17/noticiasnqn/images/30/18/301873_343d0f82d0bc5a804c99a9fb5d7189afdb120c26cd221825b31fcdb62f740192/lg.webp?_v=v3-245"
+      },
+      {
+        "title": "Sarampión en Neuquén: todo lo que tenés que saber - NQN3",
+        "source": "NQN3",
+        "url": "https://nqn3.com/actualidad/sarampion-en-neuquen-todo-lo-que-tenes-que-saber.htm",
+        "date": "Thu, 17 Dec 2026 13:09:52 GMT",
+        "summary": "Noticias de la provincia de neuquen",
+        "image": "https://nqn3.com/galeria/fotos/2026/12/14/o_1797246501.jpg"
+      },
+      {
+        "title": "Neuquén presentó sus sedes a organizadores de congresos y convenciones - El Enviador",
+        "source": "El Enviador",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UUGxzYnRNY3VMWW5CQnU2UU1zLUp4enVUOGlZLUY1ekROZGh2Y041YTllVFJkX3hZeXY0RTF1N3VJcWlIT0tzYUM5bHBINTdIZjlqTmY0RVhPWjlSbWJuUDg0LXJ1YUZ6OUpkeHVtY0pVeWVp?oc=5",
+        "date": "Thu, 17 Dec 2026 12:15:00 GMT",
+        "summary": "Neuquén presentó sus sedes a organizadores de congresos y convenciones    El Enviador"
+      },
+      {
+        "title": "Un proyecto de inteligencia artificial desarrollado en Villa La Angostura representó a Neuquén en una competencia nacional - La Angostura Digital",
+        "source": "La Angostura Digital",
+        "url": "https://www.laangosturadigital.com.ar/2026/12/17/un-proyecto-de-inteligencia-artificial-desarrollado-en-villa-la-angostura-represento-a-neuquen-en-una-competencia-nacional/",
+        "date": "Thu, 17 Dec 2026 10:19:00 GMT",
+        "summary": "La iniciativa consiste en un sistema que permite clasificar el estado de los senderos de trekking mediante herramientas de inteligencia artificial. Fue uno de los…",
+        "image": "http://www.laangosturadigital.com.ar/wp-content/uploads/2026/12/ganador-tecnocologia-26-md-17.jpg"
+      },
+      {
         "title": "Nueva tecnología permitirá fortalecer el relevamiento del patrimonio subterráneo de Neuquén - NewsDigitales",
         "source": "NewsDigitales",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUE1xQTR1YjhFRXJPVHNrck8xVlNaTkFXaHVZdHk2Vm5VMHJlbFV3dzVfTjZUdGlJdU9qaThuVko0VC14bERpODA0NkVfa0ZzcTNLRlVXWWdrcFh6ZXJ2ZDN6ZnVoX0V6cUk5dXlOZ2x0cWVERUhIck14Rk80YmZEZG03M1k0WG1UYS0xdjl3cW9sTVE1cG5OR2pZVVlLd0JZUW9GVC1NN3FBdGV5WUdVYTJEcHJ0NHpNWUQ3N2F0WHEtUXVfdGxsSjQwOEhsXzd0azZvRg?oc=5",
@@ -81,116 +127,72 @@
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUdoa2hpQ2Z1dW9lSVY5aTlINXlvRGFiMk1MSGtwR0ZYM29NVVUyN0VzVUs2VkJvWEtMODhiemthbkF2a09aVjBYS2xKdTdpQjhENi1YTV9aYjFQcVBNT2FqTGtNdWxHNmFhcURDUEN4RnVYMUZkNmppYlU0cWtEU0hfX2JtUHRFbUVUOXFVWFpxUXZweUdZTXpMeGlWY29LeVVwbWlxUTlXR0lJcWp2c254Q1lZQjNDaC1iZW5n?oc=5",
         "date": "Wed, 16 Dec 2026 22:43:00 GMT",
         "summary": "Neuquén fue la única provincia que sumó empresas en 34 meses de gestión de Javier Milei    LA17"
-      },
-      {
-        "title": "Más de 600 personas se capacitan en Neuquén para actuar ante situaciones de desastre - Diario 7 lagos",
-        "source": "Diario 7 lagos",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa0trX0dSeGhIWTB4X0p1el9PWkNxcm5PdXBiZDhreUFTbUgzUVhkbHlZTGFKSm1PbUZxZjFzbGtkZzhzR09jNDh4dFN1TlR6TnBPQnRtM0ZRSFRoS0VoVXZzSkNqLTBJNTVVUk5JZ3ZTYU5WbzJTRDE0cGxILWdNQ0c2bHdSd1ZJWDljVTZOLUdfeFZ1b3FzU1QxdTJNX1JPeUlzN3BuQU9lVWk0ak80T3I3bkxxS05LdVpLSGlNTGQ2a1ZSRExEaElYWnZ1NEtTbUlMOEg3OHJVZ9IB3wFBVV95cUxOLTgyME01aWhnWFo5bU1UTU1XeEtXOTlQblhfUVFuUG9oYVk3X1BlTC1XZzZiZHcxSXpCeDNWbUQ3V0VqMV9MeVFnbjRIdjA1N2lEZFlNZW5pZVVpU2xtQkpFYTZ4MjBaSldQOGQzcFRVTXZvVF9PekJGSE9iY0dSLWppWUtMcW1yZ1lUNTd6c0E5SzlDTU12bXV1dHlDdF90ekc2OVBJWXYxTGtNbDJqbFhDQUhmR09fRWtqN0tGU1Q4ckhFVk8yRWY0MWtaNlRkQmdvUERRdG9WVnJ6N040?oc=5",
-        "date": "Wed, 16 Dec 2026 20:42:04 GMT",
-        "summary": "Más de 600 personas se capacitan en Neuquén para actuar ante situaciones de desastre    Diario 7 lagos",
-        "image": "https://cdn4.diario7lagos.com.ar/s4/2026/12/16/diario7lagos/images/30/17/301714_50f106717ba0ac00c34af8d05b153f383df9f63b70bff498764b4daa10ce8f6a/lg.webp?_v=v3-28"
-      },
-      {
-        "title": "Hallan un cementerio de hasta 2.500 años en Neuquén, Argentina, tras aviso de un vecino - Uruguay Al Día",
-        "source": "Uruguay Al Día",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdVEyWHY4NEN4alRkQkdLY1JfV3pUbDNGQ0J2T1RVaUthX1hDbW1CVGFkRktHQnZ0dFc3czJXR2ZSNWF3ZVo1UU84ZDZKNkxta3IwZDZWSGIyQ0dHZndEd2E4cnJqR0RRc3lXN0h0a2MxY1ctRERDaXdKSXUwdFZFdHF1M0R4cGRPX1o3NlZVYVZsa3dYOGkteXAtUFlDS0RZY2lUNC05clJ4bzRUX1dHZFdVOWQ?oc=5",
-        "date": "Wed, 16 Dec 2026 16:44:00 GMT",
-        "summary": "Hallan un cementerio de hasta 2.500 años en Neuquén, Argentina, tras aviso de un vecino    Uruguay Al Día"
-      },
-      {
-        "title": "El fiscal general y los fiscales jefes de la provincia se reunieron para planificar 2027 - Flipr.news",
-        "source": "Flipr.news",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ1cxWFdPWDFmc2dHdTJ6eTVKckJnM3JHeTdaREVKU2hLSGRJVVBScmU1UndkMFpPZmhrcDZta2FRVWZwai1CUUhUUkpZNWhiaFJXQkpHdjFNT0ZrSjF4VGpibzRacjdWanhXNmVxNmNCbVhFem9qWjNZYWdpeXdnN0J1WjJJN19yRlIzVEpDV204aC1zTmwxaE1ha0ZZZkR4cm41NGNfV01kOG1ZOGQwUy1raXh1LWdtTk5lRnBVV2c2SUFYSmpXUG10XzhnZ05xbmc?oc=5",
-        "date": "Wed, 16 Dec 2026 16:14:34 GMT",
-        "summary": "El fiscal general y los fiscales jefes de la provincia se reunieron para planificar 2027    Flipr.news",
-        "image": "https://neuquenalinstante-s3.cdn.net.ar/s3i233/2026/12/neuquenalinstante2/images/02/90/42/2904278_494ce571277e871313cbbdb154cc67a1d0faae15065c5f3c8561bfae2af7b7b7/lg.webp?_v=v3-68"
-      },
-      {
-        "title": "Neuquén inaugurará el viaducto de la Gran Avenida el 23 de diciembre - NoticiasNQN",
-        "source": "NoticiasNQN",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMFI2X0ItOG5ybmp2bzlWN2VhSm9JU2hJdG5XaTlPWHh5RnZ6LXpaQ2ZRd3Bzb1pNQl9lU2dDOGp0OGVhdzB2Zmlsdy1nbm9lTVo5YV9PeVdDeTZ3bC1XNXFCWmsyWjZFaFhNQ0ZDVF9HbFA2eWlzZDhJODc3djUyWkpJRGZETm1HVHBSWU1laEVSUVVIVWswMGVIVGlWZk9NdHI0QWtjZEhqVjlhcXZXa0R5QnNQckNqX1l2SXU3QVV4SHBT0gHKAUFVX3lxTE9zNEtjck1kQlRUUjBBWWlBNjZYRlJ6ckNxWXMwUmpnZmhKQVJERXBsTUIwY194eHNITnNhM0d6RmNXZXlBWWMyTExEQ1dYSU5jaVJUbzNHaWFPMlFJZXhvYzFDUlRIa1VkdW83OHF0cGZEY0c0cWJQUEJDb2xOeTVnYll3TmZGZzJsSkhlVTZwb09aTHF1OG9DUFVQUTluaUlHd201SDFvUmNmQnBQc1JCMzIzRGhvalhaU2ZJc1pzRVRKWmtpaEVKMUE?oc=5",
-        "date": "Wed, 16 Dec 2026 14:48:05 GMT",
-        "summary": "Neuquén inaugurará el viaducto de la Gran Avenida el 23 de diciembre    NoticiasNQN"
-      },
-      {
-        "title": "Neuquén: Moquehue tendrá gas por redes por primera vez tras una inversión de 4,8 millones de dólares - Energía Online",
-        "source": "Energía Online",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRGh3X2E0SE9ldzdRSHV3LXBDbjlHN3A0djh4Z014WnpxcWV4NTJuR01ZcjFlTnBxdkExaHJTMjFYZk9ITUtSWHdWLTR5RW1OeTZuaUJBQTkxMFpoV3Flell5Q0M3ZGxxeGJrc0RnYnFrazZxSlc3ajJsYTRHY20yQVh4X3ZNRmhXRV9UZS1iMzB3ejNvQ01kQ29jSkJQR1MyQUVNSVNWelR5QkxwdGlLVGc1dGhULU9RSFh0TUM5UGk5cnM3ai13?oc=5",
-        "date": "Wed, 16 Dec 2026 14:17:58 GMT",
-        "summary": "Neuquén: Moquehue tendrá gas por redes por primera vez tras una inversión de 4,8 millones de dólares    Energía Online",
-        "image": "https://energiaonline.com.ar/wp-content/uploads/2026/12/md-53.webp"
-      },
-      {
-        "title": "Un vecino detectó restos óseos y hallaron un cementerio de hasta 2.500 años en Neuquén - Big Bang! News",
-        "source": "Big Bang! News",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTVQbFA2MzhZSU8zbXpuZDNGdlFjanVRZTNTVGw2OFotZEZMTllpbnB3YXhVYjZ5dlZ0aDVLZ0VPLVlzR05WcV9ma3YxZzRsS3VJRjRCSW1ma3BaZXAzbjJNNzV5OE9fdnBGOGhhVmQ1dmpwaGlHQ1h0WmZOOG9rUFJBcHFFYU5BYWI0ZEl4UzgxZWJXVHV0MzkzVVhYRjlzV3ZFVzNRZ3ZoaG8tLU5kU0pkNnc1Zw?oc=5",
-        "date": "Wed, 16 Dec 2026 13:34:00 GMT",
-        "summary": "Un vecino detectó restos óseos y hallaron un cementerio de hasta 2.500 años en Neuquén    Big Bang! News",
-        "image": "https://statics.bigbangnews.com/2026/12/6b22952393710.png"
       }
     ],
     "argentina": [
       {
-        "title": "Por amplia mayoría, Diputados sancionó la nueva ley de biocombustibles - La Nación",
+        "title": "Súper Niño en Argentina, EN VIVO: cuándo vuelven las tormentas a Buenos Aires y cómo estará el tiempo el fin de semana - Clarin.com",
+        "source": "Clarin.com",
+        "url": "https://www.clarin.com/sociedad/super-nino-argentina-vivo-vuelven-tormentas-buenos-aires-tiempo-fin-semana_0_g0Wx2H6dFw.html",
+        "date": "Thu, 17 Dec 2026 17:04:54 GMT",
+        "summary": "Súper Niño en Argentina, EN VIVO: cuándo vuelven las tormentas a Buenos Aires y cómo estará el tiempo el fin de semana    Clarin.com   Ver más títulos y perspectivas en Google Noticias",
+        "image": "https://www.clarin.com/img/2025/05/19/ClOIKfVVg_2000x1500__1.jpg"
+      },
+      {
+        "title": "Megasesión en el Senado: el Gobierno busca aprobar el presupuesto 2027, el Súper RIGI y la Ley de Hojarasca - La Nación",
         "source": "La Nación",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdzhTVnhVSTBuaEM1WFpQeVpnLXpIeTBvNjlwQ2dWdVJRbnJsZk9SdU1sRGZWSjJmUC10UUpHQkw4Rm5FdElnSWYtVmtPTXhoNDhzcVdEejd6aUQzZWFieVNzMTZkYlRBWS1BSkZURzZyRFlCQUJPY0hoUDN1cF9GY1JnMjFFei00UzFQZnFXeUU1SG9kLU1WM1FtSlYxRzlmZC01TVg2eGRqa29mS3liN0NtbHEzSk50ck5N?oc=5",
-        "date": "Thu, 17 Dec 2026 07:01:00 GMT",
-        "summary": "Por amplia mayoría, Diputados sancionó la nueva ley de biocombustibles    La Nación    Región Centro: Santa Fe, Córdoba y Entre Ríos fijaron una postura común en defensa del Mercosur, los biocombustibles y el cabotaje    Gobierno de Santa Fe    Las PyMes, contra reforma de la ley de combustibles    Diario El Día de La Plata    El Congreso trata la "
+        "url": "https://www.lanacion.com.ar/politica/megasesion-en-el-senado-el-gobierno-busca-aprobar-el-presupuesto-2027-el-super-rigi-y-la-ley-de-nid17122026/",
+        "date": "Thu, 17 Dec 2026 16:16:00 GMT",
+        "summary": "Megasesión en el Senado: el Gobierno busca aprobar el presupuesto 2027, el Súper RIGI y la Ley de Hojarasca    La Nación    Senado hoy, EN VIVO: ya se debate el Presupuesto 2027 y luego se tratarán el Súper RIGI y la Ley Hojarasca    Clarin.com    El Senado debate el Presupuesto 2027, con los fondos para las universidades    Página|12    🔴 Presupue",
+        "image": "https://www.lanacion.com.ar/resizer/v2/patricia-bullrich-jefa-del-bloque-de-lla-en-el-NBZ6FUWAQFAXFKNTDFWKJ246GQ.jpg?auth=cdc50337fa417f1952e3d1cfb30e5387197c4501ef8bb4a6c803c0f42185b53d&width=1200&height=800&quality=70&smart=true"
       },
       {
-        "title": "Diputados hoy, EN VIVO: Karina Milei en el palco, el diputado que rompió la bandera británica y el fracaso del kirchnerismo por la ley Malvinas - Clarin.com",
-        "source": "Clarin.com",
-        "url": "https://www.clarin.com/politica/diputados-hoy-vivo-debate-reforma-electoral-suspende-paso-ley-malvinas_0_KLasEaOew6.html",
-        "date": "Thu, 17 Dec 2026 06:40:13 GMT",
-        "summary": "Tras 15 horas de debate, el Gobierno se anotó una victoria con la reforma electoral y logró la aprobación de la ley de Defensa de la Soberanía Nacional y la sanción definitiva de la ley de Biocombustibles. Seguí todas las instancias, minuto a minuto.",
-        "image": "https://www.clarin.com/img/2026/12/03/LuIR6726V_2000x1500__1.jpg"
+        "title": "Burnham anunció que Gran Bretaña eliminará su histórica Cámara de los Lores y la reemplazará por un Senado - La Nación",
+        "source": "La Nación",
+        "url": "https://www.lanacion.com.ar/el-mundo/burnham-anuncio-que-gran-bretana-eliminara-su-historica-camara-de-los-lores-y-la-reemplazara-por-un-nid17122026/",
+        "date": "Thu, 17 Dec 2026 15:02:00 GMT",
+        "summary": "Burnham anunció que Gran Bretaña eliminará su histórica Cámara de los Lores y la reemplazará por un Senado    La Nación    El primer ministro británico Andy Burnham propuso reemplazar la Cámara de los Lores con un Senado    Infobae    El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio    EL PA",
+        "image": "https://www.lanacion.com.ar/resizer/v2/el-rey-carlos-iii-lee-el-discurso-del-rey-junto-a-PEVISAL5IZFZ3ODBRHCMJZLGRI.jpg?auth=4e8c4eadbbf814585cfa544557d38cd90476c95e0618203142f9f5f9d4f66445&width=1200&height=800&quality=70&smart=true"
       },
       {
-        "title": "Un ingeniero químico sostuvo que los contaminantes estarían mar adentro y advirtió sobre la reacción de los productos al mezclarse durante el incendio - ADNSUR",
-        "source": "ADNSUR",
-        "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPMy1CSzdJRUE4eWMwcl9FRFFGZ3ROS0liRDFtWTBvZFBicXFpQUZ2ZTctQ1cxRzdXN0I5UTVlak80ZWF4cEdMN3E4MHR1THpOYTZIT1BKWHk3OTY4WXZ3a2NjZWR6OVpLdzlybHB2Z0xGcFVsTU5CSnc5MFNmY1BYeURBYUNIMFJVdng3QndLaTAtNldiN1dnR3N0S2F1cmZVTkFjdE13bzZOcUkzLXhUeDludzRoVzFPV0ZxZUdOXzFpQWwtRFBNS3NaUDhxR3RBZjFkNXN3SDcwWWlqUVd3Y3BtRGZBTHFyeXg2Ml9IT2x4ejdkMDJDc0EzMVEzRkRUbjc1cWhxbVhUcFVZYlFBdEowN25kOWpNdmFaalNlcVFydEVvSWVIYnBYaU9MMlRCRzRZWmdB?oc=5",
-        "date": "Thu, 17 Dec 2026 02:04:37 GMT",
-        "summary": "Un ingeniero químico sostuvo que los contaminantes estarían mar adentro y advirtió sobre la reacción de los productos al mezclarse durante el incendio    ADNSUR    Chubut: alertan sobre posible lluvia ácida y afectaciones a la salud, la fauna y la flora por el derrame del incendio de Pecom    Chequeado    Rada Tilly informó resultados preliminares "
+        "title": "Polémica por la burla de Cristiano Ronaldo a un empleado de seguridad por su físico: “Nunca esperé algo así de él” - La Nación",
+        "source": "La Nación",
+        "url": "https://www.lanacion.com.ar/deportes/futbol/polemica-por-la-burla-de-cristiano-ronaldo-a-un-empleado-de-seguridad-nunca-espere-algo-asi-de-el-nid17122026/",
+        "date": "Thu, 17 Dec 2026 14:58:00 GMT",
+        "summary": "Polémica por la burla de Cristiano Ronaldo a un empleado de seguridad por su físico: “Nunca esperé algo así de él”    La Nación    Cristiano Ronaldo, envuelto en una polémica por una supuesta burla a un empleado de seguridad: \"Nunca esperé algo así de él\"    Clarin.com    \"Nunca esperé algo así de él\": la denuncia de un fanático contra Cristiano Ro",
+        "image": "https://www.lanacion.com.ar/resizer/v2/la-burla-de-cristiano-al-KFEAICKMHJHHFB6VFCYJZJDGZQ.jpg?auth=d25c3dc35daefad3d110983919ece7805fc2854f898aec0c77b5215acd444d22&width=1200&height=800&quality=70&smart=true"
       },
       {
-        "title": "El Papa: que la política desarme la tecnología para servir a la paz - Vatican News",
-        "source": "Vatican News",
-        "url": "https://www.vaticannews.va/es/papa/news/2026-12/papa-leonexiv-mensaje-jornada-mundial-paz-2027-desarmar-ia.html",
-        "date": "Thu, 17 Dec 2026 02:00:00 GMT",
-        "summary": "El Papa: que la política desarme la tecnología para servir a la paz    Vatican News    León XIV alertó sobre el uso de la IA en conflictos bélicos    Página|12    Jornada de la Paz: la cooperación, antídoto contra la lógica del «dominismo»    Vatican News    El Papa advierte sobre el uso militar de la IA    Diario El Día de La Plata    León XIV pid",
-        "image": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/04/16/2026-04-16-viaggio-apostolico-in-camerun---incontro-per-la-pace-/1776341176489.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg"
+        "title": "San Juan tiene un nuevo juez federal con competencia electoral: el Senado aprobó por amplia mayoría a Gonzalo Gassull - Diario de Cuyo",
+        "source": "Diario de Cuyo",
+        "url": "https://www.diariodecuyo.com.ar/politica/san-juan-tiene-un-nuevo-juez-federal-competencia-electoral-el-senado-aprobo-amplia-mayoria-gonzalo-gassull-n6591445",
+        "date": "Thu, 17 Dec 2026 14:44:00 GMT",
+        "summary": "San Juan tiene un nuevo juez federal con competencia electoral: el Senado aprobó por amplia mayoría a Gonzalo Gassull    Diario de Cuyo    El Senado aprobó nuevos pliegos judiciales y el Gobierno completa casilleros claves en la Justicia Electoral    Clarin.com    Senado: quiénes son los cuatro funcionarios judiciales que recibieron acuerdo    iPro",
+        "image": "https://media.diariodecuyo.com.ar/p/ccf051b1c002ab1ca67235dc2448af17/adjuntos/380/imagenes/100/350/0100350854/1200x675/smart/img-20260928-wa0046.jpg"
       },
       {
-        "title": "Se cayó el debate del acuerdo comercial entre Argentina y EEUU en el Senado: se postergó hasta febrero - Ambito",
-        "source": "Ambito",
-        "url": "https://www.ambito.com/politica/se-cayo-el-debate-del-acuerdo-comercial-argentina-y-eeuu-el-senado-se-postergo-febrero-n6356773",
-        "date": "Thu, 17 Dec 2026 00:54:00 GMT",
-        "summary": "Se cayó el debate del acuerdo comercial entre Argentina y EEUU en el Senado: se postergó hasta febrero    Ambito    Hasta los aliados de LLA dudan del acuerdo de libre comercio con EE.UU.    Página|12    Los aliados frenaron el acuerdo con EEUU y en el Gobierno culpan a Bullrich porque dejó pintado a Milei en Mia    La Política Online    Con Milei ",
-        "image": "https://media.ambito.com/p/fe94211dcc76ad9e590bba8c60b2471b/adjuntos/239/imagenes/043/783/0043783709/1200x675/smart/sesion-senado.webp"
-      },
-      {
-        "title": "La sangre de San Genaro se mantuvo sólida en la Capilla del Tesoro en Nápoles durante la festividad de diciembre - Infobae",
+        "title": "Las desesperadas horas de los popes, funcionarios y militares del régimen cubano - Infobae",
         "source": "Infobae",
-        "url": "https://www.infobae.com/america/mundo/2026/12/17/la-sangre-de-san-genaro-se-mantuvo-solida-en-la-capilla-del-tesoro-en-napoles-durante-la-festividad-de-diciembre/",
-        "date": "Thu, 17 Dec 2026 00:44:00 GMT",
-        "summary": "La sangre de San Genaro se mantuvo sólida en la Capilla del Tesoro en Nápoles durante la festividad de diciembre    Infobae    No se licuó la sangre de San Genaro y en Italia temen que sea una trágica señal    Página|12    Falló la tradicional ceremonia de San Genaro en Italia y temen un mal presagio: por qué despertó la preocupación de los fieles ",
-        "image": "https://www.infobae.com/resizer/v2/ECTMWMZ6LZAD3LAOCG3PLSKXU4.jpg?auth=8fea4a00b1ad36e463bd519e721ae8c0e3f4fbecf5f9cd175a599130f93df5ae&smart=true&width=1024&height=512&quality=85"
+        "url": "https://www.infobae.com/cuba/2026/12/17/las-desesperadas-horas-de-los-popes-funcionarios-y-militares-del-regimen-cubano/",
+        "date": "Thu, 17 Dec 2026 14:35:00 GMT",
+        "summary": "Las desesperadas horas de los popes, funcionarios y militares del régimen cubano    Infobae    Cómo la agricultura y la alimentación cayeron en picada en Cuba    Clarin.com    \"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla    BBC    Cuba atraviesa el",
+        "image": "https://www.infobae.com/resizer/v2/BSYCIN5H6J4VTPMWBQHJLW3AQQ.jpg?auth=2b8db5414e39c02e0f998a0435d8ac32427bd479c1db970940c0af9acdc03f20&smart=true&width=1024&height=512&quality=85"
       },
       {
-        "title": "Los críticos destrozan “Avengers: Doomsday”, pero este fin de semana aún podría batir récords de taquilla - CNN en Español",
-        "source": "CNN en Español",
-        "url": "https://cnnespanol.cnn.com/2026/12/16/entretenimiento/criticos-avengers-doomsday-taquilla-trax",
-        "date": "Thu, 17 Dec 2026 00:09:00 GMT",
-        "summary": "Los críticos destrozan “Avengers: Doomsday”, pero este fin de semana aún podría batir récords de taquilla    CNN en Español    Crítica de “Avengers: Doomsday”, película de Anthony y Joe Russo    Otros Cines    Cómo es Avengers: Doomsday, una caótica aventura para evitar el colapso del multiverso    TN    Todas las películas, series y cómics que hay",
-        "image": "https://media.cnn.com/api/v1/images/stellar/prod/downey.png?c=16x9&q=w_800,c_fill"
+        "title": "San Lorenzo pagó la deuda con Facundo Farías, quien seguirá en el club - TyC Sports",
+        "source": "TyC Sports",
+        "url": "https://www.tycsports.com/san-lorenzo/san-lorenzo-pago-la-deuda-con-facundo-farias-quien-seguira-en-el-club-id775574.html",
+        "date": "Thu, 17 Dec 2026 14:23:04 GMT",
+        "summary": "San Lorenzo pagó la deuda con Facundo Farías, quien seguirá en el club    TyC Sports    Alerta en San Lorenzo: Facundo Farías intimó al club    Olé    Final inesperado: cómo afectaría en Estudiantes el regreso de Facundo Farías    Infocielo    San Lorenzo busca rearmar el ataque: pagó la deuda con Farías y analiza refuerzos para 2027    Ambito    F",
+        "image": "https://media.tycsports.com/files/2026/10/21/998087/facundo-farias_1440x810.webp?v=1"
       },
       {
-        "title": "Publican en EE.UU. las nuevas guías para prevenir infartos y ACV con un consejo inédito contra la aterosclerosis - Clarin.com",
-        "source": "Clarin.com",
-        "url": "https://www.clarin.com/sociedad/publican-eeuu-nuevas-guias-prevenir-infartos-acv-consejo-inedito-aterosclerosis_0_2R6hv9CgtR.html",
-        "date": "Wed, 16 Dec 2026 23:04:41 GMT",
-        "summary": "Publican en EE.UU. las nuevas guías para prevenir infartos y ACV con un consejo inédito contra la aterosclerosis    Clarin.com    Las nuevas guías cardiovasculares desaconsejan empezar a beber alcohol para proteger el corazón    Vinetur    Cinco conclusiones clave de las nuevas directrices sobre la prevención de enfermedades cardiovasculares.    Vi",
-        "image": "https://www.clarin.com/img/2023/11/21/oWI8PxoPy_2000x1500__1.jpg"
+        "title": "La Fiscalía Europea envió a la Policía a la sede de Vox en Madrid por un posible fraude con fondos de la UE - La Nación",
+        "source": "La Nación",
+        "url": "https://www.lanacion.com.ar/el-mundo/la-fiscalia-europea-envio-a-la-policia-a-la-sede-de-vox-en-madrid-por-un-posible-fraude-con-fondos-nid17122026/",
+        "date": "Thu, 17 Dec 2026 14:22:00 GMT",
+        "summary": "La Fiscalía Europea envió a la Policía a la sede de Vox en Madrid por un posible fraude con fondos de la UE    La Nación    Frente Nacional, Identidad y Democracia o Bayrou, entre los investigados en la Eurocámara    Infobae    Allanan las oficinas de Vox por sospechas de corrupción, en plenas negociaciones para formar gobierno en España    Clarin.",
+        "image": "https://www.lanacion.com.ar/resizer/v2/policias-caminan-junto-a-la-sede-del-partido-de-5STR3WOULBBX5OBGK4UXYS5TP4.jpg?auth=8981cd32c39de30370db498cd3a716b15cc9b50cecd63bf2fcea1c3b4aa1065d&width=1200&height=800&quality=70&smart=true"
       }
     ],
     "sports_local": [],
@@ -222,10 +224,18 @@
       {
         "title": "Atlético Regina recibe a Deportivo Roca por un lugar en la final de la Copa Liga Confluencia - LCR Diario Digital",
         "source": "LCR Diario Digital",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVFJpazZMZUkxNVp4M0VCSEVBaU5FOE04eE1mbzU0YkJ3Z0xWR01WTVVOa2QteTlGeWNvMFFSV0p3Z1lEaTQzTEVZcDNlRGFRcG5IWTItckxwaExMalJhU2JBaDF1NC1lS2I2X3E4YUFnM0VNYkFqVnIzanNuVjlHZmVXZHB1R2NoenlOZ3ZiOG9DZ2ZVcFdqS0QtU0hxT2tpcTFwM1hkTldiWlprV3F5RkQyNWRQSXBVeU9wM3hBQzc4Qm92SWpsU2o3Y3JfUThxYVJSeGRlS3XSAd4BQVVfeXFMTnNhQnZ3UEUwc2Exa1d3S1R4NkRTVXAtNm5ab29neVdjcHFZMUFWX0RpNVpOUm1DUDdHX2RuTUdNWjNGMEpQaHJxbmdDS3NaZFRFNTZxNzdUcVdvRWNhUHRLLURMU2VGSFZyVk1Vbm5WNkRhdjRJOTZxdm1IUy1zVHhxY0dsZlVOamhEWEdoNWpSVDdkSllLdGZBX2VKanZpa3VlRzI1SE85bXRFVkRBdmRnM0RHSFRBOVZYLVZ3WHJWQXU0VW5ib3VOS2U0Y09ydDFEWVZodE50aVIxOWZ3?oc=5",
+        "url": "https://www.lcr.com.ar/noticias/2026/12/15/61999-atletico-regina-recibe-a-deportivo-roca-por-un-lugar-en-la-final-de-la-copa-liga-confluencia",
         "date": "Wed, 16 Dec 2026 00:15:43 GMT",
-        "summary": "Atlético Regina recibe a Deportivo Roca por un lugar en la final de la Copa Liga Confluencia    LCR Diario Digital",
+        "summary": "El Albo se medirá con el Naranja este miércoles desde las 22 en cancha de Atlético, con presencia de público visitante.",
         "image": "https://lcr-s3.cdn.net.ar/s3i233/2026/11/lcr/images/02/86/96/2869674_00a0933e3c6c6d12f0e8afbc8f04ed4075559070ab1fe84876d4b6aff50da8fd/lg.webp?_v=v3-107"
+      },
+      {
+        "title": "Deportivo Roca visita mañana a Atlético Regina por un lugar en la final de la Liga Confluencia - ANR :: Agencia de Noticias Roca",
+        "source": "ANR :: Agencia de Noticias Roca",
+        "url": "https://www.anroca.com.ar/noticias/2026/12/15/237331-deportivo-roca-visita-manana-a-atletico-regina-por-un-lugar-en-la-final-de-la-liga-confluencia",
+        "date": "Tue, 15 Dec 2026 23:41:28 GMT",
+        "summary": "El Naranja se medirá con el Albo este miércoles desde las 22 en Villa Regina, con presencia de público visitante.",
+        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/90/49/2904976_6976ec875a9517e320939e0967ba06c964126291a78b0949415681f9c9e8446d/lg.webp?_v=v3-117"
       },
       {
         "title": "Comenzó el torneo nacional de fútbol playa en Cipolletti y mañana será la final - Cipo360",
@@ -236,128 +246,167 @@
         "image": "https://cipo360-s3.cdn.net.ar/s3i233/2026/12/cipo360/images/02/90/46/2904626_6ca56784f94f4a0641ce4ede93a5bbecf6940f014f2fb527be895ebcd9eb4422/lg.webp?_v=v3-151"
       },
       {
-        "title": "Pasqualini inauguró La Gambeta, el nuevo parque temático de fútbol en Neuquén - Diario Neuquino",
-        "source": "Diario Neuquino",
-        "url": "https://diarioneuquino.com.ar/pasqualini-inauguro-la-gambeta-el-nuevo-parque-tematico-de-futbol-en-neuquen/",
-        "date": "Tue, 15 Dec 2026 20:03:55 GMT",
-        "summary": "El espacio tiene 2.000 metros cuadrados y está ubicado en el balneario Sandra Canale. La Municipalidad invirtió casi $590 millones en juegos e infraestructura recreativa. La jefa de Gabinete de la Municipalidad de Neuquén, María Pasqualini, participó de la inauguración del parque temático La Gambeta, un nuevo espacio recreativo dedicado al fútbol e",
-        "image": "https://diarioneuquino.com.ar/wp-content/uploads/2026/12/la-mgambete.png"
-      },
-      {
-        "title": "La Selección Argentina de Básquet presentó a YPF como nuevo main sponsor en Neuquén - Marketing Registrado",
-        "source": "Marketing Registrado",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc19lT0NxeXo1dlRpb0wwbWwtY0lTOFhhS201MEN4ZjJXWlM5ZXdLYjBpSGhQc0JyRnVyb1I5LWV3cV9sZ3FEWGw5V1N0Q2M0X0ZpckNBbU85TnBCODFGRm0xTU1POEVqUlVkR1VfX3JXdEUyRkVFckV4SjJhQmVtX0NNWE9VRTliZmF1VjR4UkZVd0RFREt5Rlpad2JmZzg3Vnc3STdDaUs5WnVsQmt0WmlTeUtqY25K0gG8AUFVX3lxTE0yMkZRbFN4ajc3SURCRlpMREdsU084Ym42ekNBYkVyTkxZYzBpRzQ2STBlNnJtSnBic2tVZ2xRd1RZdXVrREhsQWZNaEtKWnhYd0hVLVlTa3ZPZm5taGxERFdadUFQOXAzSXhVRGw0WVFSQjd0Z2E0bjRqZl9QV1F0NGRTaUdsTEp5MmNfUHdmV2EtbWRQZVl2S2c0dm5QdDRnN0REZUZ4blY0VHlaMFFFaVFhTGhHV090STJw?oc=5",
-        "date": "Tue, 15 Dec 2026 17:27:00 GMT",
-        "summary": "La Selección Argentina de Básquet presentó a YPF como nuevo main sponsor en Neuquén    Marketing Registrado",
-        "image": "https://www.marketingregistrado.com/img/noticias/seleccion-argentina-basquet-presento-ypf-main-sponsor-neuquen.webp"
+        "title": "La Selección Argentina de Básquet presentó a YPF como nuevo main sponsor en Neuquén - Insider Latam",
+        "source": "Insider Latam",
+        "url": "https://insiderlatam.com/la-seleccion-argentina-de-basquet-presento-a-ypf-como-nuevo-main-sponsor-en-neuquen/",
+        "date": "Tue, 15 Dec 2026 20:05:22 GMT",
+        "summary": "En el marco del lanzamiento de una nueva era del básquet argentino, la CAB y TAI anunciaron el regreso de YPF como principal patrocinador y la incorporación de Somos Argentina, dando inicio a una gira federal con proyección internacional. En el marco de la alianza estratégica entre la Confederación Argentina de Básquetbol (CAB) y TAI,",
+        "image": "https://insiderlatam.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-15.49.14-1.jpeg"
       }
     ],
     "sports_argentina": [
       {
-        "title": "Argentina: un comunicado en redes denuncia presunto acoso en el básquet femenino de San Juan - Prensa Mercosur",
-        "source": "Prensa Mercosur",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUEVnM0R5SklBRkZnaGpBQkwtZWNMMTYxSEVlc0Q4U2pUZkk4NkcwdVJnNzlRSjB0Z2poY05rcU50NWhMTE5mOEZzRFJ0WHRKNUg2TVVIcElzV0JsbDZuS2tCbWRjRFNvSUMxZ1ZyejlwdXZmdXN1X1dYelpDYzVHSUtXcS03VWtlRGItNDlaRVF0a1BnelYxMkVmeTFuZkxlbk5uV25KaGwtUGtNd2pkcVgzZTdLazdrTVlHZHhzTDhiUGp3RDlNTUdn?oc=5",
-        "date": "Thu, 17 Dec 2026 09:00:38 GMT",
-        "summary": "Argentina: un comunicado en redes denuncia presunto acoso en el básquet femenino de San Juan    Prensa Mercosur"
+        "title": "Jujuy Básquet busca cerrar el año con una tercera victoria consecutiva ante El Ceibo - Página Central Jujuy",
+        "source": "Página Central Jujuy",
+        "url": "https://www.paginacentral.com.ar/deportes/jujuy-basquet-busca-cerrar-el-ano-con-una-tercera-victoria-consecutiva-ante-el-ceibo/",
+        "date": "Thu, 17 Dec 2026 14:23:52 GMT",
+        "summary": "Los Cóndores reciben este jueves al conjunto cordobés desde las 21.30 en el estadio Federación. Después de dos triunfos en […]",
+        "image": "https://www.paginacentral.com.ar/wp-content/uploads/2026/11/jujuy-basquet-1000x563-1.webp"
       },
       {
-        "title": "Antes de la pausa para los brindis, Jujuy Básquet recibe a El Ceibo este jueves - Vía País",
-        "source": "Vía País",
-        "url": "https://viapais.com.ar/jujuy/pausa-brindis-jujuy-basquet-recibe-ceibo-jueves_0_IdEaQY9NSt.html",
-        "date": "Thu, 17 Dec 2026 05:39:56 GMT",
-        "summary": "Los “cóndores” vienen de cosechar dos triunfos consecutivos en La Rioja; el entrenador Guillermo Tasso explicó las razones para seguir creyendo en su equipo.",
-        "image": "https://viapais.com.ar/images/2026/12/17/oHnGxMRFZB_1200x675.jpg"
-      },
-      {
-        "title": "FIH Pro League 2026/27: ¿Cómo están Las Leonas en la tabla de posiciones? - ESPN Argentina",
-        "source": "ESPN Argentina",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVU5LbUNTWjJrS2xMZXpLZl9pc3dWUU9OUnFibWRCR0RLR1M4REJObDNHMGt5amJKUkF2MnBCR2c1ZURRaGNKTnl6SnQ5OFNhdDl6X0RIcWZIbmZzTVJIamo5SlAzS0o1ZHB5N2tSVDJhOTQtSjdmMUhMYXRoVmI0SFVxZWlUM2pMdjdSM2I1cXZnd2VVd1ZQd2Jmd2JDancwdHJ0RnpfcmtadHJoLWt2M0N0cGk?oc=5",
-        "date": "Thu, 17 Dec 2026 04:57:16 GMT",
-        "summary": "FIH Pro League 2026/27: ¿Cómo están Las Leonas en la tabla de posiciones?    ESPN Argentina"
-      },
-      {
-        "title": "Resultados de Fútbol - ESPN Argentina",
-        "source": "ESPN Argentina",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xb1lqV3lDbWhENm1LM0gxQ1RhMzl6R2FHN0xGbFFESEE2ZnJZSmhTZEVaQl9HZjZGRE5GM0tkLWxkQzU3dGpLOWd1VTJuZUtoZjRkNDBDNy1JajFsajczV0d0MjBxUWc3?oc=5",
-        "date": "Thu, 17 Dec 2026 04:41:11 GMT",
-        "summary": "Resultados de Fútbol    ESPN Argentina"
-      },
-      {
-        "title": "Las Leonas ganaron el Cóndor de Oro - https://www.todobasquet.com.ar/",
-        "source": "https://www.todobasquet.com.ar/",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOejNQR1pKbk1vSEpKX0hjaGtxYjkwX2Y5THN4WHlodzhyb0FYRmRlMEJtUVI3cGNTNkpqOWptMHd2N25RNHJoRWpqekh2NTRhR2p5LUQwbzRKaHZ3dVdrRmpvMG0xbFlfdml2VVEyTzVxbUJrSmlnLVY5bW1ORnl3VXFNS3VXTTIyVS1KNHRxNHo?oc=5",
-        "date": "Thu, 17 Dec 2026 03:15:25 GMT",
-        "summary": "Las Leonas ganaron el Cóndor de Oro    https://www.todobasquet.com.ar/"
+        "title": "Resumen 2026: Argentina despidió a Messi en un año de vértigo que no olvidarán - Momento Deportivo RD",
+        "source": "Momento Deportivo RD",
+        "url": "https://momentodeportivord.com/resumen-2026-argentina-despidio-a-messi-en-un-ano-de-vertigo-que-no-olvidaran/",
+        "date": "Thu, 17 Dec 2026 14:07:05 GMT",
+        "summary": "La 'era Messi' de la Albiceleste llegó a su fin el 6 de octubre en el estadio Monumental, cuando marcó el último de sus 126 goles para sellar el 3-0 a Benín en un partido amistoso. Así concluyó una etapa de 208 partidos durante más de 20 años que dio al país el Mundial de Catar 2022, dos ediciones de la Copa América y una Finalissima.",
+        "image": "https://momentodeportivord.com/wp-content/uploads/2026/12/2cee601967414dc0c4a75f3c069411ae5bdd0689w.jpg"
       },
       {
         "title": "Mercado de Pases Argentina 2027: altas y bajas de la Liga Profesional - TyC Sports",
         "source": "TyC Sports",
         "url": "https://www.tycsports.com/liga-profesional-de-futbol/mercado-de-pases-argentina-diciembre-enero-febrero-2027-id775433.html",
-        "date": "Thu, 17 Dec 2026 03:13:15 GMT",
+        "date": "Thu, 17 Dec 2026 14:01:16 GMT",
         "summary": "Los clubes del fútbol argentino comenzaron a rearmar sus planteles de cara a la próxima temporada. Repasá los refuerzos, las salidas y los cambios de entrenadores, equipo por equipo.",
         "image": "https://media.tycsports.com/files/2026/12/16/1011846/mercado-de-pases-2027_1440x810.webp"
       },
       {
-        "title": "El COI puso al hockey en revisión y Argentina defiende siete medallas - Primera Página",
-        "source": "Primera Página",
-        "url": "https://primerapagina.info/deportes/el-coi-puso-al-hockey-en-revision-y-argentina-defiende-siete-medallas_a6b231fb6498b8fb200b43e78",
-        "date": "Thu, 17 Dec 2026 00:02:34 GMT",
-        "summary": "La disciplina quedó fuera de las 38 plazas aseguradas para Brisbane 2032: hay 18 candidatas para 9 lugares; se definirá durante abril de 2027.",
-        "image": "https://flex-app.tadevel-cdn.com/hostname/primerapagina.info/api/v1/image/article/6b231fb6498b8fb200b43e78/facebook?v=dd27b243ba087735f2a7c9d997286358&s=9e5489627c72547f16734d27a5ac8cb4"
+        "title": "Argentina despide el 2026, con un nuevo subcampeonato mundial y el definitivo adiós de Lionel Messi - Noticias Caracol",
+        "source": "Noticias Caracol",
+        "url": "https://www.noticiascaracol.com/golcaracol/arsentina-despide-el-2026-con-un-nuevo-subcampeonato-mundial-y-el-definitivo-adios-de-lionel-messi-cb20",
+        "date": "Thu, 17 Dec 2026 13:56:31 GMT",
+        "summary": "Este año será recordado como uno de los más emotivos para la 'albiceleste'; luego de llegar a una nueva final en el certamen mundialista, además de despedir al '10', ante su gente y en su país.",
+        "image": "https://caracoltv.brightspotcdn.com/dims4/default/09f1ef8/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2F06%2F22%2F032ed3a74f479dbbc6d5ed7d3627%2Ftamano-fotos-cms-2026-10-06t175348-654.png"
+      },
+      {
+        "title": "La NBA encaminó su expansión: Las Vegas, Seattle y cifras récord - Uno Contra Uno",
+        "source": "Uno Contra Uno",
+        "url": "https://www.unocontraunoweb.com/2026/12/17/las-vegas-seattle-expansion-nba/",
+        "date": "Thu, 17 Dec 2026 13:30:22 GMT",
+        "summary": "Tras la reunión de la Junta de Gobernadores, la NBA espera una inversión de 21.000 millones de dólares entre las dos nuevas franquicias.",
+        "image": "https://www.unocontraunoweb.com/wp-content/uploads/2026/12/nba-expansion-Las-Vegas.jpg"
+      },
+      {
+        "title": "Messi y Las Leonas, protagonistas del deporte argentino en 2026 - elperiodico.com.do",
+        "source": "elperiodico.com.do",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWMzdnFZUlNKaUhlN0VRMDhFeGk0LWtKWjR2bkxFV3JpZXN4MlFqRDk2SThOaVY2c2x1V2FjTVF1a0luX0l2Sm9tSEpQbGZReW4xM2tySENvWTFpNzgweDZJUWk1YWNfcXd0Rm5UUlZsMDA3Mk4zYWt4ZFBiaFh1NnFKRFRFUjlzQmRrbWt4b2hMeDM4RU9oUkkydUtBS2Vfb3dB?oc=5",
+        "date": "Thu, 17 Dec 2026 13:11:06 GMT",
+        "summary": "Messi y Las Leonas, protagonistas del deporte argentino en 2026    elperiodico.com.do"
+      },
+      {
+        "title": "Las Leonas cordobesas brillaron en los Premios Cóndor: quiénes fueron todos los ganadores - Cba24n",
+        "source": "Cba24n",
+        "url": "https://www.cba24n.com.ar/deportes/las-leonas-cordobesas-brillaron-en-los-premios-condor--quienes-fueron-todos-los-ganadores_a6b23c69a814c4eae107b7bd5",
+        "date": "Thu, 17 Dec 2026 11:32:30 GMT",
+        "summary": "Julieta Jankunas y Victoria Miranda compartieron el máximo reconocimiento de la ceremonia. Martina Santos obtuvo el premio del público y hubo distinciones para 44 disciplinas.",
+        "image": "https://srt-app.tadevel-cdn.com/hostname/www.cba24n.com.ar/api/v1/image/article/6b23c69a814c4eae107b7bd5/facebook?v=c69c19eab4fce4dd52570b675f4812be&s=9a6c90c69c9f8ad999f2fa3c633aa737"
       }
     ],
     "sports_world": [
       {
-        "title": "NBA: Wembanyama levanta el muro y los Heat se estrellan - UNANIMO Deportes",
-        "source": "UNANIMO Deportes",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUNmQkxWTUxVT2ZleURvQkNxNHVYUXE3d1l0Vk84cF9wWE01RGpXVWF0ck5HZVJ6ZjNLeEM4bkxma2hQUnZXcE1iTHpnSUZQM2NlMGQwLXFHUnNORjRQRkk3X19IQTJydDN4MGNNLUZkWkdMdk9lZUdFUFFZYV9EeENha1FBOEtOVHgxNXozUmhvUVIyY1MyWnlGUEo?oc=5",
-        "date": "Thu, 17 Dec 2026 08:21:14 GMT",
-        "summary": "NBA: Wembanyama levanta el muro y los Heat se estrellan    UNANIMO Deportes"
+        "title": "Paulina Ojeda encabezará una clínica gratuita de básquet en el CePARD - De la Tribuna TV",
+        "source": "De la Tribuna TV",
+        "url": "https://delatribunatv.com/deportes/basquet/paulina-ojeda-encabezara-una-clinica-gratuita-de-basquet-en-el-cepard/",
+        "date": "Thu, 17 Dec 2026 17:26:07 GMT",
+        "summary": "La jornada se realizará este sábado 19 de diciembre desde las 15 en Posadas, con ingreso libre para la comunidad deportiva. Contará con la presencia de la eldoradense Abril Ochoa como invitada especial y hoy es el último día para inscribirse.",
+        "image": "https://delatribunatv.com/wp-content/uploads/2026/12/delatribunatv-deportes-futbol-paulina-ojeda-estara-en-una-jornada-clinica-de-basquet-en-el-cepard.jpg"
       },
       {
-        "title": "Lakers vencen a Timberwolves con 42 puntos de Doncic: así quedan las posiciones de la NBA - DSN Noticias",
-        "source": "DSN Noticias",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1FjX3hXVUJTYTRyZGVMclFwU2o4SlR1ckl4ZkhiRk84cmhjZTBtT0NvYWc0WWt2SjhreFZMOWdEUWdMRWRYOXFNT19BaGpWdnpnX0VyZmhNclNrSWVwU1V6bHhVREFNNUxvMXozQzhLTld1a2JBQ0lEVElxajBLZFIwUE8zUFIyUnVnM1pNZWpXOW1adzV4TTBUaW5jVlhjRnJ0WXBjQQ?oc=5",
-        "date": "Thu, 17 Dec 2026 05:22:12 GMT",
-        "summary": "Lakers vencen a Timberwolves con 42 puntos de Doncic: así quedan las posiciones de la NBA    DSN Noticias"
+        "title": "Fútbol: Ismail Saibari vuelve a los entrenamientos del Bayern de Múnich - | MapNews",
+        "source": "| MapNews",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeWk5NlYyNVRLZFpiTE5kbDZhNUk5RkFyZUVrWk1SNWRHS0Zxc2M5Q0R1Q3drUldIOEZ2MGZUMlBtT1lyUXVRZDFIcGdEdjJhSFNESzNrUVI3d0RySklCX0FVRTZkOHF0OU92b0lCTWswcEprTzE1S1VqNGhvOWNRQ2hmSlY1R3F1MV95R2VfU2oyeFR2b1FtMTFJUDRqZnJMTm5DaUJHVi1RMkpvR1ZTcUZEWGxlQ1Q3R05zWjRRbkt6QQ?oc=5",
+        "date": "Thu, 17 Dec 2026 16:31:01 GMT",
+        "summary": "Fútbol: Ismail Saibari vuelve a los entrenamientos del Bayern de Múnich    | MapNews"
       },
       {
-        "title": "NBA Courtside (13/1/27) - Stream en vivo - ESPN Deportes",
-        "source": "ESPN Deportes",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOME9LbEh6TGNhMnBXRW00ZjM4d2o4QmFnMEw3ekM4S2FVOExqeHVlQ0FaeXdhWWxiTENOXzNUNFZLSVVUUnV3NC1KR0ZCV0RnbWlmMTlMUEVwSElOVTJhOFN5SjVlZUg3SnhTUXQwUVVPRTNCVW8xajFuRkhlZm1XZWdUdk9qVHNIS3B4Zg?oc=5",
-        "date": "Thu, 17 Dec 2026 05:02:42 GMT",
-        "summary": "NBA Courtside (13/1/27) - Stream en vivo    ESPN Deportes"
+        "title": "LIDOM #Estrellas #Gigantes y #Licey Ganan, empates en 2do y 4to lugar / NBA #LukaDoncic 30 puntos en el 1er cuarto - El Nuevo Diario",
+        "source": "El Nuevo Diario",
+        "url": "https://elnuevodiario.com.do/tv/deportes-en-linea-lidom-estrellas-gigantes-y-licey-ganan-empates-en-2do-y-4to-lugar-nba-lukadoncic-30-puntos-en-el-1er-cuarto/",
+        "date": "Thu, 17 Dec 2026 16:24:56 GMT",
+        "summary": "Este canal se ha establecido como una plataforma multimedia innovadora que extiende la cobertura periodística del periódico al formato audiovisual. Ofreciendo una programación variada que incluye noticias en tiempo real, análisis político, reportajes especiales, entrevistas exclusivas y programas de entretenimiento",
+        "image": "https://nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2024/12/17155732/Deportes-en-Linea-Banner.png"
       },
       {
-        "title": "Palmares del fútbol colombiano tras título de Santa Fe: mueve la tabla y avisa a Millonarios y América - Revista Semana",
-        "source": "Revista Semana",
-        "url": "https://www.semana.com/deportes/articulo/palmares-del-futbol-colombiano-tras-titulo-de-santa-fe-mueve-la-tabla-y-avisa-a-millonarios-y-america/202650/",
-        "date": "Thu, 17 Dec 2026 03:25:47 GMT",
-        "summary": "Santa Fe se coronó campeón de la Liga Betplay y mueve la tabla del palmarés en el fútbol colombiano.",
-        "image": "https://www.semana.com/resizer/v2/H2RSGSMU7JHRFKBTDXMXFMFLHI.jpg?auth=7176fee1d8288a82a27b89e2d917ee72b1ae21c294da5a9f275d20eb47336e5d&smart=true&quality=75&width=1280&height=720"
+        "title": "Javier Mejorada, primer futbolista federado de Madrid con una prótesis: \"Es como mi pierna de carne y hueso\" - Antena 3 Noticias",
+        "source": "Antena 3 Noticias",
+        "url": "https://www.antena3.com/noticias/deportes/futbol/javier-mejorada-primer-futbolista-federado-madrid-protesis-como-pierna-carne-hueso_202612176b2401de182d56027db38fed.html",
+        "date": "Thu, 17 Dec 2026 15:38:06 GMT",
+        "summary": "Nació sin tibia derecha y aprendió a andar directamente con una prótesis. Hoy, a sus 24 años, Javier Mejorada es el mediapunta y capitán del ADEPO Palomeras y el primer futbolista federado de Madrid que compite con prótesis.",
+        "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/12/17/7E4EFD18-E07B-42AC-8039-9E5076B26147/javier-mejorada-atiende-antena-3-deportes_97.jpg?crop=1920,1080,x0,y0&width=1600&height=900&optimize=low&format=webply"
       },
       {
-        "title": "Así quedó el palmarés del fútbol colombiano tras título de Atlético Bucaramanga - Blu Radio",
-        "source": "Blu Radio",
-        "url": "https://www.bluradio.com/deportes/futbol-colombiano/asi-quedo-el-palmares-del-futbol-colombiano-tras-titulo-de-atletico-bucaramanga-so35",
-        "date": "Thu, 17 Dec 2026 02:49:00 GMT",
-        "summary": "El conjunto leopardo es el único que suma dos títulos en la historia de la Primera División en Colombia.",
-        "image": "https://caracoltv.brightspotcdn.com/dims4/default/782d477/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2F28%2F19%2Fc93ea2cc48d09cdec97d756a5a11%2Fhinchas-del-bucaramanga.jpg"
+        "title": "NBA: Doncic rompe récord de Kobe con Los Lakers y vencen a los Timberwolves - quiero tv",
+        "source": "quiero tv",
+        "url": "https://quierotv.mx/2026/12/17/nba-doncic-rompe-record-de-kobe-con-los-lakers-y-vencen-a-los-timberwolves",
+        "date": "Thu, 17 Dec 2026 15:29:00 GMT",
+        "summary": "NBA: Doncic rompe récord de Kobe con Los Lakers y vencen a los Timberwolves    quiero tv",
+        "image": "https://storage-multimedia-easytech.sfo3.digitaloceanspaces.com/quierotv-mx/uploads/2026/12/AFP__20261217__2310288302__v1__MidRes__LosAngelesLakersVMinnesotaTimberwolves.jpg"
       },
       {
-        "title": "Juegos Olímpicos: los deportes que podrían abandonar la cita en 2032 - Minuto Neuquén",
-        "source": "Minuto Neuquén",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObjVGbWNKVWE2M3RHc3A2TmMtazNvS01WZjdqVkFGeGZwUE1ZOThXOU5uQm1BdzBVNFU1bWpDSVpzMklOQWFycXlNZ1dUYXJuN1gwa0Jvb2dPMVRyM3J2S3NxQzFWb0dlQXY5OHpCaWxCTmE4YnFvVTA2SkY4VTB3VmlaLW11aUxHb1ZJeU5WWkZDYkliclJKVE5qOWtxMm14VFJ1eU5sV0o4eENUR3dmUWZHRlVIYk1CMWI3Skc1ZkhZR3hTcmtFdg?oc=5",
-        "date": "Wed, 16 Dec 2026 23:10:00 GMT",
-        "summary": "Juegos Olímpicos: los deportes que podrían abandonar la cita en 2032    Minuto Neuquén"
+        "title": "Canadá hizo historia con el fútbol, pero se decepcionó con el hockey - Yahoo",
+        "source": "Yahoo",
+        "url": "https://es-us.noticias.yahoo.com/deportes/canad%C3%A1-historia-f%C3%BAtbol-decepcion%C3%B3-hockey-132000130.html",
+        "date": "Thu, 17 Dec 2026 13:20:00 GMT",
+        "summary": "Toronto (Canadá), 17 dic (EFE).- Canadá vivió en 2026 un año deportivo marcado por la histórica actuación de su selección masculina en el Mundial de fútbol, el adiós del esquiador Mikaël Kingsbury, la...",
+        "image": "https://s.yimg.com/lo/mysterio/api/e1f2134419434aa019140947f6a74aefb33c5c7323b87a8e955d58a2820e5d28/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fefe.es%2F0d391fbb45f5f1fedf98cf7ae84be962.jpg"
       },
       {
-        "title": "El hockey sobre césped podría caerse de los Juegos Olímpicos - Página|12",
-        "source": "Página|12",
-        "url": "https://www.pagina12.com.ar/2026/12/16/el-hockey-sobre-cesped-podria-caerse-de-los-juegos-olimpicos/",
-        "date": "Wed, 16 Dec 2026 20:18:41 GMT",
-        "summary": "El COI lo dejó afuera de las 38 disciplinas ya aseguradas para Brisbane 2032. En abril próximo se decidirá si entra: hay 18 candidatas para 9 lugares.",
-        "image": "https://www.pagina12.com.ar/resizer/v2/RRTF23MF3BFHVF5YNDJYKT346A.jpeg?smart=true&auth=f7c7fabe08223d89243ed003168689d2f3ae10952f00892feb2a9de73cfae104&width=1200&height=630"
+        "title": "Messi y Las Leonas, protagonistas del deporte argentino en 2026 - elperiodico.com.do",
+        "source": "elperiodico.com.do",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWMzdnFZUlNKaUhlN0VRMDhFeGk0LWtKWjR2bkxFV3JpZXN4MlFqRDk2SThOaVY2c2x1V2FjTVF1a0luX0l2Sm9tSEpQbGZReW4xM2tySENvWTFpNzgweDZJUWk1YWNfcXd0Rm5UUlZsMDA3Mk4zYWt4ZFBiaFh1NnFKRFRFUjlzQmRrbWt4b2hMeDM4RU9oUkkydUtBS2Vfb3dB?oc=5",
+        "date": "Thu, 17 Dec 2026 13:11:06 GMT",
+        "summary": "Messi y Las Leonas, protagonistas del deporte argentino en 2026    elperiodico.com.do"
+      }
+    ],
+    "seny": [
+      {
+        "title": "El patrimonio de Máximo Kirchner aumentó 33% y el de “Wado” de Pedro, 141% en 2025",
+        "source": "Seny Radio 99.9",
+        "url": "https://seny.com.ar/actualidad/el-patrimonio-de-maximo-kirchner-aumento-33-y-el-de-%E2%80%9Cwado%E2%80%9D-de-pedro-141-en-2025_1110",
+        "date": "Thu, 03 Sep 2026 19:02:48 -0300",
+        "summary": "Nota de Seny Radio (Cinco Saltos).",
+        "image": "https://seny.com.ar/resources/uploads/noticias/1110/1788472968043669900.png"
+      },
+      {
+        "title": "El patrimonio del gabinete de Javier Milei",
+        "source": "Seny Radio 99.9",
+        "url": "https://seny.com.ar/actualidad/el-patrimonio-del-gabinete-de-javier-milei_1109",
+        "date": "Wed, 02 Sep 2026 15:44:02 -0300",
+        "summary": "Nota de Seny Radio (Cinco Saltos).",
+        "image": "https://seny.com.ar/resources/uploads/noticias/1109/1788374642057975500.png"
+      },
+      {
+        "title": "Las teorías conspirativas tras la derrota de Argentina ante España",
+        "source": "Seny Radio 99.9",
+        "url": "https://seny.com.ar/deporte/las-teorias-conspirativas-tras-la-derrota-de-argentina-ante-espana_1108",
+        "date": "Tue, 21 Jul 2026 19:11:21 -0300",
+        "summary": "Nota de Seny Radio (Cinco Saltos).",
+        "image": "https://seny.com.ar/resources/uploads/noticias/1108/1784671881089084300.png"
+      },
+      {
+        "title": "El suicidio ya es la principal causa de muerte entre adolescentes y jóvenes en Argentina",
+        "source": "Seny Radio 99.9",
+        "url": "https://seny.com.ar/actualidad/el-suicidio-ya-es-la-principal-causa-de-muerte-entre-adolescentes-y-jovenes-en-argentina_1107",
+        "date": "Tue, 21 Jul 2026 18:59:33 -0300",
+        "summary": "Nota de Seny Radio (Cinco Saltos).",
+        "image": "https://seny.com.ar/resources/uploads/noticias/1107/1784671173044383800.jpeg"
+      },
+      {
+        "title": "El suicidio ya es la principal causa de muerte entre adolescentes y jóvenes adultos en Argentina",
+        "source": "Seny Radio 99.9",
+        "url": "https://seny.com.ar/actualidad/el-suicidio-ya-es-la-principal-causa-de-muerte-entre-adolescentes-y-jovenes-adultos-en-argentina_1106",
+        "date": "Mon, 20 Jul 2026 20:05:44 -0300",
+        "summary": "Nota de Seny Radio (Cinco Saltos).",
+        "image": "https://seny.com.ar/resources/uploads/noticias/1106/1784588744048579500.png"
       }
     ]
   }
