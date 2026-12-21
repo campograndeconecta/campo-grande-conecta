@@ -1,5 +1,5 @@
 {
-  "updated": "20/12/2026 20:58 UTC",
+  "updated": "21/12/2026 00:13 UTC",
   "sections": {
     "local": [],
     "rionegro": [
@@ -26,6 +26,13 @@
         "date": "Sun, 20 Dec 2026 13:08:38 GMT",
         "summary": "Río Negro sumó 83 nuevos agentes al Servicio Penitenciario: “Aprendí el valor que tiene esta profesión\"    ANR :: Agencia de Noticias Roca",
         "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/91/05/2910551_1a52ba6c594453e05312d85c73b3e11dae29a7d9b22c7a4f22a69b861064b402/lg.webp?_v=v3-117"
+      },
+      {
+        "title": "Los proyectos energéticos del Golfo San Matías demandarán servicios durante 25 años en Río Negro - LA17",
+        "source": "LA17",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUp4bmY3Unl4SU9uV2wxS1VrN1FJRE5YLWgtc0hFS0p0XzM4bjRHbjcwREN2bkx6a0lGTDFlV1J3YTd1QmhWYUFSem0zamVVR1BLS09WV3k4ZmpKSXlIOExIcUVKeE56eW5acVdfZEFlQll3N3R2dlhQOF83R09COERSWmdmQ1BlMXRueXdlRHJHVUFic2xFeHBPbEl4Z3VjVWk0dV84S3lDZ0RnVFRQRUItWFVMaUFKY08tWHNKTHpjbnVfUjFBTmtR?oc=5",
+        "date": "Sun, 20 Dec 2026 11:49:00 GMT",
+        "summary": "Los proyectos energéticos del Golfo San Matías demandarán servicios durante 25 años en Río Negro    LA17"
       },
       {
         "title": "40 años después, un equipo patagónico jugará en primera: cuántos llegaron y dónde están hoy en día - Diario Río Negro",
@@ -57,22 +64,23 @@
         "date": "Sat, 19 Dec 2026 16:08:00 GMT",
         "summary": "Roca fue sede de capacitaciones para prevenir la violencia y los consumos problemáticos en el deporte    ANR :: Agencia de Noticias Roca",
         "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/90/99/2909956_7be9791d2e312a9efcd9c4e48ef1674982005b5333cfe3b63634cf1afaac86af/lg.webp?_v=v3-117"
-      },
-      {
-        "title": "Sábado caluroso en Río Negro con alerta amarilla por tormentas fuertes en el Valle Medio - Noticias de Bariloche",
-        "source": "Noticias de Bariloche",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUTZ6TlZ2MVdHU2JnMHl2MVJWdEpabTVPZ0hFQlk2UnRoQXhZcG5mand6UkVaOXEtUVE1cVlKS3VVVVVkeFI3ZHd1OUxWOTY4aGFUaW45NjBCUGFaR0M1MVFURTN3MmVzM1RBdUNuaVNLcWhELTFnWnJOdGhQT1BOcEFPQi1KOU5KS25kREQ1dDdYaGoyOUJUdS1nRVBmaEpmRGhGUnhsVWVjZXhraVZicVE3OXlidGpoVkJ3aWh1dnZyWUs1Y1Qw0gHMAUFVX3lxTFBxU1FDZkNGbU9URmM1eWNpLS1vV0JlX1B2RWFacWJZMFBmbWhwQ3dkXzV1ZjF2N0htdkdGczhWM2ZIMmlBbG5QS0Y5bWJGRG1rNnBveTF4V25pam5XTTVITW9oSE05U0tDNDBMNmZEQzBqVEs1cWcxSVk0dTN2Y2psbzdjcElKSGQ2SmpnZGx4MlpxQlNLeS1sMXRMa2lydUFpVmJSaG92YVNBbVVhbnRYTkhxYWM2TUdhT1RxM1o5aWZvZ2p1bmZ4Z2hYXw?oc=5",
-        "date": "Sat, 19 Dec 2026 13:48:19 GMT",
-        "summary": "Sábado caluroso en Río Negro con alerta amarilla por tormentas fuertes en el Valle Medio    Noticias de Bariloche"
       }
     ],
     "neuquen": [
       {
+        "title": "Más allá de Vaca Muerta: el futuro del petróleo y el gas convencionales y el temor por su impacto sobre la actividad y el empleo - Infobae",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/economia/2026/12/20/mas-alla-de-vaca-muerta-el-futuro-del-petroleo-y-el-gas-no-convencionales-y-el-temor-por-su-impacto-sobre-la-actividad-y-el-empleo/",
+        "date": "Sun, 20 Dec 2026 21:01:00 GMT",
+        "summary": "La productividad de la formación neuquina, muy positiva para la exportación y la generación de nuevos negocios y cadenas de valor, tiene su contracara en otras cuencas",
+        "image": "https://www.infobae.com/resizer/v2/OYPKGA2B25EBPBO6JHADUIUJY4.JPG?auth=708ae1cf0ba91b1e9324ad380a0d7ebc4cfe440ff94b50ffa1f27d62f7b0bea8&smart=true&width=1024&height=512&quality=85"
+      },
+      {
         "title": "Neuquén superó a CABA y lidera el ranking de PIB per cápita en Argentina - Filo News",
         "source": "Filo News",
-        "url": "https://www.filo.news/noticia/2026/12/20/neuquen-supero-a-caba-y-lidera-el-ranking-de-pib-per-capita-en-argentina",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbUhIcS01YnRZcm5BaFJxVnhVUGY4SlBVQ1lmYmg2dHpOV0ZPYmxVUW51WHo5RlQxTWZRb0lFVkFBcWpqWG9WeEJaNTY3QXZ1SXVuWGVHbEJ5c3hxQUE2SVI0eFZ4LWJwY3VLN1cwZDJBaHBoNHl2VllrMlRaN2lwMTVfb0p4UnRiSzR0cVN3aE5wRlR2YlBtUXlsMHFPQ3M2YlBkSXBPTGZJOWdSZTE4cFJjTQ?oc=5",
         "date": "Sun, 20 Dec 2026 17:26:05 GMT",
-        "summary": "La provincia patagónica alcanzó los 318 puntos en la medición de producción económica por habitante, frente a los 301 de la Ciudad de Buenos Aires. El avance está vinculado al desarrollo de Vaca Muerta y a la expansión de la actividad hidrocarburífera. En el otro extremo, Formosa quedó última.",
+        "summary": "Neuquén superó a CABA y lidera el ranking de PIB per cápita en Argentina    Filo News",
         "image": "https://assets.dev-filo.dift.io/img/2026/12/20/ciberataque347709_re.jpg"
       },
       {
@@ -82,14 +90,6 @@
         "date": "Sun, 20 Dec 2026 11:56:09 GMT",
         "summary": "El 36523 ganó el primer premio del Sorteo Extraordinario de Navidad    NoticiasNQN",
         "image": "https://cdn4.noticiasnqn.com.ar/s4/2026/12/20/noticiasnqn/images/30/25/302513_2ac2fc161ab1d0a95256ec7a56b313b3c33304e013cd90058cf416b7c1de3cb5/lg.webp?_v=v3-245"
-      },
-      {
-        "title": "El 36523 ganó el primer premio del Sorteo Extraordinario de Navidad: $1.200 millones para Neuquén - La Montaña Noticias",
-        "source": "La Montaña Noticias",
-        "url": "https://www.lamontana.com.ar/noticias/2026/12/20/20200-el-36523-gano-el-primer-premio-del-sorteo-extraordinario-de-navidad-1200-millones-para-neuquen",
-        "date": "Sun, 20 Dec 2026 11:24:25 GMT",
-        "summary": "El segundo premio correspondió al 42285 y el tercero al 27680.",
-        "image": "https://lamontana-s3.cdn.net.ar/s3i233/2026/12/lamontana/images/02/91/04/2910460_9c0bd4818f68590a886c8b7edfaf9ecc8f9091ab452b3613a295459b9ce0738b/lg.webp?_v=v3-130"
       },
       {
         "title": "La Provincia amplió los canales de atención y los controles para proteger a consumidores - Diario 7 lagos",
@@ -134,67 +134,67 @@
     ],
     "argentina": [
       {
-        "title": "Súper Niño en Argentina, EN VIVO: en el fin de semana previo a Navidad, hay alerta por tormentas en la Costa Atlántica - Clarin.com",
-        "source": "Clarin.com",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQzA5QnlfV1lKM3RWTzMxYUxEWGJhQXlpcU5qR0dRRTlyUTV5ZmZ0QXE4ZXBmcnYtQmp0S2FXRUVmWWxfNXZ4bUh1eTZHTUlZcnhIN0RQYWFRZE9HRGlPR0FpcDVNUkpEQlp5Q19ZQUNQRWJ4eGRQLVBobGRFMTZLQ29UVTdPeEpVV0lLWTJTS2FUUkxITVVlZUtOZXBLUzZpbDBiNGY5T2lZWUlQOXVldUZ3dC0zc09UcDBSanMtSDMyNkM4Sm1Nc3QtdHI2enc?oc=5",
-        "date": "Sun, 20 Dec 2026 20:54:30 GMT",
-        "summary": "Súper Niño en Argentina, EN VIVO: en el fin de semana previo a Navidad, hay alerta por tormentas en la Costa Atlántica    Clarin.com    El impacto de El Niño en las vacaciones de verano: cómo estará el tiempo en los principales destinos turísticos    Infobae    El Niño durante verano 2027: qué pasará en la Patagonia y los principales destinos turís",
-        "image": "https://www.clarin.com/img/2025/01/03/BUJCGdqZ1_2000x1500__1.jpg"
-      },
-      {
         "title": "🔴 Cotización dólar oficial hoy, EN VIVO: los precios en el Banco Nación y a cuánto se vende el dólar blue este domingo 20 de diciembre - TN",
         "source": "TN",
-        "url": "https://tn.com.ar/economia/2026/12/20/dolar-oficial-hoy-y-dolar-blue-a-cuanto-cotizan-este-domingo-20-de-diciembre/",
-        "date": "Sun, 20 Dec 2026 20:42:34 GMT",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2JhdEp6QnhlMG1ibnhJRnBkVmdZU1JWaHVjTnFsSENPYnBzM2tuYUIxWkFqSExDUXBwajF2MEY2LTZXY2V2SWV2SkNBVlpYN0QyZTU3Ni1nWGhLTm9Nd0JaR2VLRUU4U3FyWDh3S3EyblJ5MzZaR0tvTk1YVDNQWEtmTXJsSzFDUEdqMWhlcTU1aU1ER3VOdUVFUF9NY21CeW5FejZpcE5jR2FuRkMwVktpazI3d9IBygFBVV95cUxPS1hSWDRRX1NWT0FON1h6OWpNeXN5VkMtUnZRZ3I5am5Tc1VDNTI0U2RwcEJpS2xPSHhUSXpXMjJiQXlnbi1GSmRZLTVUblpvZ3pveXY5V1BKaWVmYmhqOHREaWY4VlFJVUo3a05ONVhpMTBKNEJvVzNLU3JLQTlNb29DYmFlVmFTa25KRGZrVUhkMFA2c1ZnemxpeGliXzY3U2lYV2Q5b0NTZmZuRk9HR1J5U1VWUWpaaTNsZ0l3Nk1UMHA1YjlGWHFB?oc=5",
+        "date": "Sun, 20 Dec 2026 23:52:33 GMT",
         "summary": "🔴 Cotización dólar oficial hoy, EN VIVO: los precios en el Banco Nación y a cuánto se vende el dólar blue este domingo 20 de diciembre    TN    Precio del dólar hoy y dólar blue hoy EN VIVO: cuál es su cotización este domingo, 20 de diciembre    El Destape    Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 20 de diciembre    La Nación    D",
         "image": "https://tn.com.ar/resizer/v2/dolar-oficial-hoy-y-dolar-blue-todas-las-cotizaciones-foto-adobestock-QNFTEZJ2NFB77CWOCHGSYRXXBI.jpg?auth=0e065ed7ac9cc54f223e03048806b6b54d7a46fda9c1f5030609c5a109f09658&width=1023"
       },
       {
-        "title": "Milei, EN VIVO: \"Aunque no lo veamos...\", el Presidente replicó videos de compras navideñas para hablar de alza del consumo - Clarin.com",
-        "source": "Clarin.com",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZnZfT0VWQkZrRUtDODkxUmg2RTRrRFM4ME5rb1Z4blQ1Z3d4QW9jRGtiZFhnUEhBcmttUG12NWRXbGdmd0NYa3g5d0J3MmFNWTRNVnROREhMNG9tYk93dDUwU1VxWnROeVFFMHZwUmo3ZjBwVmx5NVpQa0RhT0FRbE1jTVZaQW5wcVcxWWVMX2UyWloxMUpQZWJ0WGdjYjFITUY4blpjMmZ1X3V4WXAwdTBPZVFOYTlUdEtINHY2bHdSbDA4YTA4SFpaWHRiUGhaVm5XYXBfRzdON2owQ21z?oc=5",
-        "date": "Sun, 20 Dec 2026 19:55:24 GMT",
-        "summary": "Milei, EN VIVO: \"Aunque no lo veamos...\", el Presidente replicó videos de compras navideñas para hablar de alza del consumo    Clarin.com   Ver más títulos y perspectivas en Google Noticias",
-        "image": "https://www.clarin.com/img/2026/12/20/cDiG0U0bj_2000x1500__1.jpg"
+        "title": "Arsenal le ganó a Camioneros en los penales y ascendió a la Primera Nacional: reviví lo mejor - TyC Sports",
+        "source": "TyC Sports",
+        "url": "https://www.tycsports.com/primera-division-b/argentina-campeonato-primera-b-2026-arsenal-vs-camioneros-final-id775912.html",
+        "date": "Sun, 20 Dec 2026 23:00:30 GMT",
+        "summary": "Arsenal le ganó a Camioneros en los penales y ascendió a la Primera Nacional: reviví lo mejor    TyC Sports    Arsenal derrotó a Camioneros por penales y logró el segundo ascenso a la Primera Nacional    La Nación    ¡Arsenal ascendió a la Primera Nacional!    Olé    Fue fundado por los Moyano, tiene 17 años de vida y va por su tercer ascenso conse",
+        "image": "https://media.tycsports.com/files/2026/12/20/1012529/arsenal-vs-camioneros-2026_1440x810.webp"
       },
       {
-        "title": "Horacio Marín contó por qué le molestó que Macri lo propusiera como jefe de Gabinete: “Me complicó” - La Nación",
+        "title": "El emotivo mano a mano de Tevez y Messi con ESPN antes de la despedida de Carlitos - ESPN Argentina",
+        "source": "ESPN Argentina",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMUN4NURmRlFyTXMxQXVZX3lSYmRNRmV0Zkk0Uk1hODFZZDdIVE9wTThKMld6d1Y4SHpLQTh6YUJqdm1xeDBkSDNoUWszcVRxVThQOUhVbC05bnRma0lrOWgwMUVJcDA3RU1iSEVlRGpGWHNid0k0al94RlBJNjVaNXRfRVQtQjZWQVVrMFJVZWlQN2QtaEVUVlJnbHZVaUcxSGktSkg5Q0VpSzJsVUo3S3hZeUJ0MnFuTE4wQmViUi1GaVdz?oc=5",
+        "date": "Sun, 20 Dec 2026 22:46:00 GMT",
+        "summary": "El emotivo mano a mano de Tevez y Messi con ESPN antes de la despedida de Carlitos    ESPN Argentina    El gol de Messi en al partido de Carlos Tevez    Olé    ¡A flor de piel! El tremendo homenaje de Tevez a Maradona en su despedida    ESPN Argentina    Tevez se despide en la Bombonera    Página|12    El aplausómetro de la despedida de Carlos Teve"
+      },
+      {
+        "title": "El papa León XIV pidió avanzar hacia la paz en Ucrania, lamentó el naufragio en Lampedusa y celebró el indu... - Rosario3",
+        "source": "Rosario3",
+        "url": "https://www.rosario3.com/informaciongeneral/el-papa-leon-xiv-pidio-avanzar-hacia-la-paz-en-ucrania-lamento-el-naufragio-en-lampedusa-y-celebro-el-indulto-en-cuba-20261220-0003.html",
+        "date": "Sun, 20 Dec 2026 22:04:28 GMT",
+        "summary": "El papa León XIV pidió avanzar hacia la paz en Ucrania, lamentó el naufragio en Lampedusa y celebró el indu...    Rosario3    Esperanza por la tregua entre Rusia y Ucrania: ¡que las armas callen de verdad!    Vatican News    León XIV celebró la liberación de presos en la isla, pero crecen los reclamos por los detenidos políticos    La Nación    El ",
+        "image": "https://www.rosario3.com/__export/1797769358950/sites/rosario3/img/2026/12/20/el_papa_durante_el_rezo_del_xngelus.jpg_1825222445.jpg"
+      },
+      {
+        "title": "Abel Pintos sorprendió a los fieles y cantó a capela en la basílica de San Nicolás - La Nueva Provincia",
+        "source": "La Nueva Provincia",
+        "url": "https://www.lanueva.com/nota/2026-12-20-15-18-0-abel-pintos-sorprendio-a-los-fieles-y-canto-a-capella-en-la-basilica-de-san-nicolas",
+        "date": "Sun, 20 Dec 2026 22:01:58 GMT",
+        "summary": "Abel Pintos sorprendió a los fieles y cantó a capela en la basílica de San Nicolás    La Nueva Provincia    Abel Pintos sorprendió en un santuario y le cantó a la Virgen una de sus canciones más conocidas    El Litoral    Sorpresa en la Basílica de San Nicolás: llegó Abel Pintos y cantó \"La Llave\" a capela    puntal.com.ar    Abel Pintos sorprendió",
+        "image": "https://pxcdn.lanueva.com/122026/1797791830291.jpg?&cw=600&ch=365"
+      },
+      {
+        "title": "Murió el cantante Raúl Padovani, famoso por su participación en “Música en Libertad” - Página|12",
+        "source": "Página|12",
+        "url": "https://www.pagina12.com.ar/2026/12/20/murio-el-cantante-raul-padovani-famoso-por-su-participacion-en-musica-en-libertad/",
+        "date": "Sun, 20 Dec 2026 22:01:21 GMT",
+        "summary": "Murió el cantante Raúl Padovani, famoso por su participación en “Música en Libertad”    Página|12    Murió Raúl Padovani, el galán de \"Música en libertad\" que sonó en canchas y asaltos y hasta fue la voz de Maradona    Clarin.com    Murió Raúl Padovani, cantante y actor que se hizo famoso con “Música en libertad”    TN    Los hits de Raúl Padovani ",
+        "image": "https://www.pagina12.com.ar/resizer/v2/OHMBEWDARNF5VDE2TLSHCMCQCA.jpg?smart=true&auth=9df8a65ec027edd1ea293d88f32682cdadc86235a887a75f3ec9d99b65c7643c&width=1200&height=630"
+      },
+      {
+        "title": "Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto del riesgo país - La Nación",
         "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/politica/horacio-marin-conto-por-que-le-molesto-que-macri-lo-propusiera-como-jefe-de-gabinete-me-complico-nid20122026/",
-        "date": "Sun, 20 Dec 2026 19:00:00 GMT",
-        "summary": "Horacio Marín contó por qué le molestó que Macri lo propusiera como jefe de Gabinete: “Me complicó”    La Nación    Por qué Marín dice que Macri lo complicó con su propuesta a Milei    Diario El Día de La Plata    Horacio Marín dijo que Mauricio Macri le complicó la vida cuando lo sugirió como jefe de Gabinete: “No habló conmigo y no es lo que quie",
-        "image": "https://www.lanacion.com.ar/resizer/v2/el-expresidente-mauricio-macri-y-el-presidente-y-H5BVLJ7PKNFC5KPPEK4ZL2DHYY.png?auth=5eb59cf92db30c615acf68c44fa46695734efed4a9af3d6eb1c3e54ee059bce1&width=1200&height=800&quality=70&smart=true"
+        "url": "https://www.lanacion.com.ar/economia/los-bancos-internacionales-preparan-creditos-multimillonarios-para-vaca-muerta-pese-al-salto-del-nid20122026/",
+        "date": "Sun, 20 Dec 2026 21:50:00 GMT",
+        "summary": "Los bancos internacionales preparan créditos multimillonarios para Vaca Muerta pese al salto del riesgo país    La Nación    Bernardo Kosacoff, sobre Vaca Muerta y las elecciones 2027: por qué “no da lo mismo” quién gane    El Cronista    Vaca Muerta y el 14-F: arranque de campaña, respaldos en el Congreso y más dólares del shale oil    Mejor Energ",
+        "image": "https://www.lanacion.com.ar/resizer/v2/los-proyectos-en-vaca-muerta-reciben-casi-el-HWPFC3NFVZFDPNAG6NSP2NTOS4.jpg?auth=8a70e3e5e7f7893602c14bb1a6bb937b82230bb0c200dd104814e4a968c89ced&width=1200&height=800&quality=70&smart=true"
       },
       {
-        "title": "Di Carlo y un mensaje de ilusión tras los títulos de River - Olé",
-        "source": "Olé",
-        "url": "https://www.ole.com.ar/river-plate/river-plate-stefano-di-carlo-trofeo-campeones_0_5nBB8t8ioh.html",
-        "date": "Sun, 20 Dec 2026 18:58:30 GMT",
-        "summary": "Di Carlo y un mensaje de ilusión tras los títulos de River    Olé    River cerró el año con goles, lujos y festejos    Página|12    Así quedó la tabla de títulos del fútbol argentino tras la consagración de River Plate en el Trofeo de Campeones    Infobae    Los puntajes de River vs. Belgrano: Uno por Uno por el Trofeo de Campeones    La Página Mil",
-        "image": "https://www.ole.com.ar/images/2026/12/20/5RW5VmlW2_2000x1500__1.jpg"
-      },
-      {
-        "title": "El insólito final del Cadillac que usaron Tini Stoessel y Rodrigo De Paul en su casamiento - Ambito",
-        "source": "Ambito",
-        "url": "https://www.ambito.com/espectaculos/el-insolito-final-del-cadillac-que-usaron-tini-stoessel-y-rodrigo-paul-su-casamiento-n6357886",
-        "date": "Sun, 20 Dec 2026 18:52:00 GMT",
-        "summary": "El insólito final del Cadillac que usaron Tini Stoessel y Rodrigo De Paul en su casamiento    Ambito    El insólito accidente que sufrió el auto con el que ingresaron Tini Stoessel y Rodrigo De Paul a su casamiento    La Nación    Casamiento de Tini y Rodrigo De Paul: el auto que los trasladó fue llevado en grúa y los invitados mostraron souvenirs ",
-        "image": "https://media.ambito.com/p/9fefd1ddef6797fc095b82883975c925/adjuntos/239/imagenes/043/845/0043845428/1200x675/smart/auto-tini-stoessel-rodrigo-paul.jpg"
-      },
-      {
-        "title": "Deportivo Madryn: el nuevo integrante de la Liga Profesional que regresa el fútbol de primera a la Patagonia - La Nación",
-        "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/deportes/futbol/deportivo-madryn-el-nuevo-integrante-de-la-liga-profesional-que-llevara-el-futbol-de-primera-a-la-nid20122026/",
-        "date": "Sun, 20 Dec 2026 18:32:00 GMT",
-        "summary": "Deportivo Madryn: el nuevo integrante de la Liga Profesional que regresa el fútbol de primera a la Patagonia    La Nación    Colón: Delfino: “Cometimos errores que no había que cometer”    Solo Ascenso    ¿Cuál es el último equipo de la Patagonia en jugar en Primera?    Olé    Pecado capital: Colón lo dejó con vida acá y se suicidó en Madryn    El ",
-        "image": "https://www.lanacion.com.ar/resizer/v2/luis-silba-se-trepa-al-alambrado-para-festejar-PNZQF4Q5P5CHNBBHFNTFPHYXPU.JPEG?auth=c3883f657f5465ca86358593d691061333adae8dd1e6cf7ff6fca3e04030fdec&width=1200&height=800&quality=70&smart=true"
-      },
-      {
-        "title": "Adiós Apache: ¿quiénes son los jugadores convocados a la despedida de Carlos Tevez? - ESPN Chile",
-        "source": "ESPN Chile",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPakNmRHM0aW9PTjh4T1VLR3FCQUNsQkluZzhuRDA5Y25MSW5aSktaT0RSSUJDSlpnSmRMR1hSVVJfT1VkYTV5QVVIVEV0Ujg1Z3BoMVdLcXZVd2JxZVptSmNFWXBqckMzQ05aWl9Wc09ZQlJYNEN2a3Bpdm5NXzRBcW9qcnZnU1QxU3FodDN3Q3d4bVBzb1o3dXJOSlBnMHJWQ1hsSnk2cndKMXNJRkFfTTU4OEFINGdEQld1Rw?oc=5",
-        "date": "Sun, 20 Dec 2026 18:31:57 GMT",
-        "summary": "Adiós Apache: ¿quiénes son los jugadores convocados a la despedida de Carlos Tevez?    ESPN Chile    Una de las leyendas que participará de la despedida de Tevez defendió a la Argentina de las acusaciones por racismo: “Basta de hipocresía”    Infobae    \"Muchas personas los trataron de racistas, pero ya basta de...\"    TyC Sports    La despedida de"
+        "title": "Elevaron a naranja la alerta por tormentas en Entre Ríos: cuándo llegarían las lluvias - Elonce.com",
+        "source": "Elonce.com",
+        "url": "https://www.elonce.com/sociedad/elevaron-a-naranja-la-alerta-por-tormentas-en-entre-rios-cuando-llegarian-las-lluvias.htm",
+        "date": "Sun, 20 Dec 2026 21:27:52 GMT",
+        "summary": "Elevaron a naranja la alerta por tormentas en Entre Ríos: cuándo llegarían las lluvias    Elonce.com    Alerta naranja para lunes y martes en Entre Ríos    Gobierno de Entre Ríos    Hay alerta amarilla por tormentas para este domingo 20 de diciembre en Entre Ríos: las zonas afectadas    TN    Domingo con sol y máxima de 34 grados: cuándo llegan las",
+        "image": "https://elonce-media.elonce.com/fotos/2026/12/20/m_1797802583_60777.webp"
       }
     ],
     "sports_local": [],
@@ -217,6 +217,37 @@
     ],
     "sports_argentina": [
       {
+        "title": "Tiene 25 años, firmó un contrato por US$ 269 millones y construye su imperio más allá de la NBA - Forbes Argentina",
+        "source": "Forbes Argentina",
+        "url": "https://www.forbesargentina.com/negocios/tiene-25-anos-firmo-contrato-us-269-millones-construye-su-imperio-mas-alla-nba-n104531",
+        "date": "Sun, 20 Dec 2026 22:10:47 GMT",
+        "summary": "Distinguido en la lista Forbes 30 Under 30, aprovechó su éxito deportivo en Detroit Pistons para cerrar acuerdos comerciales con grandes marcas e invertir en otros negocios, entre ellos, el equipo de béisbol Texas Rangers.",
+        "image": "https://statics.forbesargentina.com/2026/12/6b104f3f95e1d.webp"
+      },
+      {
+        "title": "Tévez se despide del fútbol en La Bombonera con un partido plagado de estrellas: seguilo en vivo - Cadena 3 Argentina",
+        "source": "Cadena 3 Argentina",
+        "url": "https://www.cadena3.com/noticia/futbol/tevez-se-despide-del-futbol-en-la-bombonera-con-un-partido-plagado-de-estrellas-seguilo-en-vivo_623429",
+        "date": "Sun, 20 Dec 2026 22:06:40 GMT",
+        "summary": "Este domingo, desde las 19, el ícono del fútbol argentino recibirá un emotivo homenaje en La Bombonera, donde están Lionel Messi y otras figuras destacadas del deporte mundial. Transmite Cadena 3.",
+        "image": "https://images-tools.cadena3.com/tools/r/8a298dce-0923-4fa2-a432-db3f47f25d92.jpg?width=1200&height=675"
+      },
+      {
+        "title": "Deportivo Madryn ascendió a la Liga Profesional - DataChaco",
+        "source": "DataChaco",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGFBQXN6ZUhjVGFBWVlzY3VocndCaDVCcGFYYl9PQ3Y2RDUyYzVOZ0ptM0MtUW1TSEtHNjUtNHRlVDlCWjQ2ME8tZ1ZPS2c4V0w3VUQwaVJVaDk0T1h1a1hSRWdMZzFvZEhsNUpYYTlWcUlMZFIzSTlBNlFSQVEtQXBSM0I4Mmc?oc=5",
+        "date": "Sun, 20 Dec 2026 21:24:20 GMT",
+        "summary": "Deportivo Madryn ascendió a la Liga Profesional    DataChaco"
+      },
+      {
+        "title": "Fútbol libre de riesgos: dónde pasan la despedida de Carlos Tévez EN VIVO por Internet - MinutoUno",
+        "source": "MinutoUno",
+        "url": "https://www.minutouno.com/deportes/futbol-libre-riesgos-donde-pasan-la-despedida-carlos-tevez-vivo-internet-n6357908",
+        "date": "Sun, 20 Dec 2026 21:14:00 GMT",
+        "summary": "La despedida de Carlos Tevez en la Bombonera se ve por ESPN y Disney+, las opciones oficiales para evitar los riesgos de las páginas de fútbol libre.",
+        "image": "https://media.minutouno.com/p/f4480f00976c01998106d71d94b6c4e0/adjuntos/150/imagenes/043/823/0043823808/1200x675/smart/bombonera.jpg"
+      },
+      {
         "title": "Uribes: “El hockey y el waterpolo deben seguir en los Juegos” - Diario AS",
         "source": "Diario AS",
         "url": "https://as.com/masdeporte/uribes-el-hockey-y-el-waterpolo-deben-seguir-en-los-juegos-f202612-n/",
@@ -225,42 +256,12 @@
         "image": "https://img.asmedia.epimg.net/resizer/v2/H5T7FACORRLYFFLBCBEVQJMPGE.jpg?auth=37808419764ee5d6f8f9d722b1c2c74f7a8a9d21aa35022dc7562ec83b6b6666&width=1472&height=828&smart=true"
       },
       {
-        "title": "Todo Fútbol | VIDEO | Crisis total: Manchester United perdió con el líder Arsenal y ¡quedó último! - Howl.link",
-        "source": "Howl.link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45Uk9tdmxHcFhVaWlEMFdyMzlLUzVyN1VBSUhqUVBUaDh0NlJWeG4xQjliV3pacXgtV3Z3?oc=5",
-        "date": "Sun, 20 Dec 2026 19:26:21 GMT",
-        "summary": "Todo Fútbol | VIDEO | Crisis total: Manchester United perdió con el líder Arsenal y ¡quedó último!    Howl.link"
-      },
-      {
-        "title": "Tiene 25 años, firmó un contrato por US$ 269 millones y construye su imperio más allá de la NBA - Forbes Argentina",
-        "source": "Forbes Argentina",
-        "url": "https://www.forbesargentina.com/negocios/tiene-25-anos-firmo-contrato-us-269-millones-construye-su-imperio-mas-alla-nba-n104531",
-        "date": "Sun, 20 Dec 2026 19:16:03 GMT",
-        "summary": "Distinguido en la lista Forbes 30 Under 30, aprovechó su éxito deportivo en Detroit Pistons para cerrar acuerdos comerciales con grandes marcas e invertir en otros negocios, entre ellos, el equipo de béisbol Texas Rangers.",
-        "image": "https://statics.forbesargentina.com/2026/12/6b104f3f95e1d.webp"
-      },
-      {
         "title": "El Estadio “Reconquista de Jujuy” cerró el año con una muestra de sus talleres de hockey - las 24 horas de jujuy",
         "source": "las 24 horas de jujuy",
         "url": "https://las24horasdejujuy.com.ar/el-estadio-reconquista-de-jujuy-cerro-el-ano-con-una-muestra-de-sus-talleres-de-hockey/",
         "date": "Sun, 20 Dec 2026 19:08:40 GMT",
         "summary": "Con la entrega de certificados de reconocimiento y el sorteo de equipamiento deportivo entre los participantes, la Municipalidad de San Salvador de Jujuy",
         "image": "https://las24horasdejujuy.com.ar/wp-content/uploads/2026/12/La-Municipalidad-celebro-el-cierre-de-talleres-de-hockey-en-el-Estadio-Reconquista-de-Jujuy-02.jpg"
-      },
-      {
-        "title": "Deportivo Madryn: el nuevo integrante de la Liga Profesional que regresa el fútbol de primera a la Patagonia - La Nación",
-        "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/deportes/futbol/deportivo-madryn-el-nuevo-integrante-de-la-liga-profesional-que-llevara-el-futbol-de-primera-a-la-nid20122026/",
-        "date": "Sun, 20 Dec 2026 18:32:00 GMT",
-        "summary": "Tiene un estadio para 25 mil personas habilitado por la Conmebol y una estrecha relación con la política local",
-        "image": "https://www.lanacion.com.ar/resizer/v2/luis-silba-se-trepa-al-alambrado-para-festejar-PNZQF4Q5P5CHNBBHFNTFPHYXPU.JPEG?auth=c3883f657f5465ca86358593d691061333adae8dd1e6cf7ff6fca3e04030fdec&width=1200&height=800&quality=70&smart=true"
-      },
-      {
-        "title": "Todo Fútbol | VIDEO | La Fiorentina de Mastantuono volvió a perder y quedó a un punto del descenso - Howl.link",
-        "source": "Howl.link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BejdKekQ3Y2FHT1RPQV9jWDFXREJFM0NtRHVyVHVZZ0x6ZGlxUUVvSVVuU1JBbzFHZ3NJ?oc=5",
-        "date": "Sun, 20 Dec 2026 18:23:50 GMT",
-        "summary": "Todo Fútbol | VIDEO | La Fiorentina de Mastantuono volvió a perder y quedó a un punto del descenso    Howl.link"
       },
       {
         "title": "Boca Venció a El Talar por 76-69 equipo donde milita Valentina Ojeda jugadora magallanica en el basquetbol de Argentina. - Radio Magallanes",
@@ -273,91 +274,59 @@
     ],
     "sports_world": [
       {
-        "title": "Los Bucks recibieron una millonaria multa por la NBA - La Tribuna (México)",
-        "source": "La Tribuna (México)",
-        "url": "https://tribuna.com.mx/deportes/2026/12/20/nba-sanciona-a-milwaukee-bucks-por-evadir-el-tope-salarial-y-anula-tres-anos-del-contrato-de-gary-trent-jr_738280/",
-        "date": "Sun, 20 Dec 2026 20:41:57 GMT",
-        "summary": "Los Milwaukee Bucks recibieron una multa de 15 millones de dólares y sanciones deportivas por evadir el tope salarial en la NBA",
-        "image": "https://media.tribuna.com.mx/uploads/2026/12/Los-Bucks-fueron-sancionados-por-la-NBA-luego-de-haber-evadido-el-tope-salarial-con-Gary-Trent-Jr.webp"
+        "title": "Día Mundial del Baloncesto: ¿cómo convirtió la NBA al deporte en un negocio multimillonario? - El Economista",
+        "source": "El Economista",
+        "url": "https://www.eleconomista.com.mx/deportes/dia-mundial-baloncesto-convirtio-nba-deporte-negocio-multimillonario-20261220-849562.html",
+        "date": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "summary": "Los derechos de transmisión, los patrocinios y la expansión internacional han consolidado el modelo de negocio de la NBA, que busca seguir creciendo más allá de Estados Unidos.",
+        "image": "https://imagenes.eleconomista.com.mx/files/image_1200_600/uploads/2026/11/06/6aee98670fd61.jpeg"
       },
       {
-        "title": "Gonza Fernández: «Era un día muy feo para jugar al fútbol» - Faro de Vigo",
-        "source": "Faro de Vigo",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWmZ2TjFVN3FlR0dxU0xiWnEyc2tMczU4T2ZKZ3hUOXBJVnpzTi1NZXJZdlFjdnJYLVFCTG9zd1BUS05TZ01rdDR6T0JFS21NVGhRMVpxRDVBUmlRT1hRcTZ2UUF5aDBFcm01LUlFSldRWlQwVDBtNTd6c0pHNE8tNW1mYnh3NmZ5Z3RiZFdNeEdfdGU4bVhhQ0luc0NId9IBowFBVV95cUxPa3V5QnN6U2V3ZXZ2TDhocjZ4bWc4aTBiWHkxMkRTZ2x5NnhxQzkybDFRbkllZFFRTGJoRnVvTUdqelR6cGF1ZjVabmwzUjdDUHlOM3FqMzNYN2I1eW51RHA3TFA0SUR2UWg4YjNmVjc5U0NhN1VlakpuRE5oNl9IMlNYZERFR051cndZM0U1YkNuRTFSM2I3VXB3RFFWcWhxRlFN?oc=5",
-        "date": "Sun, 20 Dec 2026 20:21:27 GMT",
-        "summary": "Gonza Fernández: «Era un día muy feo para jugar al fútbol»    Faro de Vigo"
+        "title": "Video: la mejor maniobra del año en la Fórmula 1 fue de Franco Colapinto (mobile) - Mnews diario digital",
+        "source": "Mnews diario digital",
+        "url": "https://mnews.com.ar/deportes/187346-Video-la-mejor-maniobra-del-anio-en-la-Formula-1-fue-de-Franco-Colapinto",
+        "date": "Sun, 20 Dec 2026 23:20:33 GMT",
+        "summary": "La F1 seleccionó la salvada de Colapinto en la largada del GP de Australia como la mejor maniobra del año y también resaltó actuaciones de Max Verstappen y Nico Hulkenberg.",
+        "image": "https://mnews.com.ar/resizer.asp?archivo=2026/22%5F20261220201649%5Fimages%2D4%2Ejpg&width=1200&height=630"
       },
       {
-        "title": "Lindy Milkowski llega a las Leonas de Yucatán - Sol Yucatán",
-        "source": "Sol Yucatán",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xbTYwNHpUVm5vMlNwRG9VN3p2T1pRLWlLWXBYMHhBSHVGWW5tVE1sU0FzYnlsMHo2OVdBLW5yaFBlY3pPSUp0S2ljSzFxSkdrbkUxTm5aVVZhUTJ6T3R0R3Aza0Q2d25Rb3M0NHkxM21xajRNS2Zr?oc=5",
-        "date": "Sun, 20 Dec 2026 20:08:40 GMT",
-        "summary": "Lindy Milkowski llega a las Leonas de Yucatán    Sol Yucatán"
+        "title": "Mucho más que un deporte: Básquet para Todos despidió un año de inclusión, amistad y superación - Diario Panorama",
+        "source": "Diario Panorama",
+        "url": "https://www.diariopanorama.com/noticia/576946/mucho-mas-deporte-basquet-para-todos-despidio-ano-inclusion-amistad-superacion",
+        "date": "Sun, 20 Dec 2026 22:54:44 GMT",
+        "summary": "Los profesores realizaron un emotivo balance de las experiencias compartidas cada sábado, destacaron los logros de los niños y jóvenes con discapacidad y agradecieron el acompañamiento de las familias.",
+        "image": "https://www.diariopanorama.com/fotos/notas/2026/12/20/basquet-para-todos-576946-195542.jpg"
       },
       {
-        "title": "Baloncesto: Málaga - Utena, en directo | Champions - RTVE.es",
+        "title": "Ante la amenaza del COI: \"El hockey hierba y el waterpolo deben seguir en los Juegos Olímpicos\" - Mundo Deportivo",
+        "source": "Mundo Deportivo",
+        "url": "https://www.mundodeportivo.com/juegos-olimpicos/20261220/1004265439/amenaza-coi-hockey-hierba-waterpolo-deben-seguir-juegos-olimpicos.html",
+        "date": "Sun, 20 Dec 2026 22:07:19 GMT",
+        "summary": "El presidente del Consejo Superior de Deportes (CSD), José Manuel Rodríguez Uribes, defendió que dos deportes como el hockey hierba y el waterpolo, que están entre",
+        "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/06/30/6a44243e56968.r_d.1500-1000-4000.jpeg"
+      },
+      {
+        "title": "El Independiente 2027 y un nuevo mapa del fútbol argentino - Página|12",
+        "source": "Página|12",
+        "url": "https://www.pagina12.com.ar/2026/12/20/el-independiente-2027-y-un-nuevo-mapa-del-futbol-argentino/",
+        "date": "Sun, 20 Dec 2026 21:36:48 GMT",
+        "summary": "La dirigencia entrante se suma como aliada de la AFA, mientras el frente opositor no descansa. La polémica renovación del auspiciante de apuestas online antes de las elecciones y los cambios que se vienen en el plantel. Tagliafico, más lejos que cerca.",
+        "image": "https://www.pagina12.com.ar/resizer/v2/475A3TQX2NFEXMRQLXVUOPH7B4.jpg?smart=true&auth=f5623a9265b883884d0d3bc17b6102b6d56cdbf7b57084035e6d6581165549f9&width=1200&height=630"
+      },
+      {
+        "title": "Hockey hierba: España - Bélgica en directo | Pro League (m) - RTVE.es",
         "source": "RTVE.es",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzJnLUF6cmVlVnRUUUJ6WHpYQ2dfdno4elZfZnB1SnVUM1RRZlk2VWhyU0wwUk16aGhiN2JSOGREOHJXXzI5Wm01U3NxRnlxQ2l0UXlDYTlFcEtzWnBtSGlGQ3JPRWxtcmp6al9XbXFhandQV3VRN2lZZUxHbm1FQVp1b3c4TU54c2JOa2tsMUs5Y0lFYjhUbTBBQjhHN0s2cm1Ud29rakRXYnM?oc=5",
-        "date": "Sun, 20 Dec 2026 19:59:29 GMT",
-        "summary": "Sigue en directo la jornada 10 de la Basketball Champions League entre Unicaja Málaga y BC Juventus Utena el 23 de diciembre. Todo el deporte, en RTVE Play."
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGl0UF9qamg2bW5xRjhRUXZKbHNONldJdlhySDRxSGJMNTBZTlE4eFlaRndGTnNCc2c3NlRkdHYtLW9BcV9aV2NOLVI1cVNIUTE1My1NT1JZek5yb21IWTV1clE1Y05wYXF3NHBVQ3BnLUtKWGpuZ1Q5cXBwbHhvWlF6Ui1CclRZNTBNQ0h6RTBDUVRBQThXSlJaYU9BcnB3?oc=5",
+        "date": "Sun, 20 Dec 2026 21:00:00 GMT",
+        "summary": "Sigue en directo el partido de la Hockey Pro League masculina entre España y Bélgica desde Valencia el 22 de diciembre. Disfruta del deporte en RTVE Play."
       },
       {
-        "title": "Yerlan Sosa alista maletas rumbo al fútbol de Europa - CR Hoy",
-        "source": "CR Hoy",
-        "url": "https://crhoy.com/deportes/yerlan-sosa-alista-maletas-rumbo-al-futbol-de-europa/",
-        "date": "Sun, 20 Dec 2026 18:39:08 GMT",
-        "summary": "El joven Yerlan Sosa, una de las grandes promesas de Alajuelense, está muy cerca de dar el salto al fútbol europeo. Todo apunta a una posible salida del lateral costarricense rumbo al Sturm Graz, equipo de la primera división de Austria. El club estaría dispuesto a pagar la cláusula de rescisión establecida en el contrato […]",
-        "image": "https://images.hoy.cr/wp-content/uploads/2026/12/Yerlan-Sosa.jpeg"
-      },
-      {
-        "title": "NBA no tiene piedad con los Bucks: severa sanción y una multa por saltarse el límite salarial - BioBioChile",
-        "source": "BioBioChile",
-        "url": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/20/nba-no-tiene-piedad-con-los-bucks-severa-sancion-y-una-multa-por-saltarse-el-limite-salarial.shtml",
-        "date": "Sun, 20 Dec 2026 17:23:55 GMT",
-        "summary": "La NBA anunció una sanción que incluye la retirada de dos elecciones de primera ronda del ‘draft’, una multa de...",
-        "image": "https://media.biobiochile.cl/wp-content/uploads/2026/12/social-7060370-nba-no-tiene-piedad-con-los-bucks-severa-sancion-y-una-multa-por-saltarse-el-lim.jpg"
-      }
-    ],
-    "seny": [
-      {
-        "title": "El patrimonio de Máximo Kirchner aumentó 33% y el de “Wado” de Pedro, 141% en 2025",
-        "source": "Seny Radio 99.9",
-        "url": "https://seny.com.ar/actualidad/el-patrimonio-de-maximo-kirchner-aumento-33-y-el-de-%E2%80%9Cwado%E2%80%9D-de-pedro-141-en-2025_1110",
-        "date": "Thu, 03 Sep 2026 19:02:48 -0300",
-        "summary": "Nota de Seny Radio (Cinco Saltos).",
-        "image": "https://seny.com.ar/resources/uploads/noticias/1110/1788472968043669900.png"
-      },
-      {
-        "title": "El patrimonio del gabinete de Javier Milei",
-        "source": "Seny Radio 99.9",
-        "url": "https://seny.com.ar/actualidad/el-patrimonio-del-gabinete-de-javier-milei_1109",
-        "date": "Wed, 02 Sep 2026 15:44:02 -0300",
-        "summary": "Nota de Seny Radio (Cinco Saltos).",
-        "image": "https://seny.com.ar/resources/uploads/noticias/1109/1788374642057975500.png"
-      },
-      {
-        "title": "Las teorías conspirativas tras la derrota de Argentina ante España",
-        "source": "Seny Radio 99.9",
-        "url": "https://seny.com.ar/deporte/las-teorias-conspirativas-tras-la-derrota-de-argentina-ante-espana_1108",
-        "date": "Tue, 21 Jul 2026 19:11:21 -0300",
-        "summary": "Nota de Seny Radio (Cinco Saltos).",
-        "image": "https://seny.com.ar/resources/uploads/noticias/1108/1784671881089084300.png"
-      },
-      {
-        "title": "El suicidio ya es la principal causa de muerte entre adolescentes y jóvenes en Argentina",
-        "source": "Seny Radio 99.9",
-        "url": "https://seny.com.ar/actualidad/el-suicidio-ya-es-la-principal-causa-de-muerte-entre-adolescentes-y-jovenes-en-argentina_1107",
-        "date": "Tue, 21 Jul 2026 18:59:33 -0300",
-        "summary": "Nota de Seny Radio (Cinco Saltos).",
-        "image": "https://seny.com.ar/resources/uploads/noticias/1107/1784671173044383800.jpeg"
-      },
-      {
-        "title": "El suicidio ya es la principal causa de muerte entre adolescentes y jóvenes adultos en Argentina",
-        "source": "Seny Radio 99.9",
-        "url": "https://seny.com.ar/actualidad/el-suicidio-ya-es-la-principal-causa-de-muerte-entre-adolescentes-y-jovenes-adultos-en-argentina_1106",
-        "date": "Mon, 20 Jul 2026 20:05:44 -0300",
-        "summary": "Nota de Seny Radio (Cinco Saltos).",
-        "image": "https://seny.com.ar/resources/uploads/noticias/1106/1784588744048579500.png"
+        "title": "Despedida de Carlos Tevez, qué figuras del fútbol y otros deportes estarán en La Bombonera - 0264Noticias",
+        "source": "0264Noticias",
+        "url": "https://www.0264noticias.com.ar/noticias/2026/12/20/121480-despedida-de-carlos-tevez-que-figuras-del-futbol-y-otros-deportes-estaran-en-la-bombonera",
+        "date": "Sun, 20 Dec 2026 20:05:43 GMT",
+        "summary": "Lionel Messi, Sergio Agüero, Martín Palermo, Franco Colapinto y Juan Martín del Potro fueron algunos de los invitados al homenaje al Apache. El partido reunirá a exjugadores de Boca, estrellas de la Selección argentina y figuras internacionales.",
+        "image": "https://0264noticias-s3.cdn.net.ar/s3i233/2026/12/0264noticias/images/02/91/09/2910947_b0c24d0297c2689349e0e9bf6c621a61f08e6ecfee2a2754e1b51ebe2768359d/lg.webp?_v=v3-181"
       }
     ]
   }
