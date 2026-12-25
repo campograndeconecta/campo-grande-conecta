@@ -1,73 +1,91 @@
 {
-  "updated": "24/12/2026 18:08 UTC",
+  "updated": "25/12/2026 00:59 UTC",
   "sections": {
     "local": [],
     "rionegro": [
       {
+        "title": "¿Cómo trabajará el Siarme durante Navidad y Año Nuevo? - ANR :: Agencia de Noticias Roca",
+        "source": "ANR :: Agencia de Noticias Roca",
+        "url": "https://www.anroca.com.ar/noticias/2026/12/24/238697-como-trabajara-el-siarme-durante-navidad-y-ano-nuevo",
+        "date": "Thu, 24 Dec 2026 18:58:11 GMT",
+        "summary": "Desde el Sistema Integral de Atención Rionegrina de Medicina de Emergencias detallaron cómo funcionará el dispositivo preventivo durante las fiestas.",
+        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/91/66/2916678_1729adb5a0970882fdbb4713b0c51a741887b07316b9161692d54fcdbbd41e46/lg.webp?_v=v3-117"
+      },
+      {
+        "title": "El SIARME tendrá cobertura las 24 horas durante las fiestas en Bariloche y otras ciudades de Río Negro - Noticias de Bariloche",
+        "source": "Noticias de Bariloche",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNEt0U1EyMGsxalVWQ1FxQlpVYUw5b2xBM2lOOER6aGRuS2ZMYnZ4ZWtnY1Z4em5TSUlTWS1HZVVqdGhZb1lHQ1ZPRDlNNDhTVjNSVGtxTDlXWUptd0VZc1cxcWotcjNvdGRRNEdaZmVQR0U2R1FOWGVpZTltWm84bzhmSjZyOExYSmJWWGhuWDRFLVNhdGRaajdqV3BITnhGNmJ5WG5zNWE4MWlmMkFwODN6TUVad2hIYV9ibHVsNkZUcHBreF9WUnJSdzh5NERZTlR3V3pTUEZWZ9IB3wFBVV95cUxObHZpSERHel92SFM2VFRrNjZ6a29Pa05UU0g5UGtSSmhOZjZqTzZPaW9Yd3RESkNvNG1xQmIyOEt3OEhlZFVPNkx0QlBKb21oeXh2d1Z3Z3FtQ1l0SDhlekktdG5yeWFvM20ybG5GYlhQd25JNTFyMkNxN2ZYdHBkT29TX191X3l5LU4wNHd0Vm56eThicWtBR0Q1MnpyVk1vSng3Z3B2OXdxQzNOR1FVenU0OVRvWHRSSE1YaFBxX3BsNDJFdTVlbVpPTmNQVjRFaU50NEh1UjNLQm54TDVr?oc=5",
+        "date": "Thu, 24 Dec 2026 15:58:38 GMT",
+        "summary": "El SIARME tendrá cobertura las 24 horas durante las fiestas en Bariloche y otras ciudades de Río Negro    Noticias de Bariloche"
+      },
+      {
+        "title": "Pirotecnia: cómo proteger a tu perro y evitar que sufra por los ruidos - ANR :: Agencia de Noticias Roca",
+        "source": "ANR :: Agencia de Noticias Roca",
+        "url": "https://www.anroca.com.ar/noticias/2026/12/24/238634-pirotecnia-como-proteger-a-tu-perro-y-evitar-que-sufra-por-los-ruidos",
+        "date": "Thu, 24 Dec 2026 14:30:07 GMT",
+        "summary": "Aunque en Río Negro está prohibido tirar pirotecnia sonora, los estruendos y las explosiones pueden afectar a las mascotas durante las fiestas. Qué hacer para calmarlas, cómo prepararles un refugio seguro y cuáles son los errores que conviene evitar para que no sufran episodios de miedo o ansiedad.",
+        "image": "https://anroca-s3.cdn.net.ar/s3i233/2023/12/anroca/images/44/30/443095_219ca4aaf44d7e706f2297cd5c9082cf21e7b6bc0412d4aaaf4158fdacb1d1ad/lg.webp?_v=v3-117"
+      },
+      {
+        "title": "Weretilneck, sobre Pesatti: \"Tomó la decisión de volver al peronismo\" - ANR :: Agencia de Noticias Roca",
+        "source": "ANR :: Agencia de Noticias Roca",
+        "url": "https://www.anroca.com.ar/noticias/2026/12/24/238622-weretilneck-sobre-pesatti-tomo-la-decision-de-volver-al-peronismo",
+        "date": "Thu, 24 Dec 2026 12:46:12 GMT",
+        "summary": "El Gobernador sostuvo que es su vice quien debe explicar el cambio de rumbo y planteó la elección de 2027 como una disputa entre \"los provinciales\" y \"los nacionales\". También afirmó que, sin María Emilia Soria, al PJ le costará encontrar una candidatura competitiva.",
+        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/91/61/2916184_85d0d1331f855f01e5cc7be5c759a14fbe82316e3a521f14d67d9d24a6d05b66/lg.webp?_v=v3-117"
+      },
+      {
+        "title": "Nochebuena en Río Negro con doble alerta amarilla por lluvias y ráfagas de 90 km/h - Noticias de Bariloche",
+        "source": "Noticias de Bariloche",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTVTUjhGZTVwS1Ric2xSbGxTZFFBbkV5aGhOQ0dVR3p2bFFVekJpTFZVQ3RjTnh6d1lBbk9fc3hYSzIxaDV4dW05YjIyQUl3UmNaUEg3RWpYd2M1djhLVVFaRlhnbjd2R0NNbktocFA1NGZBS0RJMWVYTFctM1V2N2xzQllJY041UmZlejY3T3dhQ1dZMVNwc3htVWRlckQ0cU02M01ueUtIdVNTTndWWFlkY0dlT3I0ZWpRb1VnY9IBxAFBVV95cUxORDRCaU5GbzVOMER3Wjl4dXNDOHVIeVhRV1dTT1hKbmdSTllvcDdMMDNRZEtlREwxMzVOdnQ0WjREbVJncUd4SmhGUnpqaWU1bzRLQzV5ZFNlLXJ6dnR0dlRSYkZBX0RiRDFsa05xVVU5aDBrZkhJUDNyeFV1bHc2YTk5Y0tlNjZDS1YwS0ZSNG94X1dVRzBmYUFqY2FxWUxPLVNhUTFRWGpKVkR5LUJhWWpiV0lVWUh1dGtQUXJ1alJlX1ZT?oc=5",
+        "date": "Thu, 24 Dec 2026 12:17:05 GMT",
+        "summary": "Nochebuena en Río Negro con doble alerta amarilla por lluvias y ráfagas de 90 km/h    Noticias de Bariloche"
+      },
+      {
         "title": "Con avellanas de Viedma, Profarse avanza en el lanzamiento de un suplemento nutricional - ANR :: Agencia de Noticias Roca",
         "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://www.anroca.com.ar/noticias/2026/12/24/238601-con-avellanas-de-viedma-profarse-avanza-en-el-lanzamiento-de-un-suplemento-nutricional",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONVBUcXNRNkl3V09IRW9LV1RqbVNvUkZ5eVBMRmdSejhiNFc1M0NaaHlBS2tMQkpUVFVBano5SG5OZzZ2M1Y2b1NQZklCcUc3QTh4OUFvY0QzU0lFWWdyTUc2NlgzUVQyUEpKOHBvdGNHTTdDa2xrUTFpQmFqb3lReUJOajhZS1BJMTZjbGhiTU1kV2dBeUFzSnFCU2c1anJpcW93STNtbGYzV3pzN1F2Z2t2Mmx4alRYc1R5MzBnemxFVWJhYXlDM3VzbGdQS1RaeUFtSTZ30gHbAUFVX3lxTFBHemZxRG9XTVIwVXp4R2FXRGk5UWRxOE9GOHZuckJ5X1Q1LWdEU0IyM3I2d0RTZG5UVzEyLVVhUkdlcjRWSTRCWlF5YnZrbGlHalNEMV85MzdsZkZNVXRlalJFaHNpUG85c0RiSXh5WnotdFNFU1RrbktoX1RQYmtuSkhIcllhUDgzZVlNN3oxQzVuUVVPTm9QSWk1ZTlPWDlIbm43S1BiQTlZYmVCR2tZWHdlUnI5NmlnZ2RtZFRLN2s5cmhUTXlhNnZfNF91TzhnY2NoN2d3MmpKYw?oc=5",
         "date": "Thu, 24 Dec 2026 11:43:22 GMT",
-        "summary": "Tras casi tres años de trabajo conjunto entre la Productora Farmacéutica Rionegrina y la Universidad Nacional de Río Negro, el producto atraviesa el tramo final del registro sanitario.",
+        "summary": "Con avellanas de Viedma, Profarse avanza en el lanzamiento de un suplemento nutricional    ANR :: Agencia de Noticias Roca",
         "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/91/60/2916059_79ed5dc376acad1418e83fef89d1fba3c14342b678b4a4f245687aa47fc7769d/lg.webp?_v=v3-117"
       },
       {
-        "title": "Nochebuena en Río Negro con doble alerta amarilla por lluvias y ráfagas de 90 km/h - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://www.anroca.com.ar/noticias/2026/12/24/238589-nochebuena-en-rio-negro-con-doble-alerta-amarilla-por-lluvias-y-rafagas-de-90-kmh",
-        "date": "Thu, 24 Dec 2026 10:22:37 GMT",
-        "summary": "Mientras el Alto Valle y la costa tendrán una jornada cálida y ventosa antes del brindis, el Servicio Meteorológico Nacional emitió advertencias para la cordillera y la Línea Sur.",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/91/59/2915991_1641762798391a3d38f991f9c9fe1d003f1758e2046963d72757bdbedcaa2039/lg.webp?_v=v3-117"
-      },
-      {
-        "title": "Hito histórico en Río Negro: realizaron en Viedma la primera cirugía de riñón asistida por robot - NoticiasNet",
-        "source": "NoticiasNet",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQV0JWdENDZS1GMDhpak54el96anFXdjRsM2JYOGFUUVZvZmNBMlBRWXJyZzdnTHdOaWpteFMyMVR5OTdEcXo2MHVKcnhWczBZY0t4ZTRVQWJ5enQ0SUVSbjZEdnBsRy0zYTAtREcyZURhdS10cDhLU2hsUVNXazF0cGR2S1dUZmpBRkFOdDFKUXN3ME13ZTBIQTdZS19taGgxWGJkQ2R0OEFET3dLNm1oeU9NeTFWdEJYQ0x1YjhvVldBNFZiaDBEQURoT1VTZUVJdDZPYmNxblNmS1QzZHA3TWlLbk9OcnpE0gHuAUFVX3lxTFBWdkdZdXpVYVlOR3dvbFJHRmNZV3hwOTdManhQYTY5NlRSRHZDMm9EenJGT1N5azl6cGpRLTZTY2Fab2JVc0s0bXJSRGsxRjRxU0ViZjdUUXdJQW44NDdDRW5BNVBlbWNLM0RGNFdUcTlMcHp1bFNHWHdHbEhIcmRaamtMRjVOMm9XYUhpVzZfMVBEVGIwTFlPMmw4M1V4SW05NFlkTnlvdGpmcy1wbXhJLXY2RHdHRGdVa1Z4Sl9JdGhfRTJhSDhNUzQ2R3lJalNKbWpaZGh1clU3YnllRENSQ2o4a2NZbkNqZ3dYc2c?oc=5",
-        "date": "Wed, 23 Dec 2026 23:28:42 GMT",
-        "summary": "Hito histórico en Río Negro: realizaron en Viedma la primera cirugía de riñón asistida por robot    NoticiasNet",
-        "image": "https://noticiasnet-s3.cdn.net.ar/s3i233/2026/12/noticiasnet/images/02/91/58/2915801_a5d3bdd33f7725faa3887a48b02f7ef05695dd7bfdf01700983a66a5f2d57698/lg.webp?_v=v3-1240"
-      },
-      {
-        "title": "Río Negro vivió la magia de la navidad entre danza y acrobacias - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ1BmTXFWNEstNFhYbTBmS3ZUcGRieVFTVlg3LWVXY0ZRX3RNOGpLbTNZWXdrd3UtcklfVGQ0T2UwWnUwWkdrQlNGMHp5UVg3Q2w4NVBWd1Z6RjE4andXYUJFLTlDZmlEMUlXUmE3SFNFcW5lcWVHM01vZ3dDMUc4RVZ0dUxSdmNrZGt6VHdIWHo3UG5NWUxtUFZsLTl6QVFMZE5naEhXWTJSemRZeG9wMGU0VmxQYknSAbwBQVVfeXFMTkMzR0ExQkhTd0NyYTZ1WDAtUGoyLUpjRGtBQUNBRWNhb2Q0VVNtSnUzQ1VxRDV0UVRCWkUyVmJZMXRyVnhlbXpIVXMzdENSbDJ0bkVwOHFzdjU3VWRhd2hfVVNLb0NFRWEwVlFnS29GenN1SlVwcmNWNlZCZkpSM1Z3ZVBRaXhYenFpTV9SOVJaUUQxaXR3OVFhekVfMUMyRVF5SnhCQ2tueC1VT3BHd0NMSTFRQ3luYkNqUjA?oc=5",
-        "date": "Wed, 23 Dec 2026 16:42:35 GMT",
-        "summary": "Río Negro vivió la magia de la navidad entre danza y acrobacias    ANR :: Agencia de Noticias Roca",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/91/52/2915245_7776e7825f085b1b5cb747c7332d693392e7f4b2ddd224859b3f38aa9378f949/lg.webp?_v=v3-117"
-      },
-      {
-        "title": "Río Negro hizo un balance de su sistema educativo: presencia territorial sostenida y trabajo conjunto - Noticias de Bariloche",
+        "title": "Empresarios preocupados por inseguridad en la zona céntrica destacaron la respuesta de la Provincia: “Fue sumamente positiva” - Noticias de Bariloche",
         "source": "Noticias de Bariloche",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZlVDQkRFX3FWQXlEcmQwNThiQkN1cE82UGRyWWxpb1pVY0VrdWVYcXdsYXE2Uy1DN0NUaGxoLTRvZVJrbHRLSk5aRVZLdWlCNXZiNnFfRUxHem5uOHhuaVByT0dLQTVRZml2WGN6cGVkVHpYSjFmSEdDdElxb2VxNWxqY2cyRXNzRmVRVnd3NGNOZ05vNGRaQkdLTGNLWkk5OTFjV1Y1bDF5NGxkN3B3a2N4MFYzV0R4SHpucmRXMzVOQ1A3Mmdncm9hak1nQlRCcFFxOVN5TdIB3AFBVV95cUxObEcxWFN5bjBJWGdzMWlyeXp5Wk1MdVBtOVIza0Q1NXBHdlFyZkRZNnF3SndzaXZtSXBpSjRRVjJmQWpXUzVJN3ZQMTFoZzFHaV9CRGROMVlDZEcxU1Q4d28tMXJRZmZqeEZtZkZzcWlpUmtyd0sxdWxFX04xdHJqOWxETno1VEptNzFMcm9ZWGdwOUU1RFhKRHdlVGlIdFBwVlF4bmUxX0h4d0RyNzN2Yi1UZmNEcjdtQmtiYm9iSW5WVlVrQmV6bnFfQmlwdXdNVmNrSHJjVUhVSWhi?oc=5",
-        "date": "Wed, 23 Dec 2026 16:29:43 GMT",
-        "summary": "Río Negro hizo un balance de su sistema educativo: presencia territorial sostenida y trabajo conjunto    Noticias de Bariloche"
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORmg0TzF4Mk9UZ25paXJzYV9tSDIzTXVSZV9ZOEdWZ0Y4RGRncHNnaXdib3pjNTg1M0ktMnZoN2U2VDJPdmM0dWVHeXFTcDI4QjZtdV95YWVWVHlCWHBaVlFhQ0NUd0VRQ2JnOW5JbTlNZmVQVE1QOTRHb2s3TkRiU2I5NFNTbGlwd2U0cnFSR055TXVFajJWd1F2R1phU0ExUkh6WGVXa1VkTlFtRi1UYmlkQU1VNkxuQldtSDF4UExxQk1sLTVGeVl0YTh4dlV0aUxFaGZJWkN4Z0VNOGdMWEd0bW5ob1FkdklvTmFpM1NQRVZf0gH6AUFVX3lxTE1VSEcxNWtJWE9NMTczbnlESWdBTW9IaDFGVmZhSjJDejhob3dQUG5LZEtpWmhPVVozMHBMbExYMjNieGpLRjZhblY5a2JlRE5weHFaSXY1ckVub1JYQXBwNl9rNTR4VDlOSlhTb1hJdmE4R3lyMTdVTzZrS0h2LU8yV0RWUHFQYWhhNjFRTEd6QnprMWFBeVFjenBpMWZCZ1lfUUhIaVVzbnM3eTRnQ3MwbXk2Wkh0cmRkYWJfeEhtTllKaWo3c0pZZHpGRW5SdTZHcEYzMjU3eXU4TFN2eEFGakNHaVljMk9tVDZrWG4yLTl2cmdfNWplREE?oc=5",
+        "date": "Thu, 24 Dec 2026 08:00:17 GMT",
+        "summary": "Empresarios preocupados por inseguridad en la zona céntrica destacaron la respuesta de la Provincia: “Fue sumamente positiva”    Noticias de Bariloche"
       },
       {
-        "title": "Río Negro busca adherir a la ley nacional contra la ludopatía - NoticiasNQN",
-        "source": "NoticiasNQN",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmItU0FnamRDbWlXaG1Ecko2WThFRFFFX2dlYmZJdVNleDVncFZZLWVxNTdQaXYxLW9CbFAzU0g1UlIwemk0Y0s1alpCUmhvYXZiQlZickd6RFBuQXhtUzljcWVYbFdtWVF3dmR3bDRSc2FsRkpTSnV3TlpKSFVsYkZyWEJwQVBtM3lVcXZmc3VaUkNNOWV5TFhYeV91NjJfU1V6bEd6RWVPMm1MNHA4OGd6SDdqbWJVTng40gHAAUFVX3lxTE8xc3NfY1dsMzk2UUQzdXQzZGpuY0tVYUhiMVJMdUczQmZTRzEtZ1llNmNLdUhhUWVLUG9aZHVpQmtnSXJwcmFWd042YXltcFVXY1VfVmhxcVN5SVlwOVl3MDZkdlJCeFpqNWxHWWlfbVRkSGtZeXVNRGpLVlNNTGx0ZTlLcDhQZ3UwZTVWQ3htX0FkVVVfYXpPRkdwWWRTdWNpWndsNlg5NGVyZkNlWlQ0WF9HYk95RlBDd0Y0YVhRYw?oc=5",
-        "date": "Wed, 23 Dec 2026 15:34:33 GMT",
-        "summary": "Río Negro busca adherir a la ley nacional contra la ludopatía    NoticiasNQN",
-        "image": "https://cdn4.noticiasnqn.com.ar/s4/2026/12/23/noticiasnqn/images/30/32/303272_7af9dcd331524cf438647010fe06c99cfa84fbf5d2a071a938062b207cec7693/lg.webp?_v=v3-245"
-      },
-      {
-        "title": "Comenzó el Plan Director de Agua en Roca: incluye más de 41 kilómetros de cañerías y nuevas estaciones de bombeo - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQY1kzYkVqWTlIUFEwZzVTRV9ZSkpXdHFqSm1WVGdXTnV5a1RFLW54WHR4X0Fyb3hiYS01a2VBYW5jOGN3Sjg2enNIYjNMbC1ZX1JHVzFUbkExZkhvVnAwMGxnS04wdnRNN25ad2xxX3Fva0hWZHNoM0txb2JTUGttNnNMMGFtS0VGMHdfM096cHBsZGNEcnlLV0xzdW1fUmFPMmcweG5DY3h3d3JIRWx6TmtuMVhDWDZ2S3JLQnZ1VDN3dkdrbEZ3T2tSN29WTVNVa2pEcjVOazkzNlBzTXpnNHJ5UThVTTRDbnVXWXRnNjYwVVV0cTJ30gH8AUFVX3lxTE8zei1JajBxRjl3QU01OExZc19za0llallFZEoxQmNCMnRHOHVpczIwM1lzektYRGVpbEpKUHlmUWpEd1Rrd2Vta0thN1ZOdlM5aHh6RlpBTFZvM1MwQ2JyWERwOUxvaUJCaDNpVERobEM1Wjl3ME51UDhpbll6QkV0NlozV2s3dnJsSkhrZGdqN0lnaXROajdpRXlUeDJqb3BmWlJVWTZPU0lScHlZVy1aelJBcDVQTkFsWDkxRjJoNnRLcUZibkFpTDZEbmVyVUNTTFRGQ0xYVVktVnNZczVnaVQwQktHSGVHbFV1SWFfX01SNWZqZWtQXzhaZA?oc=5",
-        "date": "Wed, 23 Dec 2026 13:15:05 GMT",
-        "summary": "Comenzó el Plan Director de Agua en Roca: incluye más de 41 kilómetros de cañerías y nuevas estaciones de bombeo    ANR :: Agencia de Noticias Roca",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/91/46/2914698_d69438045e5fdf4634bfee17a826c67a37683caa2760759f33b94b22ef62dc8e/lg.webp?_v=v3-117"
-      },
-      {
-        "title": "Miércoles inestable en Río Negro con alerta por lluvias en la cordillera y fuertes vientos - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUndqVEZBWEJoU0FlTF8wbjVBQ3dvTnFfM1JoWGZXOEhZTmhkUW1Hd1ZvbFQ2YjUzM2RzUkFaYVlwYXUwTzJBZFNPNUlQdThmSUtOVTRiSEpSRXA0eklrd3M0SVQ0WHh4dlBlcmdLWGRiMFFDWkxkbFl2Y2IwRXRkYUYxZk9uNVJTNklQM05WeEY0c0VPMHNBck8yajBuSXFvUzVzaVA2aGp1ZVJCbENpWkpUTkh1N291TFk1ZkJCYkNrTWhncEYxT1l2SWVyUUVfSWdtbVFSdlRlZkHSAeABQVVfeXFMTmRKUlVIZUxUZnc1UnNHVXI1NzlpdVhhOUVGMndXb2Fta01PZ05XNmtROHZtenZxcnhuV0hWRHdBeXk0LVRlYWRaYjd0ZW9rc2RwT25fMU9XLTk1RGx4UnVrZjExbWllSXp6MUdmajM1S2U3T3lCTGtiRlV0UVF2anNTV19rUmtROEZGLTgzd0k1dnRaWWlLbnVJZ1M1b0ExUnJRNEJxVnJKcVhIWVA5TTY3TXhxVjhnSVJvWjljWmxTMzRHNG5FazNhX1FScHBMQnVvcXl1QTJKSVUtd2JnNXE?oc=5",
-        "date": "Wed, 23 Dec 2026 10:22:28 GMT",
-        "summary": "Miércoles inestable en Río Negro con alerta por lluvias en la cordillera y fuertes vientos    ANR :: Agencia de Noticias Roca",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/91/44/2914412_72c7491152ace42d511068355fb01c074c0a5218724f1f0c224737be2cbe8661/lg.webp?_v=v3-117"
+        "title": "Farmacias de turno, rutas y clima: cómo consultar los servicios durante las fiestas en Río Negro - Noticias de Bariloche",
+        "source": "Noticias de Bariloche",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeFF1ZEZZQThIUmQ2cklkQjlXMHZyYWxHZTd6LTdjRHBPemx5ejg3XzJSYndrTGxRaU9CMHhWYmVxQl9haFBaMHhzWlFWd29oOWJyYkRzWDNoSUpNcjg0WHoyZ3dDYWNpY2Zwc01IRWpGS3E0cFhPNkF3d0w2ekdBaU5mNWpuRTFCOHVZUDVUMTdNa2lTclAyM21TUnMtci0zOGc4Znc4M2VLX0dfQ1VTazlDdk1lTS04Sl8zTG01VFVxUHZhTVlfZGppeFZua3fSAdQBQVVfeXFMTUprcUg5cWdWOTBhc1dJa0k4bWhhalFuZXBKM0lIa2dwNUVkTDJFdFJCS2tFenhpR3lGX3FsSjRvMVpTd3NzWlBOYURqUnhKcTRfazc5T25TRXlzSmkzSWVSVHljZEs3TmlyeGw2TXBqMTByMm5JZW53MHJCYVM1dU9haHEweU84RF9DZG9sNVdXMW9SNTB6QlE3YUE1RTZPcHhPdmdoYUFsNWZaUjN4NDZGVFBMOGpNWjBWQUtSMjFqMDBSd251Mm5LZHlRNG0xb0x2RnA?oc=5",
+        "date": "Thu, 24 Dec 2026 08:00:17 GMT",
+        "summary": "Farmacias de turno, rutas y clima: cómo consultar los servicios durante las fiestas en Río Negro    Noticias de Bariloche"
       }
     ],
     "neuquen": [
+      {
+        "title": "De Caviahue a Copahue, ¿hasta dónde llegará el pavimento en marzo? - Neuquén News",
+        "source": "Neuquén News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb1hmbnNsaFNZRTVmLThacjlOQng1cWxOVFd6dHcweGowOGp3Y2haTVk2RGxhNkRNT3NIWEdFLTkyQk5zSE9DalNqbHdTRS1wRkVvNUhYR0lrTHM1bVRvczJZWi1vSTctcEJDbDgxbV9jbUNoU0VaZXVDcV9sVlU0N1huUjRSVFVOWU1TVE02WFpNS0RrdTk5cDVDeXBwdDlGdC00ZG9QZ1VSZw?oc=5",
+        "date": "Fri, 25 Dec 2026 00:00:00 GMT",
+        "summary": "De Caviahue a Copahue, ¿hasta dónde llegará el pavimento en marzo?    Neuquén News"
+      },
+      {
+        "title": "Impulsadas por Vaca Muerta, las exportaciones anuales de Neuquén superan los USD 9.000 millones - Data Portuaria",
+        "source": "Data Portuaria",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRkUxTU9rWmFfSmpGWkVmdF8tTVBxdkZpeVJkZGFrNVFnaTNWemNQZEFsb056ckgzVFlCVFlfaEp1NXNMMklxRlRHNl9nbUUyd2dyMGVnR2txSDFNRU4yV1JwbklseTlSZ1hFaEVObEYxS20zN0tKU0RFSmprV0Q3Vmx1MjNoNkVYQzNlRWFDRTdnVk5Ma0tWZ1AwZDFTVGRiNU9vR3Y1WVFvRFgxUGxsMWU3M3BubDR3RGZHVXJHUDdSeXJGd2Y4eW10d2otNzlPQ3pBM2RFeVAzLUdSbWZ4SWhSUkF5dw?oc=5",
+        "date": "Thu, 24 Dec 2026 20:14:16 GMT",
+        "summary": "Impulsadas por Vaca Muerta, las exportaciones anuales de Neuquén superan los USD 9.000 millones    Data Portuaria"
+      },
+      {
+        "title": "Inundaciones: cerca de 10.000 desplazados en seis provincias - Neuquén News",
+        "source": "Neuquén News",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQjlodTBIdlFYVXZZZW1adU11UG4xUFRlWC1jVHVyS2hIaUZHeXNIWUgzYzRaa2FfeVV3YXVJbXRrWlNMS2pKcWJGaXJZcEdkeXZTSkJWS0sweldXZlpLU3NUVTh2T2p5NnFHb2hGQ3FfelRoRDh4UnZSb2x6dVZXM2xkcDNidzRxOG5pWWF0cVVSSzI2eUhuNE9vc0NubUx1RnRF?oc=5",
+        "date": "Thu, 24 Dec 2026 17:22:00 GMT",
+        "summary": "Inundaciones: cerca de 10.000 desplazados en seis provincias    Neuquén News"
+      },
       {
         "title": "Neuquén renovó su plataforma digital de hidrocarburos con datos abiertos, mapas GIS y trámites - Data Portuaria",
         "source": "Data Portuaria",
@@ -78,124 +96,100 @@
       {
         "title": "CALF y LUNCEC financiarán hasta 1.200 estudios para detectar cáncer de mama - NoticiasNQN",
         "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/24/366035-calf-y-luncec-financiaran-hasta-1200-estudios-para-detectar-cancer-de-mama",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUC1lOHRscXhoVFkxejJBUU5IQ0hfMXRGSFlqT3pQQ1FDRkVvNGxJaWZiSTA2cWlrLVhpWTd1VHV3ZjQ3dy1YSTdEVHFvUnMzMG1ESVBDa3NmbEw5Q3RHT25RQmxpZVVzWVlaekFKdHNHQ0QwSEgxNVdhS1U5TG5rUTA0UGpyeDF6QkJLcGltMnR2SlJJV3VVZUF1Z2FnLWc3YTY3cnJGTldPbURVaEdJNjBkUHduMWxsdmpLTk01bWl6bS1aRERabzQwU2HSAdIBQVVfeXFMTnZXeFVnbW4wa0ZTVDV3S1ZrSllHV2pNWlNTVDFfLXJyUDg5ZVlFR0dtSmR3ZTZUdmdYcnc4NHFmUGdwY21OYnBOTFB5b0FiVzVUUThXUmJRNTFNcUVleUJNZXVfM0M1SWhZSkhjUmJDQmplZlpyOGhfMGR6RjBJay11SVRvQ3BfcHhxV3U1OERXV1NzUEIxOTRJN2x6ZTM3cGxMOEx3ajdhTnM0OUV5VjBNb2U4ODdkbWFaRF9CbmZab25PbFlCaENkYXE4NXg0Qy1B?oc=5",
         "date": "Thu, 24 Dec 2026 13:29:37 GMT",
-        "summary": "El convenio contempla mamografías y ecografías para mujeres sin cobertura médica ni recursos suficientes. También garantizará energía para los móviles sanitarios de LUNCEC.",
+        "summary": "CALF y LUNCEC financiarán hasta 1.200 estudios para detectar cáncer de mama    NoticiasNQN",
         "image": "https://cdn4.noticiasnqn.com.ar/s4/2026/12/24/noticiasnqn/images/30/34/303476_3cb36d7d3a01a82165059d29ed577874350b50ff383f715fb131aaeecf586710/lg.webp?_v=v3-245"
+      },
+      {
+        "title": "Destruyeron cocaína y marihuana en Cutral Co - Diariamente Neuquén",
+        "source": "Diariamente Neuquén",
+        "url": "https://www.diariamenteneuquen.com.ar/noticias/2026/12/24/24566-destruyeron-cocaina-y-marihuana-en-cutral-co",
+        "date": "Thu, 24 Dec 2026 12:11:32 GMT",
+        "summary": "Se trata de droga secuestrada en distintos operativos realizados por la Policía provincial neuquina",
+        "image": "https://diariamenteneuquen-s3.cdn.net.ar/s3i233/2026/12/diariamenteneuquen/images/02/91/61/2916122_13a619cbf12c07a98673874c3ef26d284c9f0791ae77021f980b918704140450/lg.webp?_v=v3-105"
+      },
+      {
+        "title": "Investigan sabotaje a un vehículo oficial neuquino - Diariamente Neuquén",
+        "source": "Diariamente Neuquén",
+        "url": "https://www.diariamenteneuquen.com.ar/noticias/2026/12/24/24563-investigan-sabotaje-a-un-vehiculo-oficial-neuquino",
+        "date": "Thu, 24 Dec 2026 12:04:10 GMT",
+        "summary": "Perdió dos ruedas en plena ruta. La pericia del chofer evitó que haya heridos. El caso está en manos de la Justicia",
+        "image": "https://diariamenteneuquen-s3.cdn.net.ar/s3i233/2026/12/diariamenteneuquen/images/02/91/61/2916109_2e25e70a44a29fbc35b4195ec233c93877143919d1234297079f075357988f3b/lg.webp?_v=v3-105"
       },
       {
         "title": "Neuquén desplegó drones y más de 20 controles en las rutas por las fiestas - NoticiasNQN",
         "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/24/366032-neuquen-desplego-drones-y-mas-de-20-controles-en-las-rutas-por-las-fiestas",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWHRjS1NNb2U0Zkp2blRZV3Q4N0U3Wm1IeHpkNE4wMXJYQWUwNWxNd0NYQkVSanViTjBvT1NVdHJpckRNWVFJTmV2UjZGRzhRWVZSb1Ata1V1cVdyX29ySG9zYlZtZC1CRDJmYlJOXzdyLThXYXZvMHVLT0ltQ3hHa2hPVEpBN3VveC1KVjN5MlRxZzRITnNpemE5a3FqUWNxdTU4UE0tYlI5TXlTd1JYdmFxWlpUekx6LVJYZGF4dFZVN0ZoNl9RTDBFYlrSAdIBQVVfeXFMTzFyU3RFYXJraGcxbmJLTkFQVXVVM3RmMy1UamJmZkh4WHFMNmwzdWItTDdPTDRoVUhJUkpqYU1zeG1XUm1WeWkxVUhTZG5TMjROQnF4am1zWXBfTl83YjJpczhDSmNRdDc0Ui1YUEVWR09MTTVRNFpxMU1KSHVQckpYa2tLY3NaX3JzWTM0SG9JeTE5dEZYS2o4QmNlNnpmVFZoT1k3M2xzekpZemhKbnNWQmEzajJDeFBDRGphUC1wRFQyMUROVXNaTHpYWVNCVTlR?oc=5",
         "date": "Thu, 24 Dec 2026 11:50:51 GMT",
-        "summary": "La Policía reforzó la vigilancia en rutas nacionales y provinciales, zonas comerciales y paseos costeros. El comisario inspector César Ferreyra explicó que los drones detectarán maniobras peligrosas y alertarán a los puestos de control; por ahora, el operativo es preventivo y no contempla multas.",
+        "summary": "Neuquén desplegó drones y más de 20 controles en las rutas por las fiestas    NoticiasNQN",
         "image": "https://cdn4.noticiasnqn.com.ar/s4/2026/12/24/noticiasnqn/images/30/34/303431_89add64277c8046bc1d344df3e8cd7295b47e496430dde1ee7c597dca0e2f57d/lg.webp?_v=v3-245"
-      },
-      {
-        "title": "Neuquén pasó de 800 a 3.700 fiscalizaciones ambientales en un año - NoticiasNQN",
-        "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/23/366031-neuquen-paso-de-800-a-3700-fiscalizaciones-ambientales-en-un-ano",
-        "date": "Thu, 24 Dec 2026 02:10:46 GMT",
-        "summary": "El secretario de Ambiente, Hipólito Salvatori, repasó los controles realizados durante 2026, el crecimiento de los proyectos previstos para 2027 y las tareas de remediación en el predio de Comarsa.",
-        "image": "https://cdn4.noticiasnqn.com.ar/s4/2026/12/24/noticiasnqn/images/30/33/303394_19082eadbb82383b5ad0ea0e8247ea9539caa644579264a0dfcbcd42e600f17d/lg.webp?_v=v3-245"
-      },
-      {
-        "title": "Femicidio de Sabrina Flores en Balsa Las Perlas: detuvieron a un hombre en Neuquén - LCR Diario Digital",
-        "source": "LCR Diario Digital",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaWlpVVJPVEVoR2ZORHdhcXkzb1JLM1lwaXB6ZnNYemlxUnhBUXN4N3hXOTF2bmVFa1dLa29vYllKX2ptX2NPYVY1d3BVbmR3Nl90dXA4VnBXT2J6a2pad21KbmRyWnZDd3cyVkRtX0p5empqSE1OUEYtemM0MF9sVDhpNnpPamFseC05S1ROUDgzQ2ZGTDZ2clVPdnBVc0xUSVlZcWlSZnQzVGtPREM1VFI3eEotZmpfZHZaTmZhTGZtTUJCeWhfblRn0gHPAUFVX3lxTE0yT1dtbkpVakhPZ3BURXdIV1hyRmNQSTJQRjhFZjYxSXYwNU9jY0lzX241eFFrSmRmZHpJbWhaYVdHWWQtZlVCakdWVEp3NTVLeERpRTVadmxsVGE1YldMMkRaYlF6dHhZSmRMMmVoejA1MnJQM3VvU01sVnFMbFo1MGlUa3RsOTJKY1pyODFJWWZRZkhoUHpYRzNrdzZfdjNLQnoyczVBUzJhb3lBZllkdVBTYmxlSF9DTGxSZUZSWHV6RmhYQVdhYVhRTmV1Yw?oc=5",
-        "date": "Wed, 23 Dec 2026 22:50:52 GMT",
-        "summary": "Femicidio de Sabrina Flores en Balsa Las Perlas: detuvieron a un hombre en Neuquén    LCR Diario Digital",
-        "image": "https://lcr-s3.cdn.net.ar/s3i233/2026/12/lcr/images/02/91/58/2915807_d6169409f2cf145baa03ce228d2feebe981bd66534cf3ab5812cb38bb2b65581/lg.webp?_v=v3-107"
-      },
-      {
-        "title": "De la superficie rápida al polvo de ladrillo: así se transforma el estadio Ruca Che para la serie de Copa Davis entre Argentina y Eslovaquia - Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQTDVrbVVxNWlkQ2V1U2NaTjFZd0NVam5jZEZpTUZZMEZIYi1qb2JaYWhKYWczYWpqbzhjLVN0ZEVkNF85RzFoYlpVbHBmNlQ2aUxhdlBqZHM5YWtWOWVWSWhkVG4xYnVUYzdUQUI1T1BnbW40cGtFakt6SlhwOVo2NnREellydWgzLVE3YjFLNmkxYTZkOHBIcllFejF2djhFOU5BTG1HaFozWGpOV3I3VEt4MHBqSnB4Z2thZ2Z6OXpyY2JtRkxqUURqQ2d0NFhaRE9CWkF4dGNxWVdEWGRfNjNIZ2xVYVhmMmZDS1IzSnp4dFJGWFNUNlQtekhzal9SVjUxbXpIUWswbUM0azlXeEZB0gGsAkFVX3lxTE9qei0xSmZZaE1XXzh4T3JIa2JPSDVkOVJsUm5wRVpBckxRTnNJaWc1dloyUGNLRFVhbnFXS3dCWGdLT0pIZEIwb3Y1dEk5WGFibGVWUUc1ck5GMEN3TkJCRW56aWR6LWNHLUowZnRtX1p3cjRNd0FfcnhuTU9LVmtGOU0yb2xBeHYxUFNRNHd1RVA5YzY1WFdieDFWWlVxcFptdWF3RkUxQ1ZyNW9KOVpWcTVBemxZRHlfX0RVVHIxTGtmbWxGclpFTmdkdTZQMjRoYjBOdFFJMVAtYXVWRkRjU3ZtZ19DcEFMcjJrdTcyT191eDQwenBCa1dtNUl3R1BVMTVMYkxlRVQ4OThSQ0tOYm5uSFNvbk9qb3ROcHRPaW9IRXpwVnhUV1dsRg?oc=5",
-        "date": "Wed, 23 Dec 2026 22:39:00 GMT",
-        "summary": "De la superficie rápida al polvo de ladrillo: así se transforma el estadio Ruca Che para la serie de Copa Davis entre Argentina y Eslovaquia    Infobae",
-        "image": "https://www.infobae.com/resizer/v2/3VLPNJXHOVBKDJWDG3V3XDS7HM.jpg?auth=639817a2006d4366d507dfdabaaace056f431cb9a925271e585cadc727f67675&smart=true&width=1024&height=512&quality=85"
-      },
-      {
-        "title": "Quemaron droga por $1.200 millones en Cutral Co: por primera vez destruyeron estupefacientes fuera de Neuquén capital - Flipr.news",
-        "source": "Flipr.news",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa1dMaTVkaUpDaTBkcUdSRzZVNi1sVkVhb05yN3NlalJpOE1Ea2dIX05CaWtJOEROSFlmNVMtLWNEZE1PbE1GQU55R1o4VEFvMUdySE05ZjFoenJYWVRpUVYwWFRXbTlXRHlyVHJ6MlJfeTdTQkM5cHlFMXhLUnpDMnZxd1dUZDZmNFVCVmVOekRiYlRfOG1LeUJEUGQ2RURtYUgzNkctWUx3ZC1QdG9CRnRfcGxCR1BSRnFvTDhzdW8zd3JOWW81RHRWTlN1U1Nvd0RESFRMNTR4R19ZU250S0ZvMFhPek5JbUNKb2VJUUxWUQ?oc=5",
-        "date": "Wed, 23 Dec 2026 20:44:34 GMT",
-        "summary": "Quemaron droga por $1.200 millones en Cutral Co: por primera vez destruyeron estupefacientes fuera de Neuquén capital    Flipr.news",
-        "image": "https://pxcdn.mejorinformado.com/mejorinformado/122026/1798044444379/quema-de-droga-jpeg..jpeg?cw=1200&ch=630"
-      },
-      {
-        "title": "Pirotecnia Cero en Neuquén: recuerdan que su uso y venta están prohibidos - NoticiasNQN",
-        "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/23/365998-pirotecnia-cero-en-neuquen-recuerdan-que-su-uso-y-venta-estan-prohibidos",
-        "date": "Wed, 23 Dec 2026 19:35:38 GMT",
-        "summary": "De cara a Navidad y Año Nuevo, el Gobierno provincial reforzó la campaña de prevención y advirtió sobre los riesgos de incendios, lesiones y afectaciones a personas y animales.",
-        "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2023/12/noticiasnqn/images/43/75/437588_05abf232466915aeae4977c19495d5f30d74586badbef2905ed11b65c6dd6199/lg.webp?_v=v3-245"
       }
     ],
     "argentina": [
       {
-        "title": "Murió Sture Bergwall, el “Hannibal Lecter sueco” que confesó 39 asesinatos que nunca cometió y engañó a todo un país - La Nación",
+        "title": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente - La Nación",
         "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/el-mundo/murio-sture-bergwall-el-hannibal-lecter-sueco-que-confeso-39-asesinatos-que-nunca-cometio-y-engano-a-nid24122026/",
-        "date": "Thu, 24 Dec 2026 15:35:00 GMT",
-        "summary": "Fue condenado por ocho asesinatos a partir de sus propias confesiones, pero años después admitió que había inventado toda la historia",
-        "image": "https://www.lanacion.com.ar/resizer/v2/sture-2RWUC37W2FHP7EO7H3PZ2QI7H4.jpeg?auth=fa6b593b3da5b2c1e818d42b5d949b8313449c9f715ffbcb535e81478d7aebbd&width=1200&height=800&quality=70&smart=true"
+        "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
+        "date": "Fri, 25 Dec 2026 00:57:00 GMT",
+        "summary": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente    La Nación    Javier Milei: “El alineamiento con EE.UU. va a derivar en que podamos recuperar las Malvinas”    Clarin.com    Milei dice que su sintonía con EEUU permitirá a Argentina recuperar las Malvinas    DW.com  ",
+        "image": "https://www.lanacion.com.ar/resizer/v2/el-reportaje-del-mandatario-se-realizo-en-casa-UVZTTV2ZDZHLHIXW72RRZM6R5U.jpg?auth=358b273834b0ee2bb9ad1352e7279db42f52b4165051bdff40e3e650261c6d16&width=1200&height=675&quality=70&smart=true"
       },
       {
-        "title": "Obreros subían una pileta a un tercer piso en Palermo, se cortó la soga y cayó arriba de un hombre de 60 años - TN",
-        "source": "TN",
-        "url": "https://tn.com.ar/sociedad/2026/12/24/obreros-subian-una-pileta-a-un-tercer-piso-en-palermo-se-corto-la-soga-y-cayo-sobre-la-cabeza-de-un-hombre-de-60-anos/",
-        "date": "Thu, 24 Dec 2026 15:34:19 GMT",
-        "summary": "Obreros subían una pileta a un tercer piso en Palermo, se cortó la soga y cayó arriba de un hombre de 60 años    TN    Una pileta de fibra de vidrio cayó desde un tercer piso e hirió a un hombre en Palermo    Infobae    Insólito: cayó una pileta de fibra de vidrio de un edificio de Palermo y un peatón terminó en el hospital    La Nación    Insólito",
-        "image": "https://tn.com.ar/resizer/v2/la-pileta-cayo-sobre-la-cabeza-de-un-peaton-que-caminaba-por-palermo-foto-x-bagliettoc-YYNVHJEWIJFBXBU3KAIO3TY7PQ.PNG?auth=50ca372e4414926b45b45a2febd14ba9d29e34ef8ea42c1a235bb8df4f21a589&width=1023"
+        "title": "Faustino Oro anunció que donará el Olimpia de Oro al club que lo formó - Página|12",
+        "source": "Página|12",
+        "url": "https://www.pagina12.com.ar/2026/12/24/faustino-oro-anuncio-que-donara-el-olimpia-de-oro-al-club-que-lo-formo/",
+        "date": "Thu, 24 Dec 2026 23:01:27 GMT",
+        "summary": "Faustino Oro anunció que donará el Olimpia de Oro al club que lo formó    Página|12    La noche polémica de los Olimpia: cómo se gestó el escándalo que salpicó al premio más importante del deporte argentino    La Nación    Faustino Oro no se quedará con el Olimpia de Oro y lo donará después del destrato recibido: \"Quizás algún día pueda escuchar el",
+        "image": "https://www.pagina12.com.ar/resizer/v2/IMPGMFBMBJDBLGPGWF4ZFP6IXE.jpg?smart=true&auth=e2bda9f53d9b2939d0b36cefd8266da6faa38eb19afb3a70daf6afe0d5d6f23d&width=1200&height=630"
       },
       {
-        "title": "Una jueza decidió devolver la mercadería que le incautaron a vendedores ambulantes en la Ciudad de Buenos Aires - Clarin.com",
-        "source": "Clarin.com",
-        "url": "https://www.clarin.com/ciudades/jueza-decidio-devolver-mercaderia-incautaron-vendedores-ambulantes-ciudad-buenos-aires_0_lR9qSyMP97.html",
-        "date": "Thu, 24 Dec 2026 15:30:58 GMT",
-        "summary": "Una jueza decidió devolver la mercadería que le incautaron a vendedores ambulantes en la Ciudad de Buenos Aires    Clarin.com    Una jueza devolverá los bienes incautados a vendedores ambulantes de la Ciudad de Buenos Aires    Infobae    Una jueza de CABA ordenó devolver la mercadería secuestrada a vendedores ambulantes: “No es un delito”    TN    ",
-        "image": "https://www.clarin.com/img/2025/03/13/1aog1vGHs_2000x1500__1.jpg"
+        "title": "Dólar: pese a nulas compras del BCRA, el oficial alcanzó los $1.630 y las reservas rozaron los u$s53.000 millones - Ambito",
+        "source": "Ambito",
+        "url": "https://www.ambito.com/finanzas/dolar-pese-nulas-compras-del-bcra-el-oficial-alcanzo-los-1630-y-las-reservas-rozaron-los-us53000-millones-n6359585",
+        "date": "Thu, 24 Dec 2026 20:37:42 GMT",
+        "summary": "Dólar: pese a nulas compras del BCRA, el oficial alcanzó los $1.630 y las reservas rozaron los u$s53.000 millones    Ambito    En la recta final del año, el BCRA sostiene las compras de dólares y las reservas alcanzan su máximo nivel en siete años    TN    El Banco Central cierra 2026 con compra récord de dólares, pero una gran incógnita se cierne ",
+        "image": "https://media.ambito.com/p/bcfc7534389c23c45dbf9c47d546948c/adjuntos/239/imagenes/043/812/0043812443/1200x675/3113x1737:3133x1757/dolar-blue-finanzas.jpg"
       },
       {
-        "title": "Sacó dinero de un cajero automático en Neuquén y el insólito billete de 20.000 pesos que recibió se volvió viral - Infobae",
+        "title": "Trump amenaza con una posible invasión a Cuba “en las próximas semanas” - Página|12",
+        "source": "Página|12",
+        "url": "https://www.pagina12.com.ar/2026/12/24/trump-amenaza-con-una-posible-invasion-de-eeuu-a-cuba-en-las-proximas-semanas/",
+        "date": "Thu, 24 Dec 2026 20:27:02 GMT",
+        "summary": "Trump amenaza con una posible invasión a Cuba “en las próximas semanas”    Página|12    Trump decidirá en \"las próximas dos semanas\" si ordena acción militar en Cuba    La Nación    La advertencia de Hillary Clinton que alimenta las versiones de una pronta incursión de EEUU en Cuba    Ambito    Por qué escaló tanto el conflicto entre Estados Unidos",
+        "image": "https://www.pagina12.com.ar/resizer/v2/3EDIYUORC5CPXHAQKYLYIXISAE.jpg?smart=true&auth=a7b8418dab8dec516dfd993a2af6ad094be3c08968b007722ec5f6909027600b&width=1200&height=630"
+      },
+      {
+        "title": "La NASA restablece a comunicación con la nave Voyager 1: cómo opera a un día luz de la Tierra - Infobae",
         "source": "Infobae",
-        "url": "https://www.infobae.com/economia/2026/12/24/saco-dinero-de-un-cajero-automatico-en-neuquen-y-el-insolito-billete-de-20000-pesos-que-recibio-se-volvio-viral/",
-        "date": "Thu, 24 Dec 2026 15:12:00 GMT",
-        "summary": "Sacó dinero de un cajero automático en Neuquén y el insólito billete de 20.000 pesos que recibió se volvió viral    Infobae    El billete de 20 mil pesos que revolucionó a toda la ciudad de Zapala    Lmneuquen.com    El insólito billete de $20.000 que recibió al retirar dinero de un cajero     El Liberal    Fue a sacar plata de un cajero en Neuquén",
-        "image": "https://www.infobae.com/resizer/v2/XCLLXSA2BJAVBC7MAMRVHR4DR4.png?auth=ee27e128072cdc6413dc0cea927dea1d4174b86822e74fcd1d78f1ea26242999&smart=true&width=1024&height=512&quality=85"
+        "url": "https://www.infobae.com/america/ciencia-america/2026/12/24/la-nasa-restablece-a-comunicacion-con-la-nave-voyager-1-como-opera-a-un-dia-luz-de-la-tierra/",
+        "date": "Thu, 24 Dec 2026 20:27:00 GMT",
+        "summary": "La NASA restablece a comunicación con la nave Voyager 1: cómo opera a un día luz de la Tierra    Infobae    La sonda Voyager 1 vuelve a la vida gracias a una solución de hace 45 años    CNN en Español    La Voyager 1 vuelve a enviar datos de sus instrumentos    Microsiervos    La NASA salva la Voyager 1 con los papeles de una avería de 1981: vuelve",
+        "image": "https://www.infobae.com/resizer/v2/5GQTIYPVC5GBNK3JDQOBK3FEQE.jpg?auth=0e9ac6ce970a2ea151df5c55975128a446de244e440afc871819bbb9447e4a26&smart=true&width=1024&height=512&quality=85"
       },
       {
-        "title": "Agua, frío y gas de Vaca Muerta: la carta argentina para entrar en el negocio millonario que desató la IA - La Nación",
-        "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/economia/agua-frio-y-gas-de-vaca-muerta-la-carta-argentina-para-entrar-en-el-negocio-millonario-que-desato-la-nid24122026/",
-        "date": "Thu, 24 Dec 2026 15:09:00 GMT",
-        "summary": "Agua, frío y gas de Vaca Muerta: la carta argentina para entrar en el negocio millonario que desató la IA    La Nación    BigSur Energy construye un data center de 20 MW en Vaca Muerta    econojournal.com.ar    Vaca Muerta suma inversiones para convertir gas en potencia informática    Perfil    El negocio de los datacenter en Vaca Muerta    Prensa ",
-        "image": "https://www.lanacion.com.ar/resizer/v2/la-argentina-concentra-el-82percent-de-los-LF2AVHS3TBFPBGVPVQOK7ZWJB4.jpeg?auth=b63ae1adf963725686b2d928a27b878b0ab2ddf62d6a8941cd12f75ad82a6044&width=1200&height=800&quality=70&smart=true"
-      },
-      {
-        "title": "Chile envió una nota diplomática por incursión de Gendarmería argentina a Campos de Hielo Sur - Infobae",
+        "title": "Las acciones y los bonos operaron con leves alzas, en una sesión positiva para Wall Street - Infobae",
         "source": "Infobae",
-        "url": "https://www.infobae.com/america/america-latina/2026/12/24/chile-envio-una-nota-diplomatica-por-incursion-de-gendarmeria-argentina-a-campos-de-hielo-sur/",
-        "date": "Thu, 24 Dec 2026 14:24:00 GMT",
-        "summary": "Chile envió una nota diplomática por incursión de Gendarmería argentina a Campos de Hielo Sur    Infobae    Chile envió una nota diplomática a la Argentina por los ejercicios de Gendarmería en Campos de Hielo Sur    Clarin.com    Chile envía nota diplomática a Argentina tras ingreso de gendarmes a zona no demarcada de Campos de Hielo Sur    Infodef",
-        "image": "https://www.infobae.com/resizer/v2/KFVIFNGKW5CKZHZP4SG4BCHTYU.jpg?auth=81e4b77bc8bdff21e5aff86641ad407b7239a151a4d07d230531b9b0780b0bad&smart=true&width=1024&height=512&quality=85"
+        "url": "https://www.infobae.com/economia/2026/12/24/las-acciones-argentinas-operan-con-leves-alzas-en-una-sesion-positiva-para-wall-street/",
+        "date": "Thu, 24 Dec 2026 19:39:28 GMT",
+        "summary": "Las acciones y los bonos operaron con leves alzas, en una sesión positiva para Wall Street    Infobae    Las acciones argentinas extendieron el rebote y las reservas brutas del BCRA cerraron en el nivel más alto desde 2019    La Nación    La Bolsa porteña subió en una rueda reducida y las reservas rozaron los USD 53.000 millones por primera vez des",
+        "image": "https://www.infobae.com/resizer/v2/V3RAHUS2WRFXVDGPUGOURH4A5Q.JPG?auth=5dd9ef1036ff8b6a9a3e9b453ec153223dc62bd27087815df7b1713e11e15108&smart=true&width=1024&height=512&quality=85"
       },
       {
-        "title": "El costo de la política municipal: casi $ 30 millones por mes por concejal y diferencias de hasta 56 veces entre ciudades - Clarin.com",
-        "source": "Clarin.com",
-        "url": "https://www.clarin.com/politica/costo-politica-municipal-30-millones-mes-concejal-diferencias-56-veces-ciudades_0_LKwZAdtKGq.html",
-        "date": "Thu, 24 Dec 2026 13:54:55 GMT",
-        "summary": "El costo de la política municipal: casi $ 30 millones por mes por concejal y diferencias de hasta 56 veces entre ciudades    Clarin.com    Inflación. El Concejo Deliberante de Córdoba es el segundo más caro del país, pero...    La Voz del Interior    Según informe, Ushuaia es la tercera ciudad del país con mayor costo por concejal    Infofueguina  ",
-        "image": "https://www.clarin.com/img/2026/12/22/MkyJGU9ET_2000x1500__1.jpg"
+        "title": "Los gobernadores de Salta y Jujuy denunciaron ante Nación los apagones masivos que afectaron al NOA - Infobae",
+        "source": "Infobae",
+        "url": "https://www.infobae.com/politica/2026/12/24/haganse-cargo-un-gobernador-protesto-contra-una-empresa-tras-un-apagon-masivo-en-el-norte/",
+        "date": "Thu, 24 Dec 2026 19:13:18 GMT",
+        "summary": "Los gobernadores de Salta y Jujuy denunciaron ante Nación los apagones masivos que afectaron al NOA    Infobae    Sáenz exigió a Transener obras de infraestructura para garantizar el servicio eléctrico en el norte argentino    Gobierno de la Provincia de Salta, Argentina    Otro apagón en el NOA: los gobernadores de Salta y Jujuy reclamaron al Gobi",
+        "image": "https://www.infobae.com/resizer/v2/2EU2QQHZN5ABVIBMHGUODL647Q.png?auth=703715cb8fbcbbaef4163ba1d014cef0e3c641df68359ce4bc7375f204c1aa65&smart=true&width=1024&height=512&quality=85"
       },
       {
-        "title": "Boca podría perder a Tomás Aranda y Leonel Flores para el comienzo del Torneo Apertura 2027 - MinutoUno",
-        "source": "MinutoUno",
-        "url": "https://www.minutouno.com/deportes/boca-podria-perder-tomas-aranda-y-leonel-flores-el-comienzo-del-torneo-apertura-2027-n6359411",
-        "date": "Thu, 24 Dec 2026 13:11:00 GMT",
-        "summary": "Boca podría perder a Tomás Aranda y Leonel Flores para el comienzo del Torneo Apertura 2027    MinutoUno    Boca podría perder a dos jugadores clave para el inicio del Apertura 2027    Ambito    Boca podría perder a los Sub 20 para el arranque del Torneo Apertura: quiénes serían    Planeta Boca Juniors    Boca podría empezar el Torneo Apertura 2027",
-        "image": "https://media.minutouno.com/p/a6d9221f8ca5aec12a71d11dc365907a/adjuntos/150/imagenes/043/854/0043854018/1200x675/870x339:890x359/tomas-aranda-leonel-flores.jpg"
+        "title": "2027 será el año Karadagian: habrá serie y película animada - Página|12",
+        "source": "Página|12",
+        "url": "https://www.pagina12.com.ar/2026/12/24/2027-sera-el-ano-karadagian-habra-serie-y-pelicula-animada/",
+        "date": "Thu, 24 Dec 2026 19:05:54 GMT",
+        "summary": "2027 será el año Karadagian: habrá serie y película animada    Página|12    La leyenda continúa: se viene una serie sobre la vida de Martín Karadagián, el creador de Titanes en el ring    La Nación    Martín Karadagian vuelve a la pantalla: harán una serie sobre su vida y una película animada de \"Titanes en el Ring\"    Clarin.com    Titanes en el R",
+        "image": "https://www.pagina12.com.ar/resizer/v2/MRSKRIQWNJBIZHCT2L6SNHH2I4.jpg?smart=true&auth=a0414b416cc5b61c3fa9b6283290e8ffbbfe870259e64005a39b46ceebff0371&width=1200&height=630"
       }
     ],
     "sports_local": [],
@@ -203,165 +197,123 @@
       {
         "title": "Cipolletti jugará ante Racing por la Copa Argentina 2027 en un cruce histórico - Barinoticias",
         "source": "Barinoticias",
-        "url": "https://barinoticias.com.ar/cipolletti-jugara-ante-racing-por-la-copa-argentina-2027-en-un-cruce-historico/",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObEI5cVoyeTdVOHhXdUF1eEhKTFhFWklzNlJLRlRkeG1GcmNUcVViempjQjliNlAtUGwzUXJuOE9EYmhsX1BSMmxwMzN5V1ZaMUYxbVVfRzAySmNPRGhGUXVrUHJPQ242SGJWWkFmUDhWVUtLd3VsdEtsSlltbkRjRUc4LXNaR2RnTlNkNjhpa2pBc2o4MllsMk9meWhRUHozRTl4cEpHMXBWZWs?oc=5",
         "date": "Wed, 23 Dec 2026 02:07:51 GMT",
-        "summary": "El Club Cipolletti tendrá un partido soñado en la Copa Argentina 2027: se medirá con Racing Club de Avellaneda en los 32avos de final. El sorteo se realizó este martes en el predio de la AFA en Ezeiza y definió uno de los cruces más atractivos para el fútbol rionegrino.",
+        "summary": "Cipolletti jugará ante Racing por la Copa Argentina 2027 en un cruce histórico    Barinoticias",
         "image": "https://barinoticias.com.ar/wp-content/uploads/2026/12/noticia-70.webp"
-      },
-      {
-        "title": "Vuelve el fútbol grande al Alto Valle: el Albinegro abrirá su regreso a la segunda categoría como local frente a la Crema - Alerta Digital",
-        "source": "Alerta Digital",
-        "url": "https://www.alertadigital.ar/noticias/2026/12/22/186538-vuelve-el-futbol-grande-al-alto-valle-el-albinegro-abrira-su-regreso-a-la-segunda-categoria-como-local-frente-a-la-crema",
-        "date": "Tue, 22 Dec 2026 23:30:07 GMT",
-        "summary": "El equipo dirigido por Lucas Licht compartirá grupo con históricos como Colón, Chacarita y San Martín de Tucumán, en un certamen que mantendrá los dos ascensos y marcará el regreso de la Promoción",
-        "image": "https://cdn4.alertadigital.ar/s4/2026/12/18/alertadigital/images/30/20/302091_1dcd1091c72b1f8761e83c560736c0b4b3dc4dfdd0a322b00484fc0ef22babca/lg.webp?_v=v3-22"
-      },
-      {
-        "title": "Club Cipolletti tendrá un cruce histórico ante Racing por la Copa Argentina 2027 - Diario El Cordillerano",
-        "source": "Diario El Cordillerano",
-        "url": "https://www.elcordillerano.com.ar/noticias/2026/12/22/279892-club-cipolletti-tendra-un-cruce-historico-ante-racing-por-la-copa-argentina-2027",
-        "date": "Tue, 22 Dec 2026 20:21:08 GMT",
-        "summary": "El Albinegro se enfrentará a la Academia en los 32avos de final del certamen nacional.",
-        "image": "https://elcordillerano-s3.cdn.net.ar/s3i233/2026/12/elcordillerano/images/02/91/39/2913904_b8739b0fce5e72525a12c94919acf9e13c09da9b30b0203afd5c9cdb3c08d45c/lg.webp?_v=v3-1222"
-      },
-      {
-        "title": "Se sorteó la Copa Argentina 2027 y Cipolletti se enfrentará a un grande de Avellaneda - MejorInformado.com",
-        "source": "MejorInformado.com",
-        "url": "https://www.mejorinformado.com/deportes/sorteo-copa-argentina-2027-cipolletti-enfrenta-grande-avellaneda_1797905155",
-        "date": "Tue, 22 Dec 2026 19:24:46 GMT",
-        "summary": "Se llevó a cabo el sorteo de la copa nacional del fútbol argentino para el año que viene y el Albinegro ya tiene rival: jugará ante Racing en los 32avos.",
-        "image": "https://pxcdn.mejorinformado.com/mejorinformado/122026/1797966642339/cipolletti-vs-racing-jpg..jpg?cw=1200&ch=630"
-      },
-      {
-        "title": "Cipolletti enfrentará a Racing en un histórico partido por la Copa Argentina 2027 - Diario Neuquino",
-        "source": "Diario Neuquino",
-        "url": "https://diarioneuquino.com.ar/cipolletti-enfrentara-a-racing-en-un-historico-partido-por-la-copa-argentina-2027/",
-        "date": "Tue, 22 Dec 2026 19:07:48 GMT",
-        "summary": "El Albinegro conoció su rival para los 32avos de final y volverá a enfrentarse con la Academia después de décadas. Cipolletti enfrentará a Racing Club de Avellaneda en los 32avos de final de la Copa Argentina 2027. El emparejamiento quedó definido durante el sorteo realizado este martes en el predio Lionel Andrés Messi de Ezeiza. […]",
-        "image": "https://diarioneuquino.com.ar/wp-content/uploads/2026/12/copa-argentina2.png"
-      },
-      {
-        "title": "Copa Argentina 2027: Cipolletti jugará contra Racing en 32avos - NoticiasNQN",
-        "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/22/365836-copa-argentina-2027-cipolletti-jugara-contra-racing-en-32avos",
-        "date": "Tue, 22 Dec 2026 18:23:31 GMT",
-        "summary": "El Albinegro enfrentará a la Academia en los 32avos de final. El equipo rionegrino, que viene de ascender a la Primera Nacional, todavía espera la fecha y la sede del partido.",
-        "image": "https://cdn4.noticiasnqn.com.ar/s4/2026/12/22/noticiasnqn/images/30/30/303043_227c0d0a2da83ad7163bbf2d462976b1e642e53491d96d64124a4d5800c43b5f/lg.webp?_v=v3-245"
       }
     ],
     "sports_argentina": [
       {
-        "title": "NBA en Navidad: partidos, horarios y dónde ver en vivo - MinutoUno",
-        "source": "MinutoUno",
-        "url": "https://www.minutouno.com/deportes/nba-navidad-partidos-horarios-y-donde-ver-vivo-n6359505",
-        "date": "Thu, 24 Dec 2026 17:32:00 GMT",
-        "summary": "La NBA en Navidad tendrá cinco partidos el 25 de diciembre: arranca a las 14 con Knicks-Spurs y LeBron James puede reencontrarse con los Lakers.",
-        "image": "https://media.minutouno.com/p/68942c82b9f3573faeb7479150f26c7b/adjuntos/150/imagenes/043/854/0043854564/1200x675/smart/lebron-james-2.jpg"
+        "title": "Razones de sobra para brindar: los equipos del fútbol argentino que levantaron copas en el 2026 - Agencia Noticias Argentinas",
+        "source": "Agencia Noticias Argentinas",
+        "url": "https://noticiasargentinas.com/deportes/razones-de-sobra-para-brindar--los-equipos-del-futbol-argentino-que-levantaron-copas-en-el-2026_a6b2d4875646f63353c82e12c",
+        "date": "Fri, 25 Dec 2026 00:16:41 GMT",
+        "summary": "Finalizó la actividad en el 2026, con muchísimos equipos que pudieron gritar campeón.",
+        "image": "https://alpha-app.tadevel-cdn.com/hostname/noticiasargentinas.com/api/v1/image/article/6b2d4875646f63353c82e12c/facebook?v=3ce24aceee9c56ae32bc370140971205&s=f1efa69e3a73e581854bb209eb2956de"
       },
       {
-        "title": "El equipo ideal de 2026 según ESPN.com: los mejores del fútbol argentino - ESPN Argentina",
-        "source": "ESPN Argentina",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdkRQQ1A2VG5UcmVDY01jaEhGaExEd2lSNEhTMUU5azR6M293R19JSndtVERRUzh2VVpIcml5NkJtUW5FYWhLQlkycGY3Z0ZOM3BfbDNmeTN4Y1JDaC1Da0VuNU0yOEZoR3pBWGwxb2lhRHlEUWFEa0JtMWVyY2l3R1ZWTWlqNEpNUjV0VnBWRExZVF9VU2Z5Y0x0dWF0RVlJVmJVY3RlU2FOV1kwT0xVNVBTWm9KaUY0MnctRHVXMnVhemNRMUNrc1c3TQ?oc=5",
-        "date": "Thu, 24 Dec 2026 17:14:21 GMT",
-        "summary": "El equipo ideal de 2026 según ESPN.com: los mejores del fútbol argentino    ESPN Argentina"
+        "title": "Preocupación en la selección argentina de básquet: Facundo Campazzo se fracturó una costilla y estará varia... - Rosario3",
+        "source": "Rosario3",
+        "url": "https://www.rosario3.com/deportes/preocupacion-en-la-seleccion-argentina-de-basquet-facundo-campazzo-se-fracturo-una-costilla-y-estara-varias-semanas-afuera-20261224-0058.html",
+        "date": "Thu, 24 Dec 2026 23:27:00 GMT",
+        "summary": "El base cordobés sufrió una fractura en la décima costilla izquierda y se perderá el clásico del Real Madrid ante Barcelona. Aunque el club español no precisó los plazos de recuperación, las primeras estimaciones hablan de entre tres y seis semanas. También está lesionado Gabriel Deck y ambos apuntan a llegar a la próxima ventana de Eliminatorias",
+        "image": "https://www.rosario3.com/__export/1798142029120/sites/rosario3/img/2026/12/24/campazzo.jpg_928314580.jpg"
       },
       {
-        "title": "Elian Centeno en el quinteto ideal de la Liga Nacional de Basquetbol - Líder en deportes",
-        "source": "Líder en deportes",
-        "url": "https://www.liderendeportes.com/basketball/elian-centeno-en-el-quinteto-ideal-de-la-liga-nacional-de-basquetbol/",
-        "date": "Thu, 24 Dec 2026 17:10:44 GMT",
-        "summary": "El ala-pívot venezolano de Regatas Corrientes brilló con efectividad perfecta en la pintura frente a La Unión de Formosa",
-        "image": "https://www.liderendeportes.com/wp-content/uploads/2026/12/Elian-Centena.jpg"
+        "title": "Todas las finales que tendrá el fútbol argentino en 2027: qué equipos las disputarán y cuándo se jugarían - https://santafedeportivo.com.ar/",
+        "source": "https://santafedeportivo.com.ar/",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZS1KV1BwX2Yza0FvdmVwZ1lZT1VLUmNBR3pubGZLdlFjNVdDM05BRzd4cUJBc010cHM1ZlFWZ1I1VDFHMWJsSnFUd3JNRThhTGpiWTIxR2NWS1pDemJsT3YycDVOMFRnd2xzcWdWZDhGcDQyTVJCNlVpRW9FZEM0VW95Zk1UWFl4V3dfRXlNd2xHQVQ1RVVYaE9ONm1MRTNhb0FwV2p6NEhNdnFYTEVwRW45SGsyQ3hxWWZYQkRPdlVST1JzdWFoR3U0N2dqLW9CYmNmc1NPbDhMQ011ejhES1l3?oc=5",
+        "date": "Thu, 24 Dec 2026 23:16:27 GMT",
+        "summary": "Todas las finales que tendrá el fútbol argentino en 2027: qué equipos las disputarán y cuándo se jugarían    https://santafedeportivo.com.ar/"
       },
       {
-        "title": "Quintana Roo | Ana Ramírez | Turismo sobre hielo, novedad que ofrece Cancún a atletas de hockey - La Jornada Maya",
-        "source": "La Jornada Maya",
-        "url": "https://www.lajornadamaya.mx/quintana-roo/272371/turismo-sobre-hielo-novedad-que-ofrece-cancun-a-atletas-de-hockey",
-        "date": "Thu, 24 Dec 2026 16:59:14 GMT",
-        "summary": "Cancún proyecta consolidar el turismo deportivo en hielo para 2027 con eventos internacionales y figuras de la NHL.",
-        "image": "https://img.lajornadamaya.mx/turismojielo2412.png"
+        "title": "Godoy Cruz sacó el hockey y prendió la alarma en el ambiente patinero - Del Sur Diario",
+        "source": "Del Sur Diario",
+        "url": "https://delsurdiario.com/deportes/godoy-cruz-saco-el-hockey-y-prendio-la-alarma-en-el-ambiente-patinero",
+        "date": "Thu, 24 Dec 2026 22:36:42 GMT",
+        "summary": "El Comité Nacional Técnico rechazó la decisión del club mendocino y pidió que la revisen. Dijo que el impacto alcanza a cientos de chicos y chicas.",
+        "image": "https://telesolweb-proxy.sapiamedios.com/storage/v1/render/image/public/articles/articles/de9066ab-f067-4756-8ca1-6efa2d2d71e5.webp?width=1200&height=630&resize=cover&quality=80"
       },
       {
-        "title": "Atlético Tucumán y Deportivo Madryn disputarán el partido más largo de la Liga Profesional 2027 - Cadena 3 Argentina",
+        "title": "Godoy Cruz eliminó el hockey sobre patines y hubo rechazo institucional - El Zonda",
+        "source": "El Zonda",
+        "url": "https://www.diarioelzondasj.com.ar/deportes/godoy-cruz-elimino-el-hockey-sobre-patines-y-hubo-rechazo-institucional",
+        "date": "Thu, 24 Dec 2026 22:36:42 GMT",
+        "summary": "El Comité Nacional Técnico expresó su desacuerdo con la medida del club mendocino y pidió revisarla. Señaló el impacto deportivo y social de la baja.",
+        "image": "https://telesolweb-proxy.sapiamedios.com/storage/v1/render/image/public/articles/articles/de9066ab-f067-4756-8ca1-6efa2d2d71e5.webp?width=1200&height=630&resize=cover&quality=80"
+      },
+      {
+        "title": "Navidad a puro básquet: los 5 partidos de la NBA, los horarios de Argentina y dónde verlos - Los Andes",
+        "source": "Los Andes",
+        "url": "https://www.losandes.com.ar/deportes/navidad-puro-basquet-los-5-partidos-la-nba-los-horarios-argentina-y-donde-verlos-n6019096",
+        "date": "Thu, 24 Dec 2026 21:05:00 GMT",
+        "summary": "Los Knicks abrirán la jornada ante San Antonio y el último encuentro comenzará durante la madrugada del sábado en nuestro país.",
+        "image": "https://media.losandes.com.ar/p/95b6e79506f5cd5feb4ed66459d03591/adjuntos/368/imagenes/100/779/0100779065/1200x675/smart/navidad-pura-nba.png"
+      },
+      {
+        "title": "Atlético Tucumán y Deportivo Madryn protagonizarán el viaje más largo de la Liga Profesional - Cadena 3 Argentina",
         "source": "Cadena 3 Argentina",
-        "url": "https://www.cadena3.com/noticia/deportes/atletico-tucuman-y-deportivo-madryn-disputaran-el-partido-mas-largo-de-la-liga-profesional-2027_624668",
-        "date": "Thu, 24 Dec 2026 16:39:32 GMT",
+        "url": "https://www.cadena3.com/noticia/futbol/atletico-tucuman-y-deportivo-madryn-protagonizaran-el-viaje-mas-largo-de-la-liga-profesional_624668",
+        "date": "Thu, 24 Dec 2026 19:30:33 GMT",
         "summary": "La distancia entre Atlético Tucumán y Deportivo Madryn es de 1.774,5 kilómetros en línea recta y 1.950 por carretera, marcando un récord en la Liga Profesional de Fútbol Argentino.",
         "image": "https://images-tools.cadena3.com/tools/r/c624c67d-46ee-4772-80d2-13d4d0037c89.jpg?width=1200&height=673"
-      },
-      {
-        "title": "“Fue premeditado”: la dura acusación del presidente de la Federación de Ajedrez por el escándalo con Faustino Oro en los Premios Olimpia - TN",
-        "source": "TN",
-        "url": "https://tn.com.ar/deportes/polideportivo/2026/12/24/fue-premeditado-la-dura-acusacion-del-presidente-de-la-fada-por-el-escandalo-con-faustino-oro-en-los-premios-olimpia/",
-        "date": "Thu, 24 Dec 2026 15:52:07 GMT",
-        "summary": "Mario Petrucci habló con TN y aseguró que el error no fue involuntario. Aceptó las disculpas del Círculo de Periodistas Deportivos y celebró que se reconozca al joven ajedrecista como corresponde.",
-        "image": "https://tn.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2FTNS324122026123914722404540-1798127488.jpg?auth=9947a722cdd46be6bca0a4baf683a638df22c4cf9b1faeb230ea3d37a6a6358e&width=1023"
-      },
-      {
-        "title": "Marcelo Salas cumple 52 años: el Matador que dejó su huella en River y en el fútbol mundial - Cadena 3 Argentina",
-        "source": "Cadena 3 Argentina",
-        "url": "https://www.cadena3.com/noticia/futbol/marcelo-salas-cumple-52-anos-el-matador-que-dejo-su-huella-en-river-y-en-el-futbol-mundial_624580",
-        "date": "Thu, 24 Dec 2026 14:13:15 GMT",
-        "summary": "El delantero chileno nació en Temuco el 24 de diciembre de 1974. Fue campeón en Argentina e Italia y marcó cuatro goles en el Mundial de Francia 1998.",
-        "image": "https://images-tools.cadena3.com/tools/r/823d6a6b-5564-4795-82ec-e50bdd6a4684.jpg?width=1200&height=798"
       }
     ],
     "sports_world": [
       {
-        "title": "Cancún apuesta por el turismo sobre hielo para atraer a atletas de hockey - News San Miguel",
-        "source": "News San Miguel",
-        "url": "https://newssanmiguel.com.mx/recomendamos/turismo/ana-ramirez-destaca-el-turismo-sobre-hielo-la-nueva-apuesta-de-cancun-para-atraer-a-atletas-de-hockey/",
-        "date": "Thu, 24 Dec 2026 18:06:34 GMT",
-        "summary": "Ana Ramírez impulsa el turismo sobre hielo en Cancún con una propuesta innovadora para atraer a atletas y aficionados al hockey.",
-        "image": "https://newssanmiguel.com.mx/wp-content/uploads/2026/12/Ana-Ramirez-destaca-el-turismo-sobre-hielo-la-nueva-apuesta-de-Cancun-para-atraer-a-atletas-de-hockey.jpg"
+        "title": "La agenda de la TV del viernes: la maratón “extra large” de Lavecchia y toda la acción de la NBA - La Nación",
+        "source": "La Nación",
+        "url": "https://www.lanacion.com.ar/deportes/basquetbol/la-agenda-de-la-tv-del-viernes-la-maraton-extra-large-de-lavecchia-y-toda-la-accion-de-la-nba-nid24122026/",
+        "date": "Fri, 25 Dec 2026 00:56:00 GMT",
+        "summary": "La actividad deportiva en el día de la Navidad, disponible a través de las pantallas",
+        "image": "https://www.lanacion.com.ar/resizer/v2/san-antonio-spurs-y-new-york-knicks-disputaran-G3HOSR5LJVGWHBRCFVLUCJ6RUM.jpg?auth=989ba02a637cffd5d934c0feb3e01f18f19c0cc5e8fa0e161aebb2c9b997dc34&width=1200&height=800&quality=70&smart=true"
       },
       {
-        "title": "Colapinto cambió la Fórmula 1 por el TC: se subió a un Mustang y giró más de 20 vueltas en San Nicolás - La Gaceta",
-        "source": "La Gaceta",
-        "url": "https://www.lagaceta.com.ar/nota/1168364/deportes/colapinto-cambio-formula-1-tc-se-subio-mustang-giro-mas-20-vueltas-san-nicolas.html",
-        "date": "Thu, 24 Dec 2026 17:46:09 GMT",
-        "summary": "El piloto de Alpine aprovechó sus vacaciones para probar el auto de Gabriel Gandulia, que debutará en la categoría en 2027.",
-        "image": "https://img.lagaceta.com.ar/fotos/notas/2026/12/18/de-vacaciones-colapinto-pasara-fiestas-argentina-antes-volver-enstone-enero-1167591-152442.jpg"
+        "title": "NBA HOY: Partidos de Navidad 2026, horarios y canales de transmisión - Estadio Deportes",
+        "source": "Estadio Deportes",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU29VSU43UFhKOG1rZ1VCQWo5ZjVtd2czUmZTMHNEbHBRRDk5VWM1WVkxaUtkRDByLUpWLWZEWFZmZi1pVDV0aU9HaExoRTJaTEw4ZlI2V2piR1RZd01HNGdLRk1kVU9SaE5lT3Z6aGg0aFc3MmpnQXRnVHpqUUhYUEU3UEpjZXZ2NWtJY05fbjZNMHVMdXppY0R4WE9KUVJnQm9jVE5jUWhNd1FSdVdwNHkwYTEtblJ2U3FPVERiN05za291Y01aU0FB?oc=5",
+        "date": "Fri, 25 Dec 2026 00:47:37 GMT",
+        "summary": "NBA HOY: Partidos de Navidad 2026, horarios y canales de transmisión    Estadio Deportes"
       },
       {
-        "title": "NBA: cómo llegan los diez equipos que jugarán en Navidad 2026 - 365Scores",
-        "source": "365Scores",
-        "url": "https://www.365scores.com/es/news/nba-como-llegan-los-diez-equipos-navidad/",
-        "date": "Thu, 24 Dec 2026 17:41:37 GMT",
-        "summary": "Repasa cómo llegan los diez equipos de la NBA a la jornada de Navidad 2026: récords, rachas, horarios de Chile y las claves de cada partido.",
-        "image": "https://www.365scores.com/es/news/wp-content/uploads/2026/05/GettyImages-1530809233-1024x818.jpg"
+        "title": "¿Cuánto costará ir a la cancha en el fútbol argentino en 2027? - Página|12",
+        "source": "Página|12",
+        "url": "https://www.pagina12.com.ar/2026/12/24/cuanto-costara-ir-a-la-cancha-en-el-futbol-argentino-en-2027/",
+        "date": "Thu, 24 Dec 2026 23:14:57 GMT",
+        "summary": "Suben los precios de las populares",
+        "image": "https://www.pagina12.com.ar/resizer/v2/MQZDEMRXGAYWKMJXMMYTGM3DGQ.jpg?smart=true&auth=e09882938066479463f8cfceda7f1bdeb5cb13b0bb0e59587570f36e89b5faf1&width=1200&height=630"
       },
       {
-        "title": "Zaragoza, sede de la Copa de la Reina Iberdrola y las Minicopas 2027 de hockey en línea - Aragón Play",
-        "source": "Aragón Play",
-        "url": "https://www.aragonplay.es/aragondeporte/otros-deportes/zaragoza-sede-copa-reina-iberdrola-minicopas-2027-hockey-linea.html",
-        "date": "Thu, 24 Dec 2026 17:40:31 GMT",
-        "summary": "Las tres competiciones se celebrarán del 22 al 24 de enero en el CDM San Juan de Mozarrifar",
-        "image": "https://imagenes.aragonplay.es/files/og_thumbnail/uploads/2026/12/24/6b2d5902c063a.jpeg"
+        "title": "Godoy Cruz sacó el hockey y prendió la alarma en el ambiente patinero - Del Sur Diario",
+        "source": "Del Sur Diario",
+        "url": "https://delsurdiario.com/deportes/godoy-cruz-saco-el-hockey-y-prendio-la-alarma-en-el-ambiente-patinero",
+        "date": "Thu, 24 Dec 2026 22:36:42 GMT",
+        "summary": "El Comité Nacional Técnico rechazó la decisión del club mendocino y pidió que la revisen. Dijo que el impacto alcanza a cientos de chicos y chicas.",
+        "image": "https://telesolweb-proxy.sapiamedios.com/storage/v1/render/image/public/articles/articles/de9066ab-f067-4756-8ca1-6efa2d2d71e5.webp?width=1200&height=630&resize=cover&quality=80"
       },
       {
-        "title": "\"Sí, para toda la vida\": El matrimonio que enamora al fútbol chileno - TVN",
-        "source": "TVN",
-        "url": "https://www.tvn.cl/deportes/futbol-nacional/si-para-toda-la-vida-el-matrimonio-que-enamora-al-futbol-chileno",
-        "date": "Thu, 24 Dec 2026 17:30:00 GMT",
-        "summary": "Nicolás Fernández, lateral derecho de Universidad de Chile, anunció su compromiso con Javiera Contreras, cirujana dentista.",
-        "image": "https://www.tvn.cl/tvn/site/artic/20261224/imag/foto_0000000820261224143126/nicofernandez.jpg"
+        "title": "Godoy Cruz eliminó el hockey sobre patines y hubo rechazo institucional - El Zonda",
+        "source": "El Zonda",
+        "url": "https://www.diarioelzondasj.com.ar/deportes/godoy-cruz-elimino-el-hockey-sobre-patines-y-hubo-rechazo-institucional",
+        "date": "Thu, 24 Dec 2026 22:36:42 GMT",
+        "summary": "El Comité Nacional Técnico expresó su desacuerdo con la medida del club mendocino y pidió revisarla. Señaló el impacto deportivo y social de la baja.",
+        "image": "https://telesolweb-proxy.sapiamedios.com/storage/v1/render/image/public/articles/articles/de9066ab-f067-4756-8ca1-6efa2d2d71e5.webp?width=1200&height=630&resize=cover&quality=80"
       },
       {
-        "title": "NBA: Los Celtics vencen a los Blazers; Knicks cae ante el Jazz - quiero tv",
-        "source": "quiero tv",
-        "url": "https://quierotv.mx/2026/12/24/nba-los-celtics-vencen-a-los-blazers-knicks-cae-ante-el-jazz",
-        "date": "Thu, 24 Dec 2026 17:25:00 GMT",
-        "summary": "NBA: Los Celtics vencen a los Blazers; Knicks cae ante el Jazz    quiero tv",
-        "image": "https://storage-multimedia-easytech.sfo3.digitaloceanspaces.com/quierotv-mx/uploads/2026/12/Los-Celtics-vencen-a-los-Blazers-Knicks-cae-ante-el-Jazz.jpg"
+        "title": "El fútbol lloró con dolorosas muertes: las figuras que nos dejaron en 2026 - www.laprensa.hn",
+        "source": "www.laprensa.hn",
+        "url": "https://www.laprensa.hn/fotogalerias/deportes/futbol-lloro-dolorosas-muertes-figuras-nos-dejaron-2026-futbolistas-fallecidos-EB33017245",
+        "date": "Thu, 24 Dec 2026 21:54:00 GMT",
+        "summary": "El fútbol se vistió de luto a lo largo del año y estos futbolistas murieron en 2026.",
+        "image": "https://www.laprensa.hn/binrepository/1600x1200/0c0/1600d1200/none/11004/GMDY/muertes-2026-resumen0_16502290_20261224160619.jpg"
       },
       {
-        "title": "Con mayoría de juveniles, se reveló el top 10 de los jugadores más caros del fútbol argentino - La Gaceta",
-        "source": "La Gaceta",
-        "url": "https://www.lagaceta.com.ar/nota/1168348/deportes/con-mayoria-juveniles-se-revelo-top-10-jugadores-mas-caros-futbol-argentino.html",
-        "date": "Thu, 24 Dec 2026 17:00:18 GMT",
-        "summary": "Transfermarkt actualizó las cotizaciones después del Clausura y dejó un podio marcado por el peso de Boca y River. Quién encabeza el ranking, qué figura sufrió la única baja y la lista completa.",
-        "image": "https://img.lagaceta.com.ar/fotos/notas/2026/12/24/asi-quedo-top-10-jugadores-mas-caros-futbol-argentino-casi-todos-son-juveniles-1168348-135856.jpg"
+        "title": "NBA Today: Christmas Special (24/12/26) - Stream en vivo - ESPN Deportes",
+        "source": "ESPN Deportes",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlNVQjB0R2I2RlNXaTVOVDM4MTBpbGlhNjBrTC1QRHBBVUItRVA4TjFIU0NjWWQzSnhkZmpTdTNGeWtHNUNMTzN0SVdVREcyREc5YWRDYVlqbURVbkpUX2I2RnMxVnZtTXlEeEVHc3d1cEtMcWxBNFozck9WMzVKbUllYUV0LUYxRUxvR0RCLXcwWkgtUVNWZEJnYlNrNnc2clA2QzJzelQ5RmtJLXJDSkhhN1FMTUFwc2xucg?oc=5",
+        "date": "Thu, 24 Dec 2026 21:00:09 GMT",
+        "summary": "NBA Today: Christmas Special (24/12/26) - Stream en vivo    ESPN Deportes"
       }
     ],
     "seny": [
