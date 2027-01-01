@@ -1,8 +1,32 @@
 {
-  "updated": "01/01/2027 10:31 UTC",
+  "updated": "01/01/2027 19:17 UTC",
   "sections": {
     "local": [],
     "rionegro": [
+      {
+        "title": "Rige alerta amarilla por tormentas en la región - LCR Diario Digital",
+        "source": "LCR Diario Digital",
+        "url": "https://www.lcr.com.ar/noticias/2027/01/01/63324-rige-alerta-amarilla-por-tormentas-en-la-region",
+        "date": "Fri, 01 Jan 2027 14:48:07 GMT",
+        "summary": "El Servicio Meteorológico Nacional anticipa tormentas de variada intensidad durante la tarde y noche del 1 y 2 de enero. La advertencia alcanza a Villa Regina, Chichinales, Godoy, Huergo, Mainqué, Cervantes y Valle Azul. No se descartan lluvias intensas, granizo y fuertes ráfagas de viento.",
+        "image": "https://lcr-s3.cdn.net.ar/s3i233/2027/01/lcr/images/02/92/45/2924568_765d0ed6633f6abd71e5963a6f4f3c48aaed7b69f91419f57022cbd9bd0a4224/lg.webp?_v=v3-107"
+      },
+      {
+        "title": "Más de 400 trabajadores mantienen a Río Negro conectado kilómetro a kilómetro - ANR :: Agencia de Noticias Roca",
+        "source": "ANR :: Agencia de Noticias Roca",
+        "url": "https://www.anroca.com.ar/noticias/2027/01/01/239784-mas-de-400-trabajadores-mantienen-a-rio-negro-conectado-kilometro-a-kilometro",
+        "date": "Fri, 01 Jan 2027 13:10:36 GMT",
+        "summary": "Con siete delegaciones y talleres propios, Vialidad Rionegrina garantiza la transitabilidad y seguridad en 7.000 kilómetros de rutas.",
+        "image": "https://anroca-s3.cdn.net.ar/s3i233/2027/01/anroca/images/02/92/44/2924428_f90f0832a64c07b5865dbd76e306deeedfa13c18f92edfde61bf8b57d4539351/lg.webp?_v=v3-117"
+      },
+      {
+        "title": "Comienza el 2027 con calor intenso y alerta de tormentas en Río Negro - ANR :: Agencia de Noticias Roca",
+        "source": "ANR :: Agencia de Noticias Roca",
+        "url": "https://www.anroca.com.ar/noticias/2027/01/01/239769-comienza-el-2027-con-calor-intenso-y-alerta-de-tormentas-en-rio-negro",
+        "date": "Fri, 01 Jan 2027 10:44:43 GMT",
+        "summary": "Este viernes 1 de enero llega con máximas de hasta 36 °C y ráfagas fuertes en los valles. Hacia la tarde y el fin de semana aumenta la inestabilidad en gran parte de la provincia.",
+        "image": "https://anroca-s3.cdn.net.ar/s3i233/2027/01/anroca/images/02/92/43/2924359_134d9388c6a8f3771e1352cfa90924c4f8b64946ebc86a5e23e1605a2943210c/lg.webp?_v=v3-117"
+      },
       {
         "title": "Cuánto dinero movilizó Bariloche a la Carta entre productores de Río Negro: el dato económico que dejó 2026 - Noticias de Bariloche",
         "source": "Noticias de Bariloche",
@@ -40,95 +64,72 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUmMwOGJ5NVpyRzlLTWt6Yi1JRXkxNXphSWFGSDRrcXhITEpLQmlleHl2R3dfSUM5cGhGV0JLWFVWeE84YlZ4bVVVa1B0MVMtdFZGVUxMeVlSSEI2VU1mWjQydWlpY3RFc3FnWEdESHVDeDdWaVlCNXI3OUxrUEE1TU1fVGc1OXE2ODI2Z2txSXlxTGhEeE1zMjVkM2ZyS1NUU1pwVDdNN3hORVpTdTZsOU45Z2tHQ3lnY0Q4UHliMNIBxAFBVV95cUxPN1I2V09kY3NVaTFWR1hQeF93bmJuZzNsdG9OX0t3RHllN2x6aWlaNlp0NXBNZ2JiZlFROExOdVJJakRiZG94ZjY1RG9ULTVVZE5YYjd0TF8xVkVQalg0aEUyTEZ4RUg4dXFzcmVDUXl5ZXZjQ2ZocmFNbGdFT3hZWlVKYzZ2Wk81dnJ1Uk1XSExJaFdLTGdsZFRLTFBuaWdFUHQtWVpuMndfNUJoS1ZGMWpQNHF1ZFlGZ01zazlpbUZoRE0w?oc=5",
         "date": "Thu, 31 Dec 2026 02:59:01 GMT",
         "summary": "Río Negro incorporó 279 policías y reforzará la seguridad en Bariloche y El Bolsón    Noticias de Bariloche"
-      },
-      {
-        "title": "Mesa afuera o adentro: así estará el tiempo en Río Negro este 31 de diciembre - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVzY1OTd1TTlVZ3RGbFliSm9NQnFSenJobHF0dVJRSm9tSG5nZE5paGNhalphTjdUUE9MZlNGUW93Y2VxZjFQQkNlejl6XzByOEt2WHZOcFFnN29EeWZoV2lJZlZmaWRGOV9ESjlPcUhuaGNleTBud3BjX0JoSDFabFNCTkxSeWZhVHMxVnZEMExMU2k4a1c5Nks3a2MwRG9Qa195ZmVtSWxRR1M4cUtYdFVISEZ4UzRseWtqMUxETUZZcWtZeUgwVNIBzgFBVV95cUxNMXcwX0FiTUNtQkttVUNzU1dQZ3NmV3lORzA0bXYtVS1XNjlxeDVJV1E5N2hSendXUjJNS1RpM284enNrNHZ6YUw0NmczN1lTVFJVa3o0RURub1NHNlYxZVlxV2x1azVCamp5alRDVGYwTDhlbmVHc0F6OWhlYkZuekQzR1llR0l2bVg5S3d4Z2tLU1hMdzlaVmlDb3N2eUZwQ1R2VDNFZ3lKQl9OMlF2YU8wbUc1d01mQmNyYjVyNFRLc3UydnRjd1FvLWxKdw?oc=5",
-        "date": "Thu, 31 Dec 2026 02:12:22 GMT",
-        "summary": "Mesa afuera o adentro: así estará el tiempo en Río Negro este 31 de diciembre    ANR :: Agencia de Noticias Roca",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/92/32/2923208_6e7d6cff614fc7799fc3b0d2c9800b6fa8d83990b2b2f804f8e53c0b7ddec7b0/lg.webp?_v=v3-117"
-      },
-      {
-        "title": "Weretilneck apuesta a un gran frente provincial para consolidar el rumbo de Río Negro - ANR :: Agencia de Noticias Roca",
-        "source": "ANR :: Agencia de Noticias Roca",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT0lDeWptTWpKc21vWlVsNFpfQlE1a1BZdnBDRGhDWkdjelZCdTktZnZQVTcxREtIZmdRYVVnWlBFaEt6VE5DSGRuU2R0QnRySHNXOXNjcFUxNXFnaUEzMzl1dUUwdWphX1U5RTlaZHZEbVQzVURKTnhyTHpBWnZpSUVBSXdMb3I4SThXbmY0VGdQTVZTYmFabzUyZkxNWmVIQzQ0Tllad2VxN2F5UU9qd3A1YmtvTC1kMFJwOTNFMFRDXzI1UWdDeHBmQ19Kblo1aTZFTtIB2gFBVV95cUxOd3JfNk81YTZGS0VuWUxVNzl3ZjZtZEJNcDZMTVJwMnlEdlZ3QWdUYUFMb3JYb1NWV3g4cHNNVDUyMXhGckRPaEF6TENIaVplWXRDSEZ1NjdSU0k5d2RoU0R3SE1vaVNsWDkwU25hcWZ6SW53UDM0MmpBWkZscDZ5LUF3UE5Qa2prTVBxX25sbWVNQnlYSDFqUDlWWXdNTm5JaTRsZDNIeFFuMnRqTWxzaWVCYWVwX0E0dmFSMEpuTnltWC0yYkZyT29uQUpNVEdZZG9nSGhXZVcxQQ?oc=5",
-        "date": "Wed, 30 Dec 2026 23:10:22 GMT",
-        "summary": "Weretilneck apuesta a un gran frente provincial para consolidar el rumbo de Río Negro    ANR :: Agencia de Noticias Roca",
-        "image": "https://anroca-s3.cdn.net.ar/s3i233/2026/12/anroca/images/02/92/30/2923081_39357a3d1994a5c0f851d9be4d938978f45cc474bff52cb1b2268a2f94a2abcf/lg.webp?_v=v3-117"
-      },
-      {
-        "title": "El gobernador de Río Negro analizó la seguridad en Bariloche y anunció una reunión con el Municipio - Noticias de Bariloche",
-        "source": "Noticias de Bariloche",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXpMVDBERVV2anpUSzJvWC12eFJHQWZJY3FsRXpkcm12S3dhS0dxbjdNZmdDTE5aRmNTVU1XRFhlamxwdXBoZjFXMGlENWVkUUNpWHJfSnE3Y3d0aUQ2UXA4R3k0SDlPeDRtYWowT0JjY1Y1eDVnazNJZlEzcl84bzZCRFprRVdQRGVSeVg3YndYLW55NVpIek5ucGgxdnY2c1U0bVZKaUdrTU80SXMxMEdELWVtVE52MlFXQVNwNVIzQU1jV3RiRm5zX1NsaldWMEVnLVhR0gHbAUFVX3lxTE1oNHkxcHNtc2xNQWRseU1Talh0MlZXdGpnSTh3WGgzbVJmYkE1Y0pYS0haemN2d2RQbV8wRjdYNjVUX0hrREo2Vk5Wb2lHRE5KenIwa1FXbDktZXp5VURMVFhIMTc0Z0NFTkNqcUtubmdSTk1LU245LWtpODdaYzZWSHpjSFBWQ09GUzdOYWlHRC01Vzh0eklOT3ZzWmVnSTZGdzM4TTVPQ095QlJOYUJJX0o5U1FVRi1fN1dCTWhVbTRrSGpmS1NDdElxXzBON3cxb29KNV9KaEU1cw?oc=5",
-        "date": "Wed, 30 Dec 2026 21:33:45 GMT",
-        "summary": "El gobernador de Río Negro analizó la seguridad en Bariloche y anunció una reunión con el Municipio    Noticias de Bariloche"
       }
     ],
     "neuquen": [
       {
+        "title": "Nicolás Vaamonde lanzó su campaña por la intendencia de Neuquén por CUMPLIR - NQN3",
+        "source": "NQN3",
+        "url": "https://nqn3.com/actualidad/nicolas-vaamonde-lanzo-su-campana-por-la-intendencia-de-neuquen-por-cumplir.htm",
+        "date": "Fri, 01 Jan 2027 17:04:32 GMT",
+        "summary": "Noticias de la provincia de neuquen",
+        "image": "https://nqn3.com/galeria/fotos/2027/01/01/o_1798823516.jpg"
+      },
+      {
+        "title": "1 de Enero con alerta por tormentas y calor extremo en siete provincias - Enterate Noticias",
+        "source": "Enterate Noticias",
+        "url": "https://www.enteratenoticias.com.ar/actualidad/1-de-enero-con-alerta-por-tormentas-y-calor-extremo-en-siete-provincias/",
+        "date": "Fri, 01 Jan 2027 13:14:58 GMT",
+        "summary": "El 2027 arrancó con alertas amarillas por tormentas fuertes y temperaturas extremas en siete provincias argentinas. Así lo informó el Servicio Meteorológico Nacional (SMN) para la jornada de este viernes. En tres de ellas coinciden ambas advertencias. El organismo nacional anticipó que los fenómenos meteorológicos podrían ocasionar daños e interrup",
+        "image": "https://www.enteratenoticias.com.ar/wp-content/uploads/2026/09/tormenta-tucuman.webp"
+      },
+      {
+        "title": "Sobisch y Gloria Ruiz, una suma que resta - Diariamente Neuquén",
+        "source": "Diariamente Neuquén",
+        "url": "https://www.diariamenteneuquen.com.ar/noticias/2027/01/01/24678-sobisch-y-gloria-ruiz-una-suma-que-resta",
+        "date": "Fri, 01 Jan 2027 13:04:09 GMT",
+        "summary": "Si habilitan a Desarrollo Ciudadano, el ex gobernador llevará a este partido como colectora. Ruiz afronta un proceso judicial",
+        "image": "https://diariamenteneuquen-s3.cdn.net.ar/s3i233/2027/01/diariamenteneuquen/images/02/92/44/2924429_f80bc32706953b4e186185486f99a52194e245b5e2feb8ebd3e4ecc65860d8bf/lg.webp?_v=v3-105"
+      },
+      {
         "title": "Riesgo de incendios en siete provincias durante el fin de año - Diario Crónica, Comodoro",
         "source": "Diario Crónica, Comodoro",
-        "url": "https://www.diariocronica.com.ar/actualidad/riesgo-de-incendios-en-siete-provincias-durante-el-fin-de-ano/",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1NJZGVNeGZmaktEamhWTzlwTjl2OTVBbTBTVjJJWFl4M1JfQk95aTRURExBRXFBd3BmN294U2RKdW1PWTFOeU1mUVVUMnQ4OXRoSmNZTXlPbWZpUm9pVUJtTmJoczhnSUpJa3RTUndCZ2pLM1ZuVVdlQWZJd1BrMzZXSGg3djE5cExPRE5YTXpSSVB1bmtvR0hUMEZFU0pUS3ZhT1VuaWI3d9IBoAFBVV95cUxQbC0yVVE3c1FCMVF3OWgyNUVvbXh3cnU2ZTJQTVR4NnNiR29vS3plcUR4anRBd3hwanFUSERSRGYwa3d0VVJ6Nmhza2lQSUxHXzlqa2ZDZXo0dnNfLXB5UWdJRHh5czNfNFhmTDRWcEREcmZRNEE4VENBYjYzRGFTMXZFeGo3b3hrVW5MWmZ4Q1dGNUxmWmUtbEFxN0JEZk44?oc=5",
         "date": "Thu, 31 Dec 2026 22:42:02 GMT",
-        "summary": "El reporte oficial rige del 29 de diciembre de 2026 al 1 de enero de 2027 en Chubut, R�o Negro, Neuqu�n, Mendoza, San Luis, La Pampa y Buenos Aires, junto con pautas preventivas y l�neas de aviso.",
+        "summary": "Riesgo de incendios en siete provincias durante el fin de año    Diario Crónica, Comodoro",
         "image": "https://www.diariocronica.com.ar/files/image/356/356064/6b36da99df3e2_600_315!.jpg?s=8cfa0fc3d7ead919c0c19061a5ee2f29&d=1798686000"
+      },
+      {
+        "title": "Obra pública, la clave de Rolando Figueroa 2027, aliado de Javier Milei - Urgente24",
+        "source": "Urgente24",
+        "url": "https://urgente24.com/actualidad/obra-publica-la-clave-rolando-figueroa-2027-aliado-javier-milei-n639565",
+        "date": "Thu, 31 Dec 2026 21:45:49 GMT",
+        "summary": "Rolando Figueroa es el gobernador envidiado por sus pares. Vaca Muerta hace la diferencia para Neuquén. Pero... siempre hay un pero.",
+        "image": "https://media.urgente24.com/p/9c2536e3664b1b64cb90e9ea4e20fe21/adjuntos/319/imagenes/003/467/0003467934/1200x675/smart/figueroa-milei.jpg"
+      },
+      {
+        "title": "Peligro de incendios en 7 provincias hasta el 1 de enero: rige alerta en Chubut, Río Negro y Neuquén - EQSnotas",
+        "source": "EQSnotas",
+        "url": "https://www.eqsnotas.com/actualidad/ano-nuevo-en-alerta--advierten-sobre-el-peligro-de-incendios-en-siete-provincias-del-pais_a6b3644e71946d1a68cdbe20d",
+        "date": "Thu, 31 Dec 2026 20:30:00 GMT",
+        "summary": "La vigencia se extiende del 29 de diciembre de 2026 al 1 de enero de 2027 en Chubut, Río Negro, Neuquén, Mendoza, San Luis, La Pampa y Buenos Aires. Conocé las medidas de prevención y dónde denunciar focos ígneos.",
+        "image": "https://eqsnotas-app.tadevel-cdn.com/hostname/www.eqsnotas.com/api/v1/image/article/6b3644e71946d1a68cdbe20d/facebook?v=10f4e0d0ef67ed89d210deb9ce66121a&s=8a16686de4d2760ebeaf040be5f457a4"
       },
       {
         "title": "Neuquén se encamina a cerrar el 2026 con superávit y abre el debate por un nuevo fondo soberano - Diario Río Negro",
         "source": "Diario Río Negro",
-        "url": "https://www.rionegro.com.ar/politica/neuquen-se-encamina-a-cerrar-el-2026-con-superavit-y-se-lanza-el-debate-para-crear-un-fondo-soberano-4854982/",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNHlrcmRiaTUxYmw3c1M0d3BOcjlvRUM2RDlFNEtqcjFSV3pPQnZTNDdZM1NZX1VpLVowTTZOVUdpaGh5aUNJemZvMGZDUUxfMi1BaTZWRDVWRkhzY1JXbE50RjNwV3pFTHpybU9CcjdQaFRLMjZtZmlzYkx2RE9WSndXZmx6Y0xKcWpILTdzNm5Bdm5tQWgyQ25LZHNRZ1RoeEtWeTNEOHBxRjFZcGRUU1M5WnJleUhoaUV3Y2NfdTBod1AzOG05cVhMMGZrTElGeV93aEl3RkRXSHkyRHo40gHnAUFVX3lxTE5xd0ZZTE5iZWVndkp2bnhDWXRhUnJqRjQ0VnNRd1BNd2VVYVhtcU1sRjBTeTMxeVdxQjlKREl4VnhYVV9CNlpNd1JHcjN5WFFVZUdoMEdRNzFxeHFVMjV2UzF2cWk5SmlmSjVLYjUyTjdtRUx4amtVb1l4b0xjZUEzdnluZFRxUVY5RGd1eXB3R0xJbVVKd3psTm9ReGpSWGs5TW1nN20wWjhZQWh5Mm9IR0dqMTNZSlpwSmdRUGFpYjFJMW5BaXB0a2RPWTlNTndxdEllSGxXcS1xZjlNdjlQWThEQWFyWQ?oc=5",
         "date": "Thu, 31 Dec 2026 14:53:50 GMT",
-        "summary": "Desde la secretaría de Hacienda y Finanzas, que hizo públicas las estadísticas, destacaron la reducción en el peso de la deuda y la cancelación del 60% de las obligaciones heredadas de gestiones anteriores. El proyecto para crear un ahorro a partir de Vaca Muerta y el recuerdo del fondo anticíclico.",
+        "summary": "Neuquén se encamina a cerrar el 2026 con superávit y abre el debate por un nuevo fondo soberano    Diario Río Negro",
         "image": "https://www.rionegro.com.ar/wp-content/uploads/2026/11/Neuquen-Emiliano-Ortiz-Neuquen-Proximo_0056.jpg?w=1200&h=630&crop=1&resize=1200,630"
       },
       {
-        "title": "También en turismo, Neuquén marca el rumbo - Diariamente Neuquén",
-        "source": "Diariamente Neuquén",
-        "url": "https://www.diariamenteneuquen.com.ar/noticias/2026/12/31/24669-tambien-en-turismo-neuquen-marca-el-rumbo",
-        "date": "Thu, 31 Dec 2026 12:14:18 GMT",
-        "summary": "Es la provincia que más crece y sorprende en el país. Planificación y atributos naturales, esa es la fórmula del éxito",
-        "image": "https://diariamenteneuquen-s3.cdn.net.ar/s3i233/2026/12/diariamenteneuquen/images/02/92/33/2923392_9b58e5b6b699c79fbd066e42a7cdd6118d4af10effffa338cc97d3ef4b2507dd/lg.webp?_v=v3-105"
-      },
-      {
-        "title": "Meliquina: el gran desafío de una pequeña localidad - Diariamente Neuquén",
-        "source": "Diariamente Neuquén",
-        "url": "https://www.diariamenteneuquen.com.ar/noticias/2026/12/31/24666-meliquina-el-gran-desafio-de-una-pequena-localidad",
-        "date": "Thu, 31 Dec 2026 12:09:12 GMT",
-        "summary": "Votará autoridades municipales por primera vez en su historia. Comunidad presentó a sus candidatos",
-        "image": "https://diariamenteneuquen-s3.cdn.net.ar/s3i233/2026/12/diariamenteneuquen/images/02/92/33/2923386_d3d7ca2790e866ddc246f6bca080288e2c6b973401b42ba0603e0ab11d57d8f9/lg.webp?_v=v3-105"
-      },
-      {
-        "title": "El BPN arrancará el año con una promoción especial - Diariamente Neuquén",
-        "source": "Diariamente Neuquén",
-        "url": "https://www.diariamenteneuquen.com.ar/noticias/2026/12/31/24663-el-bpn-arrancara-el-ano-con-una-promocion-especial",
-        "date": "Thu, 31 Dec 2026 11:58:14 GMT",
-        "summary": "Desde el 2 de enero habrá beneficios para los clientes. Se trata de la promoción Súper Días Reyes",
-        "image": "https://diariamenteneuquen-s3.cdn.net.ar/s3i233/2026/12/diariamenteneuquen/images/02/92/33/2923380_b91110448ead7ab473b3104bf4fc787c6a10f542e6f79265c34a405dbc928e37/lg.webp?_v=v3-105"
-      },
-      {
-        "title": "Argentina confirmó el equipo para recibir a Eslovaquia en Neuquén - NQN3",
-        "source": "NQN3",
-        "url": "https://nqn3.com/actualidad/argentina-confirmo-el-equipo-para-recibir-a-eslovaquia-en-neuquen.htm",
-        "date": "Thu, 31 Dec 2026 11:36:08 GMT",
-        "summary": "Noticias de la provincia de neuquen",
-        "image": "https://nqn3.com/galeria/fotos/2026/12/31/o_1798717098.jpg"
-      },
-      {
-        "title": "Neuquén destacó el superávit y la cancelación del 60% de la deuda heredada - NQN3",
-        "source": "NQN3",
-        "url": "https://nqn3.com/actualidad/neuquen-destaco-el-superavit-y-la-cancelacion-del-60-de-la-deuda-heredada.htm",
-        "date": "Thu, 31 Dec 2026 11:33:06 GMT",
-        "summary": "Noticias de la provincia de neuquen",
-        "image": "https://nqn3.com/galeria/fotos/2026/12/31/o_1798716881.jpg"
-      },
-      {
-        "title": "Control de alimentos en Neuquén: $205,6 millones para siete puestos del CIPPA - NoticiasNQN",
+        "title": "Pronóstico en Neuquén para Año Nuevo: 34 °C y tormentas desde la tarde del viernes - NoticiasNQN",
         "source": "NoticiasNQN",
-        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/31/366789-control-de-alimentos-en-neuquen-205_6-millones-para-siete-puestos-del-cippa",
-        "date": "Thu, 31 Dec 2026 11:15:18 GMT",
-        "summary": "El Gobierno de Neuquén invirtió 205,6 millones de pesos en 2026 en obras y equipos de siete puestos que inspeccionan alimentos.",
-        "image": "https://cdn4.noticiasnqn.com.ar/s4/2026/12/31/noticiasnqn/images/31/65/316541_681374dce4213b43f484b0643e352bda0f139e33503a1930edf770e801372880/lg.webp?_v=v3-245"
+        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/31/366831-pronostico-en-neuquen-para-ano-nuevo-34-c-y-tormentas-desde-la-tarde-del-viernes",
+        "date": "Thu, 31 Dec 2026 13:38:15 GMT",
+        "summary": "El pronóstico para Neuquén anticipa calor, con lluvias débiles y actividad eléctrica por la noche, según el Servicio Meteorológico Nacional.",
+        "image": "https://noticiasnqn-s3.cdn.net.ar/s3i233/2023/07/noticiasnqn/images/12/94/129459_30c039bad7d11fab220e52ec6f266c3e2777295adab0c8a007d7f8a0312ad6f2/lg.webp?_v=v3-245"
       }
     ],
     "argentina": [
@@ -153,16 +154,8 @@
         "source": "La Nación",
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTDRRelRsaTJwVnVOOFZJZnAya3RaUGJmZ3hEcW9tZGpfNVJtOHpRV09fcnpkWlJlS1ZBOGlublNTUnV6WEdoNnQzWjI1eTRVQWJ2NjB0OWduTlNPNGdsek5ZSGVveWFpRFJ0VnFhRG5qbUZhWGY2dU0yWWlwWnNrM3pvMmFLQ0JmSllKRS1aaXB2N3U1YkcwYVFFZlozQ0Ixdk1aekViNEVselZTRnFFVDVyOG9lUWpDX2RtbFFJbm9WQUZ2SWZJWFNzNkttUTRBRTROLVFXaV84dw?oc=5",
         "date": "Wed, 30 Dec 2026 23:12:00 GMT",
-        "summary": "Quién era Ana Gabriela Esparza Flores, la esposa del futbolista Julián Quiñones que murió después de Navidad    La Nación    ¿De qué murió Ana Gabriela Amato, la esposa de Julián Quiñones? Reportan hospitalización por desvanecimiento, sin causa oficial    Clarín    Últimas noticias de Selección mexicana    Ciudad Magazine    Se conoció la drástica ",
+        "summary": "Quién era Ana Gabriela Esparza Flores, la esposa del futbolista Julián Quiñones que murió después de Navidad    La Nación    ¿De qué murió Ana Gabriela Amato, la esposa de Julián Quiñones? Reportan hospitalización por desvanecimiento, sin causa oficial    Clarin.com    Últimas noticias de Selección mexicana    Ciudad Magazine    Se conoció la drást",
         "image": "https://www.lanacion.com.ar/resizer/v2/quien-era-ana-gabriela-la-esposa-del-futbolista-BTMATMYTF5ASTJBIJDT7VAKK2Q.jpg?auth=dc9a711ae3c0986fb0af6a0060af975195ce55424781f452bc303a5576b47576&width=1200&height=800&quality=70&smart=true"
-      },
-      {
-        "title": "Conmoción en Brasil: encontraron muerto a Diógenes Vinicius, arquero de Santos que estaba desaparecido - TyC Sports",
-        "source": "TyC Sports",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ2Z1Mkp3ajJaR1dGYkNRbHJQb0FYV0JpVk9qMkI0OG1VZlh3UXF1eWhqb1hVZVA3a2VzMURjaGFqekVtLXNRczR5U0pvc1Rtalh0MUs0dnc1WGpIcGYtUmtITDNaMnJFTURsZXdmNjFPU1dmdmYtOWtBREpWSUVqaVc1Z1pjemIySldyOW5xWFNrWERGcmlORW5ra25fZ19NX19GRFhSX24yYXN2RlB5UkE3LTljQWoyelRFcVVxS3ZsWVNxR3BmN3pScw?oc=5",
-        "date": "Wed, 30 Dec 2026 13:55:35 GMT",
-        "summary": "Conmoción en Brasil: encontraron muerto a Diógenes Vinicius, arquero de Santos que estaba desaparecido    TyC Sports    Conmoción en Brasil: el arquero del Santos está desaparecido tras un fatal accidente que involucró a dos lanchas    Infobae    Buscan al arquero del Santos en Búzios: murieron su mamá, su hijo de 11 meses y la niñera en un acciden",
-        "image": "https://media.tycsports.com/files/2026/12/30/1014023/-diogenes-vinicius_1440x810.webp"
       }
     ],
     "sports_local": [],
@@ -186,129 +179,113 @@
       {
         "title": "Rubens Sambueza, nuevo director deportivo del fútbol profesional de Cipolletti - NoticiasNQN",
         "source": "NoticiasNQN",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV2lueEVzU2liZGdDbTg3XzVEY01pSnRqV3BpZkwzN2hzMUNybzJtLUhyT3FEQXlfWVE1MnhTUExxWWlEZmlCU013YVI0Zk1kUkxFcUpEVE5UTEVxcHB5eXRlZHRJa3p0ODg4ZHlicFUzeE9Ha3ZNemp1RUFYVFNNbEhPR3RPbTliV25UeWhXNlZfQWh4M0RJMjJ4YU5XclNvMXg3TXhVaTF2cW9RbmhkV0twaG94WnpZOGg3cmJNeUFsT2pmUzF5b21RSEdRRUVW0gHWAUFVX3lxTFBfZHI4RW5YUURYRXNRRXM0a1IwYjhVa1g3ZzY3OFhoWnVwM3BrMTFUeTBMN01GLWNqQVpYbS1MYWpEOElGLWc1QWo0VWVfSFhkckR3THBkbnhUdWY2LUxrMW0xVnY3bXpZemZCMW01UmNqXzRBSkNSQ1Z1ZFlqMWZieExVT19zMHg2NktrdHpfRllISXN0LU9KMV85emZXVzBrTEUtTF9ncWhLTzgzb2JQbzRjNm1QMnBkNG5YN2lrRVI5VzdDOV9KYUFxbkhzaXVzdFpLaHc?oc=5",
+        "url": "https://www.noticiasnqn.com.ar/noticias/2026/12/31/366834-rubens-sambueza-nuevo-director-deportivo-del-futbol-profesional-de-cipolletti",
         "date": "Thu, 31 Dec 2026 13:58:23 GMT",
-        "summary": "Rubens Sambueza, nuevo director deportivo del fútbol profesional de Cipolletti    NoticiasNQN",
+        "summary": "Rubens Sambueza tendrá a cargo la planificación deportiva del Club Cipolletti, que busca fortalecer su estructura y el crecimiento del plantel.",
         "image": "https://cdn4.noticiasnqn.com.ar/s4/2026/12/31/noticiasnqn/images/31/66/316613_561e37d903a948b2a86cf40af7f327cc7cc7188fff73c0f9621f03412cf49003/lg.webp?_v=v3-245"
-      },
-      {
-        "title": "Bariloche recibirá clínica de básquet - Semanario Bariloche",
-        "source": "Semanario Bariloche",
-        "url": "https://semanariobariloche.com.ar/bariloche-recibira-clinica-de-basquet/",
-        "date": "Wed, 30 Dec 2026 16:51:56 GMT",
-        "summary": "La propuesta formativa se llevará a cabo los días 27, 28 y 29 de enero y estará dividida en dos grupos por edades con entrenamientos en doble turno. La ciudad…",
-        "image": "https://semanariobariloche.com.ar/wp-content/uploads/2026/12/img_7005-1.jpeg"
       }
     ],
     "sports_argentina": [
       {
-        "title": "De la despedida de Messi a la consagración de Las Leonas - AgenciaFe",
-        "source": "AgenciaFe",
-        "url": "https://www.agenciafe.com/nota/405600-De-la-despedida-de-Messi-a-la-consagracion-de-Las-Leonas",
-        "date": "Fri, 01 Jan 2027 09:45:00 GMT",
-        "summary": "El deporte argentino tuvo un año de grandes conquistas, despedidas emotivas, actuaciones históricas y nuevos talentos que despertaron la ilusión de todo un país.",
-        "image": "https://www.agenciafe.com/data/img_cont/img_imagenes/de-la-despedida-de-messi-a-la-consagracion-de-las-leonas-messi-colapinto-y-las-leonas-fuer-276284.webp"
+        "title": "Deportivo Madryn sumó a Zahir Mansilla para su histórico debut en la Liga Profesional - La Opinión Austral",
+        "source": "La Opinión Austral",
+        "url": "https://laopinionaustral.com.ar/argentina/deportivo-madryn-sumo-a-zahir-mansilla-para-su-historico-debut-en-la-liga-profesional-750478.html",
+        "date": "Fri, 01 Jan 2027 19:03:33 GMT",
+        "summary": "El defensor central de 27 años, con pasado en Newell's Old Boys, Sport Boys de Perú y Central Córdoba de Santiago del Estero, se convirtió en el tercer refuerzo del Aurinegro para afrontar la temporada 2027. El equipo chubutense continúa reforzándose de cara a su primera participación en la máxima categoría del fútbol argentino.",
+        "image": "https://laopinionaustral.com.ar/media/uploads/2027/01/983003255_1184583707629429_4718483032200514953_n-OG.jpg"
       },
       {
-        "title": "Agenda deportiva del 1 de enero: el duelo Leeds-Everton en la Premier y seis partidazos de la NBA para abrir 2027 - Mnews diario digital",
-        "source": "Mnews diario digital",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbkxRV092N2EyQWhfX1ZPOWxwMXU3Z3UxeVpSTlhFXzM0OFpQeVZvTEZQcUFyd0QwRWpTLXBUY2lJbEViYzBYN2hjbVctcllrYVRENkpBZUZZaUVRaGlzdV9pYV9vNkRXcWNvVEdFN2JCTVd0ci1ZTjJSRENuWTNybHY2bWp2b2pxZGxyODNzOXZpQVh5UkhtaUh4Yjk1SXJ6ZUNBM2VfS3BBLVdVT295Vks3c2ZmeEZyWmF3a2V5V3hQbVVxN0hJMEpVSlNZSjBiMHJBaGs5Wm12R0RsLTdhLXZ2cw?oc=5",
-        "date": "Fri, 01 Jan 2027 05:03:56 GMT",
-        "summary": "Agenda deportiva del 1 de enero: el duelo Leeds-Everton en la Premier y seis partidazos de la NBA para abrir 2027    Mnews diario digital",
-        "image": "https://mnews.com.ar/resizer.asp?archivo=2026/22%5F20261231204218%5F1798758300067%2Ejpg&width=1200&height=630"
-      },
-      {
-        "title": "Mundiales de fútbol femenino, rugby, handball, básquet y vóley, la Fórmula 1, fútbol y tenis: así será el calendario deportivo del 2027 - Infobae",
-        "source": "Infobae",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOGNSbHBYbmNpbU5lbG1ZYmJDdTBIaFFyZUpRckN3Tkd2dU10T2JBanBzcFJwejZINFQ0UnZyczF1TkZEb1FRWUEwSjBjUVZKZ2tRV2o4RU11dFBuSHNlQ1RTbnVuaHFjckd5c2liSVJvZm90QUFlbzBSY2tVeUtFOVQtU3RtYXAxV1dOS3BBb1I5YzV0eUV5QThuc0h6OWtoeERJa0FoR0NLaDg5SGNLUzdJNGsycTJaTGFiUWNLOFM1eHlnVlBKYks3Rk00VFpwVkpkOENQb1RqejNJTVZYNlZ4SzE0a0p4eWRCZlg3eG1pSjBmeDJFbEg5d0RrajRMdXEybdIBnwJBVV95cUxNZm9sbjQ4dTFGUVdyX1NCR25QMVczZERHWEkwVDF6Q09uSGZCMkgwU1kydkJQNkRSVDFCTjBLRk9CejRubkxLYU5oZHF0eGJhR2NKWmdZLVE1VUpNa1RtOVgtX3dLeFNjUl8xVnVHcDhPUUUtQkVoelk5c3JZZ0owcmV2ZHdmV1BCTzl0cDJIZVpPb1NTNDdJam9WWWo3V21rRnRtbXRrQ1lSdE5Ob0stRHFGald5WmFoRzBQNm5XdEpCMTgzVEdUemJERHBiWEw4VTNTaWVtYkJwUEtPTzVGbmt2anIyOENTaUZIc2xrQ3FENE5xZm16S09WUE5CWUpnZi11NFJ5Nk5iZTNTcjRWaW5OSnotQjR2WEVuXzNjMA?oc=5",
-        "date": "Fri, 01 Jan 2027 04:49:00 GMT",
-        "summary": "Mundiales de fútbol femenino, rugby, handball, básquet y vóley, la Fórmula 1, fútbol y tenis: así será el calendario deportivo del 2027    Infobae"
-      },
-      {
-        "title": "La hilarante historia de Cleo Birdwell, la primera mujer en la Liga Nacional de Hockey - Cadena 3 Argentina",
+        "title": "Luto en el fútbol: murió Arthur Sales, el brasileño que jugó la final Intercontinental ante PSG - Cadena 3 Argentina",
         "source": "Cadena 3 Argentina",
-        "url": "https://www.cadena3.com/noticia/libros/la-hilarante-historia-de-cleo-birdwell-la-primera-mujer-en-la-liga-nacional-de-hockey_626622",
-        "date": "Fri, 01 Jan 2027 00:40:02 GMT",
-        "summary": "Una obra de culto de Don DeLillo regresa con la historia de Cleo Birdwell, la primera mujer en la NHL.",
-        "image": "https://images-tools.cadena3.com/tools/r/edf2dfab-0aa0-4e8d-8903-0ca904468077.jpg?width=1200&height=2045"
+        "url": "https://www.cadena3.com/noticia/futbol/luto-en-el-futbol-murio-arthur-sales-el-brasileno-que-jugo-la-final-intercontinental-ante-psg_626777",
+        "date": "Fri, 01 Jan 2027 18:24:07 GMT",
+        "summary": "El delantero de 24 años falleció este viernes en Sudáfrica tras sufrir una grave lesión en la cabeza en una práctica de Mamelodi Sundowns. Días atrás había enfrentado al equipo francés.",
+        "image": "https://images-tools.cadena3.com/tools/r/e1a5d303-3b1c-47d7-9d88-0bc8ea469a29.jpg?width=1200&height=740"
       },
       {
-        "title": "NHL Winter Classic latest step in growing hockey in Utah - La Nación",
-        "source": "La Nación",
-        "url": "https://www.lanacion.com.ar/usa/nhl-winter-classic-latest-step-in-growing-hockey-in-utah-nid31122026/",
-        "date": "Fri, 01 Jan 2027 00:11:00 GMT",
-        "summary": "The state hosts its first NHL outdoor game; rising professional interest drives significant growth in youth hockey participation",
-        "image": "https://www.lanacion.com.ar/resizer/v2/nhl-winter-classic-latest-step-in-growing-hockey-SQXI2BZTVNG4XC6UQ6LLWCZRGA.jpg?auth=0642c2a1acbca12d6a00d8f405c2b508045087eb9e57d32f838784f328d1df43&width=1200&height=800&quality=70&smart=true"
+        "title": "Grandes momentos deportivos del 2026: Las Leonas, campeonas del mundo y la tercera estrella - 617 News",
+        "source": "617 News",
+        "url": "https://617.news/grandes-momentos-deportivos-del-2026-las-leonas-campeonas-del-mundo-y-la-tercera-estrella/",
+        "date": "Fri, 01 Jan 2027 18:07:28 GMT",
+        "summary": "Uno de los grandes acontecimientos deportivos del 2026 tuvo como protagonistas a Las Leonas. La Selección argentina de hockey sobre césped se consagró La Selección argentina de hockey sobre césped se consagró campeona del mundo luego de superar a Países Bajos en una dramática definición por penales australianos,",
+        "image": "https://617.news/wp-content/uploads/2027/01/617N-8ED821E7.jpg"
       },
       {
-        "title": "Todo Fútbol - El campeón Boca también jugará con un Messi pero en Copa Argentina - Howl.Link",
-        "source": "Howl.Link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE01VXcydUl4X1Jld0ZpejNkTVBHWGR3MGtzQWFOajFVVHdLZHFLSlBEcFZCSlNiWGJfdV9J?oc=5",
-        "date": "Thu, 31 Dec 2026 23:42:59 GMT",
-        "summary": "Todo Fútbol - El campeón Boca también jugará con un Messi pero en Copa Argentina    Howl.Link"
+        "title": "Liga Profesional Argentina: Marco Ruben se retira de Rosario Central a los 40 años - 懂球帝",
+        "source": "懂球帝",
+        "url": "https://m.dongqiudi.com/es/article/100114770",
+        "date": "Fri, 01 Jan 2027 17:43:20 GMT",
+        "summary": "El máximo goleador histórico Marco Ruben confirmó su salida de Rosario Central al final de 2026 mediante un video de despedida en redes sociales.",
+        "image": "https://img1.qunliao.info/fastdfs7/M00/F6/42/1200x-/-/-/rBUC6Gs32bKAIUVnAAZIhwRVncA361.jpg"
       },
       {
-        "title": "El arranque de la United Cup, NBA en año nuevo y partidazos en Europa | 31 de diciembre de 2026 - Hoy Día Córdoba",
-        "source": "Hoy Día Córdoba",
-        "url": "https://hoydia.com.ar/deportes/el-arranque-de-la-united-cup-nba-en-ano-nuevo-y-partidazos-en-europa/",
-        "date": "Thu, 31 Dec 2026 23:03:04 GMT",
-        "summary": "El estreno albiceleste ante Bélgica en tenis, duelos estelares del básquet estadounidense y cruces clave del fútbol internacional marcan la agenda. Repasá los destacados del fin de semana.",
-        "image": "https://hoydia.com.ar/wp-content/uploads/2026/12/El-arranque-de-la-United-Cup-NBA-en-ano-nuevo-y-partidazos-en-Europa-1024x683-optimized.jpg"
+        "title": "De los Panamericanos de Lima a los Mundiales de rugby, básquet y fútbol femenino: las grandes citas del deporte en 2027 - Doble Amarilla",
+        "source": "Doble Amarilla",
+        "url": "https://www.dobleamarilla.com.ar/mas-alla-del-futbol/de-los-panamericanos-de-lima-a-los-mundiales-de-rugby--basquet-y-futbol-femenino--las-grandes-citas-del-deporte-en-2027_a6b3781d070f05eb0ab63d4eb",
+        "date": "Fri, 01 Jan 2027 17:30:00 GMT",
+        "summary": "Con el foco puesto en la clasificación hacia los Juegos Olímpicos de Los Ángeles 2028, el calendario internacional ofrece un menú cargado. Habrá acción de primer nivel en el plano local, continental y global con protagonismo albiceleste en múltiples frentes.",
+        "image": "https://dobleamarilla-app.tadevel-cdn.com/hostname/www.dobleamarilla.com.ar/api/v1/image/article/6b3781d070f05eb0ab63d4eb/facebook?v=232af5f1e5bc653dbdbd17685c4bc61c&s=4c3b8a3ed539e8ca5f54b0ff5f2d92d1"
+      },
+      {
+        "title": "El 2026 de la selección de básquet: el año que frenó una mala racha - El Litoral",
+        "source": "El Litoral",
+        "url": "https://www.ellitoral.com/deportes/argentina-basquet-2026-volver-creer-mundial-qatar-2027-alma_0_Zj9vwAnWg5.html",
+        "date": "Fri, 01 Jan 2027 17:26:08 GMT",
+        "summary": "El equipo dirigido por Pablo Prigioni se puso las pilas y, después de varios años de ausencias en las grandes citas internacionales, consiguió su pasaje al Mundial de Qatar 2027.",
+        "image": "https://www.ellitoral.com/images/2026/11/29/xkdq1ZCVl_1300x655__2.jpg#1795996556960"
+      },
+      {
+        "title": "Sofía Cairó conquistó el trono mundial con Las Leonas sin soltar jamás la mano de Mariano Moreno - ESPN Deportes",
+        "source": "ESPN Deportes",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSkQ0Z0pkZHpvT25WYi12elNrcDdwT3cxWFA4SnpiSzI3VlkxWTVKQ3JnQU9yeHl0QU5mMzNkT2N0YmFWN0NFb3IzaXdpN08yR2lGVkJYajhOdEpaOHV6ZHdRMU0zZmFMdlRKaTgtWV8xMEZCSG02OW5kNDlsWEozdEF3LWU3U2NfcVQ5d3lpLW5iYjUwYU8xeTVIMG4tTW9YY2dwQWN5RjVma2N1anQ1Q3pqTGhuTGRyRGNmSWZ0ZmxTa3ZiUXVYbk9IV2ltSVFUN0pBNFZ2VlM2T05wOURN?oc=5",
+        "date": "Fri, 01 Jan 2027 16:35:00 GMT",
+        "summary": "Sofía Cairó conquistó el trono mundial con Las Leonas sin soltar jamás la mano de Mariano Moreno    ESPN Deportes"
       }
     ],
     "sports_world": [
       {
-        "title": "Éxitos del deporte español en 2026: del Mundial de fútbol al gran año del Barça - Demócrata",
-        "source": "Demócrata",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTW1hMWlNbHgwaWFkUXVpWTJMSmF2bVpWWHU0TndWVGxrelFTRlBEdmpZbUZZMjA5QkRPdC1xWFV2ckVkcWhmaGhtX1I4bExXZ211cXVCRjZXbkRvcE1FOFc3aDM0bVQ4OFMzM2xjVzA2N3lpcmh6V1MxbGJEV00zaTRTRGpTZTc5eUJ1d0dYenpVdEpQTVJNbTdYM0tZWXF2ckFhX1ZqU01Pd1lBamVTQWV4MNIBuAFBVV95cUxPeXFnUEdWWnhzbTZyeE9MVl9mdTgwd0NsdzJxZUtmUlFsZENQOElHQ2xScERBbEhib3g0V1FKWTJrMnpZV2x1V0Z6QlluX2gwRW16ZW00ZzBRa2JXTTEwNU5XN0cxTF8xNUttQUFKR3lmTEF3TXBMTWNxQlV3WElSOGc5dDVUbFZ4NzhPX2RXUV9ILUtVczFibURkYUIwSWxyMnoxTGswSzkwU2ZSUHFCVUltaVFoaUFU?oc=5",
-        "date": "Fri, 01 Jan 2027 08:52:07 GMT",
-        "summary": "Éxitos del deporte español en 2026: del Mundial de fútbol al gran año del Barça    Demócrata"
+        "title": "La NBA entra en 2027 con Wembanyama dominando, Lakers y Celtics en racha y sorpresas posibles - AP News",
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUm43clJtbFlOakdwdGJyTS14bkxuNlFfX2RYbzJPQUxoMVdBQWp1NTlMVWFhcVF0VV9NZFB4UUtCZ0xPZERORmlCMzYtZU5tMFE2cTVXNUxLUEl1c2V1VGhPMVB6OHpRb1hJQ0dFNlN1WXRYUGJuYTJuTzd4MTJ3cE1nWHRwYmpGN3Z3NzRR?oc=5",
+        "date": "Fri, 01 Jan 2027 18:23:00 GMT",
+        "summary": "La NBA entra en 2027 con Wembanyama dominando, Lakers y Celtics en racha y sorpresas posibles    AP News"
       },
       {
-        "title": "Es argentina, fue jugadora en San Telmo y Benfica de Portugal y hoy practica fútbol gaélico, el deporte sensación de Irlanda - Clarín",
-        "source": "Clarín",
-        "url": "https://www.clarin.com/deportes/argentina-jugadora-san-telmo-benfica-portugal-hoy-practica-futbol-gaelico-deporte-sensacion-irlanda_0_HNzLsOOvHi.html",
-        "date": "Fri, 01 Jan 2027 08:34:01 GMT",
-        "summary": "Es el deporte nacional y se transmite en directo por TV abierta y streaming.Yanina Venara se interiorizó y comenzó a jugarlo exclusivamente. Pero extrañó la número 5 y ahora también juega fútbol convencional en Dublín.",
-        "image": "https://www.clarin.com/img/2026/12/23/huIUR6q0K_2000x1500__1.jpg"
+        "title": "Resultados NBA - 3 de Enero, 2027 - ESPN Deportes",
+        "source": "ESPN Deportes",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lbFFIWXo2ZUlnUWhLMkxUOXdIbzBORlZBZ29rTVViTy1YMVg5QmhFbjNJTWRKOEp5aFJuckVIYVY0RFZYazdKZkpTSF9sQzdGMGxnMXY0VG9DbEFwMWdkRWxZRUtHTnRMZDlQeDRqTGJ4QXdoUVdhcHJR?oc=5",
+        "date": "Fri, 01 Jan 2027 18:08:24 GMT",
+        "summary": "Resultados NBA - 3 de Enero, 2027    ESPN Deportes"
       },
       {
-        "title": "NBA: Los Nuggets de Denver cobran venganza ante los Timberwolves - www.xeudeportes.mx",
-        "source": "www.xeudeportes.mx",
-        "url": "https://www.xeudeportes.mx/mas-deporte/1445598/nba-los-nuggets-de-denver-cobran-venganza-ante-los-timberwolves",
-        "date": "Fri, 01 Jan 2027 01:12:59 GMT",
-        "summary": "Más Deportes | Los Denver Nuggets derrotaron 123-114 a los Minnesota Timberwolves en la víspera de Añ...",
-        "image": "https://www.xeudeportes.mx/contenidos/imagenes/noticias/Standard/2026/12/1445598xeu20261231191313.webp"
+        "title": "Grandes momentos deportivos del 2026: Las Leonas, campeonas del mundo y la tercera estrella - 617 News",
+        "source": "617 News",
+        "url": "https://617.news/grandes-momentos-deportivos-del-2026-las-leonas-campeonas-del-mundo-y-la-tercera-estrella/",
+        "date": "Fri, 01 Jan 2027 18:07:28 GMT",
+        "summary": "Uno de los grandes acontecimientos deportivos del 2026 tuvo como protagonistas a Las Leonas. La Selección argentina de hockey sobre césped se consagró La Selección argentina de hockey sobre césped se consagró campeona del mundo luego de superar a Países Bajos en una dramática definición por penales australianos,",
+        "image": "https://617.news/wp-content/uploads/2027/01/617N-8ED821E7.jpg"
       },
       {
-        "title": "La hilarante historia de Cleo Birdwell, la primera mujer en la Liga Nacional de Hockey - Cadena 3 Argentina",
-        "source": "Cadena 3 Argentina",
-        "url": "https://www.cadena3.com/noticia/libros/la-hilarante-historia-de-cleo-birdwell-la-primera-mujer-en-la-liga-nacional-de-hockey_626622",
-        "date": "Fri, 01 Jan 2027 00:40:02 GMT",
-        "summary": "Una obra de culto de Don DeLillo regresa con la historia de Cleo Birdwell, la primera mujer en la NHL.",
-        "image": "https://images-tools.cadena3.com/tools/r/edf2dfab-0aa0-4e8d-8903-0ca904468077.jpg?width=1200&height=2045"
+        "title": "San Antonio Spurs vs Washington Wizards: ¿dónde y a qué hora ver EN VIVO el partido de la NBA? - EL GRÁFICO",
+        "source": "EL GRÁFICO",
+        "url": "https://www.elgrafico.mx/deportes/2027/01/01/san-antonio-spurs-vs-washington-wizards-donde-y-a-que-hora-ver-en-vivo-el-partido-de-la-nba/",
+        "date": "Fri, 01 Jan 2027 17:30:00 GMT",
+        "summary": "Victor Wembanyama y los Spurs visitan a Washington en el primer día de 2027, conoce el horario y dónde ver el encuentro de la NBA en México",
+        "image": "https://www.elgrafico.mx/resizer/v2/ZHX3XZ6SNJEWDKPEQHSSOZLSGI.png?auth=cf790e21e35abf9ec83e039b659e9f240bf84d016e4d22112e4ab3b0788ee21b"
       },
       {
-        "title": "Utah Mammoth - Colorado Avalanche en directo - NHL: Resultados y resúmenes de Hockey Hielo - 31/12/2026 - Eurosport",
-        "source": "Eurosport",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGhfNUZBb2x6ZFZuUExvT2dYYjlRUktlV3pnRTd5VFhaSklSMmdxamM4SEQzX01WQnlvQmVGVk83WjRiWE5OcmhaMzFpeFRnbmFSU0p1U3NGcWVwRF9OSzlrMUNqWDVMbUFoZWk5VGtZVkg2Z1hKTTNyWmNtS3RROWtuRDd6LV9CZmVYU0NFbE1FUDI4YkloaHN6UGVtaFNOWHA3SFcyaF9Ldw?oc=5",
-        "date": "Thu, 31 Dec 2026 23:35:23 GMT",
-        "summary": "Utah Mammoth - Colorado Avalanche en directo - NHL: Resultados y resúmenes de Hockey Hielo - 31/12/2026    Eurosport"
+        "title": "Conmoción en el fútbol: muere a los 24 años el brasileño Arthur Sales, luego de dos cirugías - La Prensa Gráfica",
+        "source": "La Prensa Gráfica",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSF9jN2FPR0FhUnE2NHhpMldkSmVDRTFGQm92NDlNRG9YM1phWWxtWElTaTJpUjFnd3MzSDRMQlU0aktaVk40Sll1RUFwWF94dWR4M0tqa1FtdWVpWGdrVXUtU2JmSTI1LXVfMkFCTHoyODRrX1l5aTVyV0NvU0JtcWYySnRxem44VmNFWTgwS2dCOXhKUkpkemFjOTk0OXM2S3RGNy1uOTNXaUNUVzh1NG53STEtUmpxVFE1MUNQTnZlY2wxcTdYMlM5ZWJ4S1NTRWlqc3FmRDJvbW9Vam9BanpHUU0?oc=5",
+        "date": "Fri, 01 Jan 2027 16:54:00 GMT",
+        "summary": "Conmoción en el fútbol: muere a los 24 años el brasileño Arthur Sales, luego de dos cirugías    La Prensa Gráfica"
       },
       {
-        "title": "De querer dejar el fútbol a ser la mejor del continente: la historia de Byanca Brasil - La Gaceta",
-        "source": "La Gaceta",
-        "url": "https://www.lagaceta.com.ar/nota/1169297/deportes/de-querer-dejar-futbol-ser-mejor-continente-historia-byanca-brasil.html",
-        "date": "Thu, 31 Dec 2026 18:50:11 GMT",
-        "summary": "La delantera de Cruzeiro ganó la encuesta del diario El País como Reina de América. Aldana Cometti, Carolina Troncoso y Rocío Bueno, entre las ocho argentinas votadas.",
-        "image": "https://img.lagaceta.com.ar/fotos/notas/2026/12/31/1169297_d8950801ee39853f70cf5e7228ecac84.jpg"
-      },
-      {
-        "title": "Los ídolos del fútbol que arderán como monigotes en Ecuador - Panorama Ecuador",
-        "source": "Panorama Ecuador",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNkhkaGJWcG9Mazc3VUJyT0ZuWjNCNUVSZVlrR04yWm53MGxVVmgxcHNVMWppalFtMlNwaFlIVTBRUU9MZWVILXpRYzdqbDdGVmhzaDI5RlNlY2hYc3Z1bXEtMlhBWUpwdzMwOFZmOTU1Mjl1MXFlU0hyY0VEN3cxR3FmLWx4MTNvLUI0bS1hZ3lnOE0tQkFBd0tXamNCNG90WGlxY2Z0QWpEMTcwUEh3?oc=5",
-        "date": "Thu, 31 Dec 2026 17:32:53 GMT",
-        "summary": "Los ídolos del fútbol que arderán como monigotes en Ecuador    Panorama Ecuador"
+        "title": "Hockey sobre patines: San Martín convocó a los jugadores que quedaron libres de Godoy Cruz - Radio Regional",
+        "source": "Radio Regional",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaG1lbC1hMm84X1VSSUFKVlRqdXA5VGNJV3VOd0VRM2RpZ3d5SE1CbTE4TFBPT0pKV0RhbHk4dUhiSVVGdE5mTkVBejFPdVZXb2paeW55c0dJRWZNajRSbE95U2V0QVR2WW16MUJYV01PLWFQT0hXWnlRbzNqZWxfWHd6c19Pb3hGRm9zRDktS095bktlbWQ3cjVJSGh5Nm9tcG9qNlBVZ0UyVGl2LWIzdGg1U2ZEYmpscG9B?oc=5",
+        "date": "Fri, 01 Jan 2027 16:00:17 GMT",
+        "summary": "Hockey sobre patines: San Martín convocó a los jugadores que quedaron libres de Godoy Cruz    Radio Regional"
       }
     ],
     "seny": [
